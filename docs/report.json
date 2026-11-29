@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-11-28T03:59:03.178Z",
- "finishedAt": "2026-11-28T03:59:17.098Z",
+ "startedAt": "2026-11-29T03:06:07.872Z",
+ "finishedAt": "2026-11-29T03:06:28.969Z",
  "sources": [
   {
    "id": "wda-file",
@@ -83,11 +83,11 @@
    "id": "chcg-lazybag",
    "name": "彰化縣外國人在地服務網－懶人包（中、英、印、越、泰）",
    "agency": "彰化縣政府",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed"
-   ],
+   "errors": [],
+   "listedDetails": 0,
+   "fetchedDetails": 0,
    "newCount": 0
   }
  ]
