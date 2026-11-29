@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T17:46:31.502Z",
+ "updatedAt": "2026-11-29T02:35:43.092Z",
  "days": 3,
  "items": [
   {
@@ -7,7 +7,7 @@
    "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPTWNYRVZxS242T0N6NFQ4NXRXNWhnNGpsTktNSkg2MlF4V2VnTHI3ZzJ3cTdDaXU2eVk2SjlPclZPZGptc3h1YW9WeFZ4LVNJaFEwc2g5Zl8xSFE0SGpZVWo1a3BTcUVwQU85d2pqeC16eGZoazdvLTJ1ZlBNaEJfSFpfUHNnNGRsYmVDeGF2SHlRUTB6RnB2bmxRWjd4MzZzREdxLU00d2U3SUxOMnY5WUNqcTRVUEdjbVJtREVaTDFQT19RcW5BdFZjc0cxRUNDempNWi05QkJfbGpXLWZzRnRjQzFlZzh2eTk0MF9melh2SHJVT3J0RFdLQmpPR252OHNncW9lR24tMXNBOGxPLXBRcU9uZFJyVDJQMWVwX1kxMmhJVElwaUdtMWEzclpZSE5DT1ZKTkVtMllnaHlHWXBsbzBoakt6LTlzYms2SmZfazZDYmFDd1cxMFA1ZkowYVZrcDl1R19hWnFfYy1TdEZKM1hjY3U3Q29MamhHSHpRS2tqWHc?oc=5",
    "source": "Yahoo新聞",
    "pubDate": "2026-11-28T08:30:00.000Z",
-   "count": 10,
+   "count": 9,
    "sources": [
     {
      "name": "Yahoo新聞",
@@ -28,11 +28,6 @@
      "name": "知新聞",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HX1BDSnFNcEo5RDVzdGIzbWFzZko3QmlKV01jd3pueC1PSHBVTV9yMHRTVkhYUXhiZnpXT052RTBxUV9LZ3JYUHhXcW1xRk4wSVpWemJqQVQ5N2tSUEdRbGVNY0hVRW12WFJUYzJSNA?oc=5",
      "title": "25公斤袋袋裝！桃園驚爆移工宰殺貓狗肉 黑市一斤800元暴利"
-    },
-    {
-     "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9temlzcmVxYkhhc1RGVEVWZUhyblFzQTNJZVoxV2pLS0tpVHB2WWhWSElSMlVCOTNaRVNoWkc5aEpHRWw4UHFxWFVMMS1xSzJ3ZThDNTN3?oc=5",
-     "title": "徐千晴爆移工貓狗肉交易黑市一斤800 桃園市府查獲25公斤化驗中"
     },
     {
      "name": "自由時報",
@@ -60,7 +55,7 @@
      "title": "桃園查獲25公斤狗肉交易！移工地下產業鏈曝光"
     }
    ],
-   "score": 102.5
+   "score": 91
   },
   {
    "title": "睡夢中撞2次！印尼移工情侶同車 男死女傷",
@@ -75,14 +70,14 @@
      "title": "睡夢中撞2次！印尼移工情侶同車 男死女傷"
     },
     {
-     "name": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOR2U2bVE2S0liWmFNbGdOVWo5TndobGQycmltRjVKb1pSSllTYmdaaXlkak5JWXl2Q19hWUZoR1p2aGM5MlYzZmlNM1FsRzRxb2VobGF0WUUzZDIxWnhzOXRFSndUczY3VkJla2VBNVhRX01XeTBoMHVzMlNibThtaEV2eVZJYUJPV0daSWlidUFveE1mRmxCOVFVSjBxbUVTNFZTSWNtbkZJTkY3bkpyZDRGc3V6bklCbjczV0hpVTREcXJaM0taUFJHTWNZNGZoRFM3MnM5R0hGV29NaXJnUHpnaWtjUEJyNFFneTNNa0Y4Z1I5bWVwS2I0dDJsQUVSdElLQV9kM1JYRlJSSnM0MTA3aFVFWTJ3R3NRTQ?oc=5",
-     "title": "睡夢中撞2次！印尼移工情侶同車 男死女傷"
-    },
-    {
      "name": "UDN",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hTE5LVjhqMlZEU2pBeXFwYUZYb3JKc3hQWU9ac0w1b0oyTGdoVkluNmJIRWNnUW9TeXQtOHBRTXJ1UWppck5nZnJmbk45VU5IR1o4aEl30gFWQVVfeXFMT2FMTktWOGoyVkRTakF5cXBhRlhvckpzeFBZT1pzTDVvSjJMZ2hWSW42YkhFY2dRb1N5dC04cFFNcnVRamlyTmdmcmZuTjlVTkhHWjhoSXc?oc=5",
      "title": "睡夢中車體連撞兩次 印尼移工情侶搭和欣客運1死1傷天人永隔"
+    },
+    {
+     "name": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOR2U2bVE2S0liWmFNbGdOVWo5TndobGQycmltRjVKb1pSSllTYmdaaXlkak5JWXl2Q19hWUZoR1p2aGM5MlYzZmlNM1FsRzRxb2VobGF0WUUzZDIxWnhzOXRFSndUczY3VkJla2VBNVhRX01XeTBoMHVzMlNibThtaEV2eVZJYUJPV0daSWlidUFveE1mRmxCOVFVSjBxbUVTNFZTSWNtbkZJTkY3bkpyZDRGc3V6bklCbjczV0hpVTREcXJaM0taUFJHTWNZNGZoRFM3MnM5R0hGV29NaXJnUHpnaWtjUEJyNFFneTNNa0Y4Z1I5bWVwS2I0dDJsQUVSdElLQV9kM1JYRlJSSnM0MTA3aFVFWTJ3R3NRTQ?oc=5",
+     "title": "睡夢中撞2次！印尼移工情侶同車 男死女傷"
     },
     {
      "name": "Yahoo新聞",
@@ -111,6 +106,66 @@
     }
    ],
    "score": 80
+  },
+  {
+   "title": "網傳移工做10年領勞退、懷孕領5.4萬勞動部逐一闢謠澄清",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EOWpLdzhZMVVTLXNRT2cyQVFhSjVBbzdSLTBZczNxNmpheURQdkU4SHRKYUE0UWF5aWMwaUlzYjVHUnI1XzZxbA?oc=5",
+   "source": "三立新聞",
+   "pubDate": "2026-11-27T08:37:44.000Z",
+   "count": 4,
+   "sources": [
+    {
+     "name": "三立新聞",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EOWpLdzhZMVVTLXNRT2cyQVFhSjVBbzdSLTBZczNxNmpheURQdkU4SHRKYUE0UWF5aWMwaUlzYjVHUnI1XzZxbA?oc=5",
+     "title": "網傳移工做10年領勞退、懷孕領5.4萬勞動部逐一闢謠澄清"
+    },
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQWjA0Z3BSSFhrZ2pNS2ZvdG9zR2FtbnBmZ19CTGYxdnh5VWtmR3BPMzNNeGRyZVEycTFWczJhR09MNG1WMFd6SUtiRnpxUEZjeVd6U3BObzdCYVZvU1h0YmJPNWVKMk9UMFFKaFA3RTRVLXkwNTVXdTNtalEyTVhsM1RETWh5YXJKbnNhdFJzaWFPV3ptemYwWVBHVl9ZT01wZk1vRlVBWEM2VVZjTmlxQ1Y1ZFczYWd0am9VcDlSQktiX2RoNFBRN3J2bjdOS1gyRjBtS3NPYTJsaGlYMlNieUlhdGhEV0E1T3V0NTk4VUNubUVPV2Z5OTZPbzl5VFM3T2FJMno0eU90NWxfdnBJUnR5V0Y2UUhBLUROQzJQOVRiQ3JYZXNHd2ptQnY2MWhNWEpZSTl1VXlXUTdmbVdtQlQyTXlGd1ZyVVFDXy1RSC1wcC1iVzQ4OGs3SjYxSXBhQVpRazZmNnJYWDRNcXpBemVlOG4xWjdDXzh0Sk14LXpkNXJRTHFzeGM3eDFoZmlkakFYQkVvak9yS25uU084aTh3?oc=5",
+     "title": "勞動部罕見逐一打假：移工滿10年可領勞退、懷孕領5.4萬元補助均非事實"
+    },
+    {
+     "name": "鏡新聞",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhRGl5YkZNNklKN1JLM2VXUDVKN05VMGQwcXlMR2tjLUtfWm00SlR4Y2tNbVhOTUVQM2JudTZkY0JMMEVUcWVRN1owZDMteUZ5NnpUOWNocnNBbHVlRkJkUERpWktLQmvSAWdBVV95cUxQYURpeWJGTTZJSjdSSzNlV1A1SjdOVTBkMHF5TEdrYy1LX1ptNEpUeGNrTW1YTk1FUDNibnU2ZGNCTDBFVHFlUTdaMGQzLXlGeTZ6VDljaHJzQWx1ZUZCZFBEaVpLS0Jr?oc=5",
+     "title": "網傳移工做10年領勞退、懷孕領5.4萬 勞動部逐一闢謠澄清"
+    },
+    {
+     "name": "蕃新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kdzNIM1VORWZkSTF3UG9nQlFlOXkzdzVrSXhQb1NvS2pYYUhkQ0xTSnEtSlA2R1lQUFYwdGxIdlVnVy0zNUplNHZaNFVwMFJRYUE?oc=5",
+     "title": "勞動部罕見逐一打假：移工滿10年可領勞退、懷孕領5.4萬元補助均非事實"
+    }
+   ],
+   "score": 40
+  },
+  {
+   "title": "中部海巡三天威力掃蕩查獲失聯移工 另救援3隻保育海龜",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOHRfQ1VPYmoxZGxXcHVqT3ZXY1V0Zkl6TmhJbE95ZWxTZEt5UFFIa3FGMWxsOFJvNDluQ2lOQW1UMXlRV2d1dVdadGJ2TlBTUW9aenhnR1RtUFIydThZTXhGeGhKaHMw?oc=5",
+   "source": "元丰傳媒",
+   "pubDate": "2026-11-26T14:43:00.000Z",
+   "count": 4,
+   "sources": [
+    {
+     "name": "元丰傳媒",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOHRfQ1VPYmoxZGxXcHVqT3ZXY1V0Zkl6TmhJbE95ZWxTZEt5UFFIa3FGMWxsOFJvNDluQ2lOQW1UMXlRV2d1dVdadGJ2TlBTUW9aenhnR1RtUFIydThZTXhGeGhKaHMw?oc=5",
+     "title": "中部海巡三天威力掃蕩查獲失聯移工 另救援3隻保育海龜"
+    },
+    {
+     "name": "ENN台灣電報",
+     "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBYZ01MMjJadnRoLVZuUjFqNkJzalpHa0JWc25lT1gtbUNRSS00MG5kVXpjNTNPSUNoTHc?oc=5",
+     "title": "九合一選舉前中部海巡聯合掃蕩 查獲4名失聯移工、救援3隻海龜"
+    },
+    {
+     "name": "記者爆料網",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqbGVMcmRLbzQycmduOTZKRlBXUDNmR0xGQnROWUlJRGlEY1hYTkJicmRELTdQRHh4UUdjU3pHdDB3UkRTUE1XMjZJUmJSdw?oc=5",
+     "title": "海巡中部威力掃蕩護選情！查獲失聯移工、不法電子煙 還救了3隻海龜"
+    },
+    {
+     "name": "newsdaily.tw",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwc2dHUzg2a1lucG1uZVRwejNKam1USG82dl9HNTRnLUkyNXdIRklKYVNwZnRtOFQ4WUFRMWNyUDUxSWcwXzhyTlhNckgtUQ?oc=5",
+     "title": "海巡中部威力掃蕩護選情！查獲失聯移工、不法電子煙 還救了3隻海龜"
+    }
+   ],
+   "score": 40
   },
   {
    "title": "護理之家爆凌虐疑雲案外案！非法雇用10移工 90住民緊急安置",
@@ -143,56 +198,6 @@
    "score": 40
   },
   {
-   "title": "網傳移工做10年領勞退、懷孕領5.4萬 勞動部逐一闢謠澄清",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhRGl5YkZNNklKN1JLM2VXUDVKN05VMGQwcXlMR2tjLUtfWm00SlR4Y2tNbVhOTUVQM2JudTZkY0JMMEVUcWVRN1owZDMteUZ5NnpUOWNocnNBbHVlRkJkUERpWktLQmvSAWdBVV95cUxQYURpeWJGTTZJSjdSSzNlV1A1SjdOVTBkMHF5TEdrYy1LX1ptNEpUeGNrTW1YTk1FUDNibnU2ZGNCTDBFVHFlUTdaMGQzLXlGeTZ6VDljaHJzQWx1ZUZCZFBEaVpLS0Jr?oc=5",
-   "source": "鏡新聞",
-   "pubDate": "2026-11-27T08:31:24.000Z",
-   "count": 3,
-   "sources": [
-    {
-     "name": "鏡新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhRGl5YkZNNklKN1JLM2VXUDVKN05VMGQwcXlMR2tjLUtfWm00SlR4Y2tNbVhOTUVQM2JudTZkY0JMMEVUcWVRN1owZDMteUZ5NnpUOWNocnNBbHVlRkJkUERpWktLQmvSAWdBVV95cUxQYURpeWJGTTZJSjdSSzNlV1A1SjdOVTBkMHF5TEdrYy1LX1ptNEpUeGNrTW1YTk1FUDNibnU2ZGNCTDBFVHFlUTdaMGQzLXlGeTZ6VDljaHJzQWx1ZUZCZFBEaVpLS0Jr?oc=5",
-     "title": "網傳移工做10年領勞退、懷孕領5.4萬 勞動部逐一闢謠澄清"
-    },
-    {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQWjA0Z3BSSFhrZ2pNS2ZvdG9zR2FtbnBmZ19CTGYxdnh5VWtmR3BPMzNNeGRyZVEycTFWczJhR09MNG1WMFd6SUtiRnpxUEZjeVd6U3BObzdCYVZvU1h0YmJPNWVKMk9UMFFKaFA3RTRVLXkwNTVXdTNtalEyTVhsM1RETWh5YXJKbnNhdFJzaWFPV3ptemYwWVBHVl9ZT01wZk1vRlVBWEM2VVZjTmlxQ1Y1ZFczYWd0am9VcDlSQktiX2RoNFBRN3J2bjdOS1gyRjBtS3NPYTJsaGlYMlNieUlhdGhEV0E1T3V0NTk4VUNubUVPV2Z5OTZPbzl5VFM3T2FJMno0eU90NWxfdnBJUnR5V0Y2UUhBLUROQzJQOVRiQ3JYZXNHd2ptQnY2MWhNWEpZSTl1VXlXUTdmbVdtQlQyTXlGd1ZyVVFDXy1RSC1wcC1iVzQ4OGs3SjYxSXBhQVpRazZmNnJYWDRNcXpBemVlOG4xWjdDXzh0Sk14LXpkNXJRTHFzeGM3eDFoZmlkakFYQkVvak9yS25uU084aTh3?oc=5",
-     "title": "勞動部罕見逐一打假：移工滿10年可領勞退、懷孕領5.4萬元補助均非事實"
-    },
-    {
-     "name": "蕃新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kdzNIM1VORWZkSTF3UG9nQlFlOXkzdzVrSXhQb1NvS2pYYUhkQ0xTSnEtSlA2R1lQUFYwdGxIdlVnVy0zNUplNHZaNFVwMFJRYUE?oc=5",
-     "title": "勞動部罕見逐一打假：移工滿10年可領勞退、懷孕領5.4萬元補助均非事實"
-    }
-   ],
-   "score": 30
-  },
-  {
-   "title": "中部海巡三天威力掃蕩查獲失聯移工 另救援3隻保育海龜",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOHRfQ1VPYmoxZGxXcHVqT3ZXY1V0Zkl6TmhJbE95ZWxTZEt5UFFIa3FGMWxsOFJvNDluQ2lOQW1UMXlRV2d1dVdadGJ2TlBTUW9aenhnR1RtUFIydThZTXhGeGhKaHMw?oc=5",
-   "source": "元丰傳媒",
-   "pubDate": "2026-11-26T14:43:00.000Z",
-   "count": 3,
-   "sources": [
-    {
-     "name": "元丰傳媒",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzOHRfQ1VPYmoxZGxXcHVqT3ZXY1V0Zkl6TmhJbE95ZWxTZEt5UFFIa3FGMWxsOFJvNDluQ2lOQW1UMXlRV2d1dVdadGJ2TlBTUW9aenhnR1RtUFIydThZTXhGeGhKaHMw?oc=5",
-     "title": "中部海巡三天威力掃蕩查獲失聯移工 另救援3隻保育海龜"
-    },
-    {
-     "name": "記者爆料網",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90cEdRalM1eUxLU1JOVGI1RVJrZXdzZ3c5YWtFRVhIR3Q1bS1zMkM4dWY4VXR3SFFIX2pHWV9QYm5xNktobmQ3MGN5MGVfZw?oc=5",
-     "title": "九合一選舉前中部海巡聯合掃蕩 查獲4名失聯移工、救援3隻海龜"
-    },
-    {
-     "name": "newsdaily.tw",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NN0JEYlVDWUlIR192a1V1ejcxakdSRmxPQVZsZTRRMmtJZGpZM2dkVkRwMkt6X3pST0tueWFrb3FVN0JfR29fN1VIZTVFQQ?oc=5",
-     "title": "九合一選舉前中部海巡聯合掃蕩 查獲4名失聯移工、救援3隻海龜"
-    }
-   ],
-   "score": 30
-  },
-  {
    "title": "投票日上班薪水怎麼算？勞動部揭規定「領雙倍薪」",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX19PeUR3bEVvSFJCZFA1bHZob2dtWEVaZU9jUjZjandqNWNBM2hjTEVRSEJiSF94cDlzSWNwU1k3eVNRd201WDU3WDZYZElpY2tZa05JQk5iMGdQMlA5ZTZEUmFEdlBmOGJwM1c2d3JPZi1QSnVTQ0lCU29QSGJMRFp4aFY?oc=5",
    "source": "LINE TODAY",
@@ -210,7 +215,7 @@
      "title": "投票日上班薪水怎麼算？勞動部揭規定「領雙倍薪、雇主不得調移」"
     }
    ],
-   "score": 21.3
+   "score": 20
   },
   {
    "title": "臺南勞工局攜榮剛辦移工藤球賽 球場交流關懷平時生活",
@@ -233,21 +238,21 @@
    "score": 20
   },
   {
-   "title": "提款卡寫密碼還弄丟？越南移工這舉動判無罪",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQTjhyVkRkUnpna2V0VHNTY2JCSUg5SF9Wa3czdjZ0RWU2aVFVSnlueWE4MEJ1YTgwY25WZk9RZlR2djNEYktaX1VTTzhOaGJLZHR6MmZkOGhfTldCVHlZdjFSSFU3Vm91OXZSNW9GbEJOM2o1djhNenNrU3N5VmxsenBmYUNoWEMxWjZiU01ENGhxX3FFekNmXzRfa09kMFM0Z0J2S1ZNckZJRXdmVVgtZ3M0bkpHazdXRXFZajhOLVdMWm90aFlYMmZydmYtWmpmcXFBVktQSUdhWExzVlg3T3hXLXAydEdEcEozcXd1b2ZFSmNLdU9xNmlPWWQ5NzNfUnQ3cUl0em1ma250UmM5eTdrUVdvUGJmU0pabE1wNGlOcWJEMlFmcWVxUC1ZZkZMWjViR0FoYXg?oc=5",
-   "source": "Yahoo新聞",
-   "pubDate": "2026-11-27T06:38:37.000Z",
+   "title": "國1彰化路段重大事故 女移工：遊覽車被重撞兩次…人就受傷了",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82ZnU0c3VsX3l1YXk4SDRybHlyOE9rRUo3OTZiUTgwNU9fc2FEaVBDanhRS2QtNUxGczZXVmZLN1VxNmZucHFsZy1lbHdueWR60gFWQVVfeXFMTWsxZWQyVGs2ZmQ5d2JhQm9QR3dBUG5NZDVIQV9WQTZJcVZRdkhaRlNzS1V6MUlMX0E4VHR0TF9TbS1hOWFLN0FnU2hIaHBzcmRpbFlUZWc?oc=5",
+   "source": "UDN",
+   "pubDate": "2026-11-26T03:25:50.000Z",
    "count": 2,
    "sources": [
     {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQTjhyVkRkUnpna2V0VHNTY2JCSUg5SF9Wa3czdjZ0RWU2aVFVSnlueWE4MEJ1YTgwY25WZk9RZlR2djNEYktaX1VTTzhOaGJLZHR6MmZkOGhfTldCVHlZdjFSSFU3Vm91OXZSNW9GbEJOM2o1djhNenNrU3N5VmxsenBmYUNoWEMxWjZiU01ENGhxX3FFekNmXzRfa09kMFM0Z0J2S1ZNckZJRXdmVVgtZ3M0bkpHazdXRXFZajhOLVdMWm90aFlYMmZydmYtWmpmcXFBVktQSUdhWExzVlg3T3hXLXAydEdEcEozcXd1b2ZFSmNLdU9xNmlPWWQ5NzNfUnQ3cUl0em1ma250UmM5eTdrUVdvUGJmU0pabE1wNGlOcWJEMlFmcWVxUC1ZZkZMWjViR0FoYXg?oc=5",
-     "title": "提款卡寫密碼還弄丟？越南移工這舉動判無罪"
+     "name": "UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82ZnU0c3VsX3l1YXk4SDRybHlyOE9rRUo3OTZiUTgwNU9fc2FEaVBDanhRS2QtNUxGczZXVmZLN1VxNmZucHFsZy1lbHdueWR60gFWQVVfeXFMTWsxZWQyVGs2ZmQ5d2JhQm9QR3dBUG5NZDVIQV9WQTZJcVZRdkhaRlNzS1V6MUlMX0E4VHR0TF9TbS1hOWFLN0FnU2hIaHBzcmRpbFlUZWc?oc=5",
+     "title": "國1彰化路段重大事故 女移工：遊覽車被重撞兩次…人就受傷了"
     },
     {
-     "name": "自由時報",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrb2ZRZkhKTUFHdFNWaDdzdXo0VXVKZEpvLUhlbG96UWRtVkhDb3RtVFJDNVkteHlfOU5ndjA4YVpKZTdqMDhfYjVMbDZxUnJlQkRlR2xSUnNTV1NIWVBTYXd2Nngya2xSbGpKcdIBbEFVX3lxTFBrb2ZRZkhKTUFHdFNWaDdzdXo0VXVKZEpvLUhlbG96UWRtVkhDb3RtVFJDNVkteHlfOU5ndjA4YVpKZTdqMDhfYjVMbDZxUnJlQkRlR2xSUnNTV1NIWVBTYXd2Nngya2xSbGpKcQ?oc=5",
-     "title": "提款卡寫密碼還弄丟？越南移工這舉動判無罪"
+     "name": "LINE TODAY",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5raG5jQ3NEQkhhT2RRaS02bklPUC1rclQ4dElqOUM4RHhJRkhxU09FYkpBVHNHNThhcFVVZ3gwNXFNbHBDaHlSYUNQWERPNTRvQ1VybUVR?oc=5",
+     "title": "國1彰化路段重大事故 女移工：遊覽車被重撞兩次…人就受傷了"
     }
    ],
    "score": 20
@@ -265,19 +270,19 @@
      "title": "苗栗投票傳2起違規！竹南公投票遭攜出 外籍看護陪長者投票竟接手機"
     }
    ],
-   "score": 12
+   "score": 10.6
   },
   {
-   "title": "為何由機構聘僱多名外籍看護及本國照護分班輪流 才是長照正解",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51eURfVC1LUHNfb01FVHhUX3dzVmtxY2lLdFNSYThwb3ZyVHM2Zk5HSzdnZnYzaWVneUlwTUlXcEFXVUlJdmMtbElTZXZodw?oc=5",
-   "source": "新新聞",
-   "pubDate": "2026-11-27T00:10:01.000Z",
+   "title": "提款卡寫密碼還弄丟？越南移工這舉動判無罪",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MMF9NZEk2TXlqX0hFQTlmbjhWVzc3R25aX0xiWnZrRndLVWs5bVYxZFFLYkFnRm1jUFFaYUh4Y19sWEdic01XVkFyUVFnNm1wU0llWmJpLVZmdW1TdElyUXg1NlcyT05U0gFuQVVfeXFMTmdWYjZ4dGpfS2lMem5lRVZ0U3gzaGNXMGpFc1ltWG9XR19DMkp0VU90ZEFaZlA4cFJscGtNUlgtZExDUzhCeTU4MUJUSFNwWkE2Y1hSUk41X3BPYjA5YzJYSmc2MmczTGZfTDV1M2c?oc=5",
+   "source": "自由時報",
+   "pubDate": "2026-11-27T06:21:02.000Z",
    "count": 1,
    "sources": [
     {
-     "name": "新新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51eURfVC1LUHNfb01FVHhUX3dzVmtxY2lLdFNSYThwb3ZyVHM2Zk5HSzdnZnYzaWVneUlwTUlXcEFXVUlJdmMtbElTZXZodw?oc=5",
-     "title": "為何由機構聘僱多名外籍看護及本國照護分班輪流 才是長照正解"
+     "name": "自由時報",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrb2ZRZkhKTUFHdFNWaDdzdXo0VXVKZEpvLUhlbG96UWRtVkhDb3RtVFJDNVkteHlfOU5ndjA4YVpKZTdqMDhfYjVMbDZxUnJlQkRlR2xSUnNTV1NIWVBTYXd2Nngya2xSbGpKcdIBbEFVX3lxTFBrb2ZRZkhKTUFHdFNWaDdzdXo0VXVKZEpvLUhlbG96UWRtVkhDb3RtVFJDNVkteHlfOU5ndjA4YVpKZTdqMDhfYjVMbDZxUnJlQkRlR2xSUnNTV1NIWVBTYXd2Nngya2xSbGpKcQ?oc=5",
+     "title": "提款卡寫密碼還弄丟？越南移工這舉動判無罪"
     }
    ],
    "score": 10
