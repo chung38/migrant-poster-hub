@@ -1,108 +1,38 @@
 {
- "updatedAt": "2026-12-03T21:37:49.439Z",
+ "updatedAt": "2026-12-04T02:30:56.293Z",
  "days": 3,
  "items": [
   {
    "title": "失聯移工情侶找無照業者埋死嬰 中檢起訴涉案5人",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tNXJ5Rnd6bF9ocnZSdGE0cDV0VWVzOE4zOGxLNmxVM05aYXBZczJhMVRGd0NPWDQ1cFgzOHVvOVczVDdLY0gyU2VNaXVWMF9UV0NtUGJxbU9KdG5QM3RB?oc=5",
    "source": "中央社 CNA",
-   "pubDate": "2026-12-03T20:10:00.000Z",
-   "count": 21,
+   "pubDate": "2026-12-04T00:50:00.000Z",
+   "count": 19,
    "sources": [
-    {
-     "name": "中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LcWpsY29CU19iUHlfUW9UbG1IWUlSSGxnWVB3N0JtZEtfdGxoaC1Vd0FfbjhINDlDc2ZmeHN3YUxwWEZBTFVfdWJnU0RHWUZwRXFPeGpucjd1Z1g3Z1luRTRXMkNub3N1Y3ln?oc=5",
-     "title": "橋頭台糖4億出租宅住200移工 挨轟"
-    },
-    {
-     "name": "udn",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82STRlbVZsWUxoTHg0R1BaTkxlYUdtelRZLWotcG9Welc4eTRPeTFCeG1XMVYwTlM4QW5JeWhUbXVOc0FLaGphekFJSTYyV0ZQ0gFWQVVfeXFMTVdjM0VMc0hkUk05b1N0bDBsX2tqb3ZzS3BNS1VKV3owMGdPTHRnNWJxNG1MbjRYU0V3WGVKNVcyVlZEWVVwX1RfZjhPX21xTnh2MGNMalE?oc=5",
-     "title": "橋頭合宜宅變移工宿舍引亂象 邱志偉轟台糖背離初衷限一周提解方"
-    },
-    {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNUzZ2OW9zS0dTc3psbFVVVXNqV05iVkNDeDJFMHBTblFmdV9SbjBES1h0bDRWb3EwZzFJVWc1MG5DVS0weGtaT2tzdmozaWx0amREbndrMXl2T3ZocFJVUTZmRTA4N1BlbjNEbXVCTGdsRzNDSGI5c0tacU9EaURObGV3MTN1TWsyMFFGOVJzSm9zWnpWMFhWcVhpNDdVVDZGODBVcDJzbGZwcmRGSVlma2ZqQzJ4SkZJeVFXWE9EME5zRkZqZ0JpNko3UGplVjRpejFXX1JxUWZvUVVMZzRyUGtELVE2LWpsMUx6Q3BMeWYwRzV6ZlBfVmdiclNQNUFRT01oT2g0Q2sycUt5UDYzbmpGQkstZ1UyYVRUX2NiOGZ3WWZTdTRzSFNmRmJ0SThKaVkwU21WZmNuOXB3Zm5DZjlyeFFvTmxjbVBQU1hPRndTTmtQN2NWbnpxR1BkMGc?oc=5",
-     "title": "說好的青年安居呢？4億青年宅淪移工宿舍 高雄人炸鍋"
-    },
-    {
-     "name": "公視新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UdGlLMmNIVUFIeG5NZmZadHFxeFc4SXh3YTQ0YjhBT1gxRk45aVBTVWdEUk8xZE9KWHQxQm9BV2t6WU9xd3hxUDlZZmg3aVU?oc=5",
-     "title": "橋頭台糖大樓出租住宅 疑成移工宿舍居民籲回歸社宅"
-    },
-    {
-     "name": "自由時報",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBudW5kOFVDUTVRb2Y3LXJXZ3ZVYlIwanRsMlRSV0RGQXFLV2JhZzJQbHliaHVmV1ZBQ055SHhiajRQT0dXSGptb3ZnR2F6M0hPMnBHQnY3Yzg5SUpPcHNGMG02RXhfcThEZzhPcExR0gFuQVVfeXFMUG51bmQ4VUNRNVFvZjctcldndlViUjBqdGwyVFJXREZBcUtXYmFnMlBseWJodWZXVkFDTnlIeGJqNFBPR1dIam1vdmdHYXozSE8ycEdCdjdjODlJSk9wc0YwbTZFeF9xOERnOE9wTFE?oc=5",
-     "title": "留學生變失聯移工「工頭」！越男落網打給女友淚崩：回去馬上結婚"
-    },
-    {
-     "name": "太報 TaiSounds",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Y0xOYXg0YXNMOUN2Q1lMUFdieE1vUXNoQjBXd1NwaFBidzYyb1JDUUxZc1ZpRWwyRGozSEpVZm9tUm1kRFpTME9iU2NjMmVrSEdHNEhFaHJfYWF0NEE?oc=5",
-     "title": "4億台糖住宅變移工宿舍！居民控交通、噪音問題台糖坦言沒想到"
-    },
-    {
-     "name": "中央社 CNA",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tNXJ5Rnd6bF9ocnZSdGE0cDV0VWVzOE4zOGxLNmxVM05aYXBZczJhMVRGd0NPWDQ1cFgzOHVvOVczVDdLY0gyU2VNaXVWMF9UV0NtUGJxbU9KdG5QM3RB?oc=5",
-     "title": "失聯移工情侶找無照業者埋死嬰 中檢起訴涉案5人"
-    },
-    {
-     "name": "華視新聞網",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ORE5tQVBLbTV0QnZNZzU5TVFha25LeEFPQ2xhN1ZSeWkzTENoOWdfc3BJTHc3Rl8ySWIxd2xqODMyT0lQV2wwUTFCTnJLNm8tVFdhYUl1Q0Z3dGJmOThETjhvNmt2akpZY3RFajRrak4?oc=5",
-     "title": "橋頭合宜宅變移工宿舍居民陳情立委台糖：討論解決方案- 綜合"
-    },
-    {
-     "name": "大紀元",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pNE9iWTBnRDhFZTNlUXlQaV9Vd1RSemlKLWIwLU1IbTdzc0pndDNxMnEyQ3lrTGFnZllERnQzaVRMcUg0V1VIWTRra3NpV3BqQWUwekhsSFp5bjdMeU1UQ9IBZkFVX3lxTE1vcUZQdDd5Q2FPNjlHWFFVa2g2elV1WFhoT1ZsdWdyMTZkYTg5amRUNHppUU1wTll1MS1IWV9sWGNMMTZwd1NxYTlqM054SnVZTTZad1hWYmJWRkVYRGxPd1JDQUN2dw?oc=5",
-     "title": "外籍看護缺替代人力 雇主提 5 訴求"
-    },
-    {
-     "name": "鏡新聞",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vV2NfbUhkcngwU1JkbU1wS3FXUVdpTDRuOC1qM1JvRW5UVEFZZlZaSDEwaGJhMVNoenJ0dzhVSGdlaWdMOWtxWFFjRXVBYjJkWmNMUUwyYnlUZmpDRzVfd1JVTld4YUHSAWdBVV95cUxOb1djX21IZHJ4MFNSZG1NcEtxV1FXaUw0bjgtajNSb0VuVFRBWWZWWkgxMGhiYTFTaHpydHc4VUhnZWlnTDlrcVhRY0V1QWIyZFpjTFFMMmJ5VGZqQ0c1X3dSVU5XeGFB?oc=5",
-     "title": "抱死嬰逃離診所 失聯移工夫妻私埋遺體遭收押起訴"
-    },
-    {
-     "name": "暢NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kRUR5dG1wdGlIUVF3ZHQzU2J0VHNNX3JXOC1mc29UWklIeTM0TlpLdkFJQ1NiVGViUGNvTjc5NTVkclR2dXc?oc=5",
-     "title": "躲台4年半當移工工頭 越籍男落網淚喊回國結婚"
-    },
-    {
-     "name": "CMoney",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5neVhPQTRkY1BQTVlwb1MtSUFaMWo3OXZveWF0TmQxdWxRVmJpMnZ0XzY2MVVOZERtX0R0c25VY1pCUUZZbkw3ckd6Zk42MFRKNnRQaElDNGk?oc=5",
-     "title": "外籍看護因不適任、懷孕或失聯導致照護空窗民團5訴求籲納入長照體系- 股市爆料同學會"
-    },
     {
      "name": "UDN",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uYmR0VF9RZGZXdHJKUmlRU3FUYmtOZjRtclZJc1hEZDl5X0ZsNmVubUtRd09EWXNjZHk2RGQzRjVTdW1XT3p1UklpTW1fRVZhdm9SbUZR0gFWQVVfeXFMT25iZHRUX1FkZld0ckpSaVFTcVRia05mNG1yVklzWERkOXlfRmw2ZW5tS1F3T0RZc2NkeTZEZDNGNVN1bVdPenVSSWlNbV9FVmF2b1JtRlE?oc=5",
      "title": "外籍看護因不適任、懷孕或失聯導致照護空窗 民團5訴求籲納入長照體系"
     },
     {
-     "name": "今傳媒 JNEWS",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CUHhQWElSb29sckdOYzFXeFcyRlI4My04NG1xMVZyX1FVclRrNDVIaDl1ck04T2poY2oxMkJxeWJSWEh3RDBvdUg0c0V6MjZLd0HSAVJBVV95cUxOQlB4UFhJUm9vbHJHTmMxV3hXMkZSODMtODRtcTFWcl9RVXJUazQ1SGg5dXJNOE9qaGNqMTJCcXliUlhId0Qwb3VINHNFejI2S3dB?oc=5",
-     "title": "台糖出租宅竟成移工宿舍，邱志偉要求台糖提解決方案"
+     "name": "FTNN新聞",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aYlNGVGhUVG0zb0MyRDlEY2VmNTBVcW1BeEF3T1FBSFFCYWk4NTRmV2RJLU5nQ0ZnMkpEYUJNU2l6WWhrUlljQ09MYw?oc=5",
+     "title": "台糖4億青年宅成移工宿舍！亂象頻傳讓在地居民炸鍋綠委怒批：背離初衷必須追究經濟部、台糖責任"
     },
     {
-     "name": "TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4ek9SV0lDZ2ZsclVRVmtoTEMySnRoWFdGQ3hrR1FQSkh0LWdGSHFtQk53ZU9iV0lnUnBnSWlLNHdQY2dHWkEtSURrb09reWc?oc=5",
-     "title": "越南學生淪逃逸移工4年半 遭逮視訊女友哭喊「回去就結婚」"
+     "name": "鏡週刊Mirror Media",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12RVh2cTFvd01uQnhRcXVGbS1xQjJ1Qzk4cDdTT3FNQzI4R2F0cHdxbDg5MU10VXNxZnNBLTBEUWlxSmp0dWFsYmxraG9CU0ZyendEaHRSUmx6cXc?oc=5",
+     "title": "4億高雄橋頭青年合宜宅「變移工宿舍」！爆移工拿鏡頭拍攝幼兒園惹議 台糖：沒想到會這樣"
     },
     {
-     "name": "三立新聞",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IZkwyeUhla2Z0YzV4Zk5iUXVFR2xWNnJfWG9VamgxRjJqM2JZT3k5RWpsX0xPelJVY3F4a3ZBTnlIRHl1MVpMetIBTEFVX3lxTE9ka0hPRnhJUDlMaU9pOG4tV1pxWW4tdENrWEk3eDV5QWhMUVpzWmp5bWE4TGoxWlR6MHR2bVZHQ0pPaU1iTklHZ2VfQXA?oc=5",
-     "title": "台中男嬰送醫亡！母怕失聯移工身分曝光抱走 花5千元私埋公墓起訴"
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZGNlbm02MzNXem9wbENZcWFwR0NqeEg2ck1IWXE4VnNsOFdra0NwTWVjQU5hYXhLTTJJMExfSlR1ZnVSQkQ5TjBpc0g0Njg2M2RzOEY0al9qb3JDbkQ4N09aNFEyaDFiQkZhYlZPcnNuYkhxOUo5RXlTMkF1d1hUemZEdkN4NVc5aGZzWkNfbEhTVkU0UHViNVE5OUNYQzh1NU1UZmFUZkduTXp4UkEtNGV1dFkxSnpQekhLSHRydk00Z1JkeklkTXRoYjdfMGpncDA4VWI0eFpvR3NBZDFPWV9DakZXelNCQ0phZWVUNUxreEN1b01KWjJSVmxoeURYU1J2aTh4Q2ZFdjJwZ2duRlZsNF9EZkpHMmxEaGp0eURBY0pvSVRTa01tajdBODZWczMzTEx3aVBQWkh4N3d4WlhvazZXS2p6dDNTWFkxZkJ2WjgtcVRqYTJzLXA?oc=5",
+     "title": "抱死嬰逃離診所 失聯移工夫妻私埋遺體遭收押起訴"
     },
     {
-     "name": "台灣好新聞",
-     "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNYkVBSUtTdU91elRrU2Y1WW1GWEpzdHlmYS00VVkxZjI4eUtPUl9zUk00bWdubGVqaXdaVmhzbFhJQkRCODZGY05GSEZFYjdIamd5NGlrM2ppb0hLWVRESnpYQkRMVzBfWVR3OHJxS3JWd3dfcVBjS1RtVkFVMl83X0dITVd0djFpdE9BT1Zqa0hDVklNODlHUzR6NFlKbTZKTmJHaWphUDZlNl9lTktya3RqUU1uQVFMcmlnd1FtTmJuNW5hNW9YVTJYUE5lS3I4V01HamF5bk9tUExaYkJxeEpQVi1nV0gxVGVFdW5IMTdLSTFuS3Itb2s3YjBSXzgyMUJCZVVPdmRLQVdKam9OdF92VG9XaGxNbnUzY1pJYkg1TTY4dFRJSDB2T1o3QVpZS3lnUFlHeDZWSlRRQmhaQ2pua0ZlQWxMS0tveVo1SGE5eUtKcFdjYnFHTzJMdlZkc3RmSlRBdjhGMGxHSXd3RjA5aXBvRnpvZk5ncHdwMlI4OVllMXEwZTl0b3ZPMXhZU0Z0WGU5ZTJCdVdoWVc2UzhjMTB3YTE2dUQzSDlISWxPZDRPZ2lnN2tGUEY?oc=5",
-     "title": "台中警方路檢意外逮3失聯移工 越籍男躲4年半落網淚崩喊：回國就結婚"
-    },
-    {
-     "name": "17news民生好報",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTWjVXaVVSa0czLU5FQzdoZnQ4aE1wS0xha1V3b3NISmVOUnhqYy1weEUxQ25JNzZNcWVzRnkxc1phTUpDWnpjRWtB?oc=5",
-     "title": "台中潭子查獲3名逾期居留移工！越籍工頭藏台4年半 落網吐心聲"
-    },
-    {
-     "name": "LINE TODAY",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYZDJTYU9kYlRXMnZpZGRWci1WMWtnZjRqU2U2dzNGZ0p0aWlPQnhRclN6anJybm1mdE5PYWZGSDc4MEk4OEdMenZhMjNoUE54UGpEcGN3?oc=5",
-     "title": "越南學生淪逃逸移工4年半 遭逮視訊女友哭喊「回去就結婚」"
+     "name": "中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LcWpsY29CU19iUHlfUW9UbG1IWUlSSGxnWVB3N0JtZEtfdGxoaC1Vd0FfbjhINDlDc2ZmeHN3YUxwWEZBTFVfdWJnU0RHWUZwRXFPeGpucjd1Z1g3Z1luRTRXMkNub3N1Y3ln?oc=5",
+     "title": "橋頭台糖4億出租宅住200移工 挨轟"
     },
     {
      "name": "壹蘋新聞網",
@@ -110,55 +40,115 @@
      "title": "男嬰出生夭折！失聯移工找「土公仔」埋公墓 5人遭起訴"
     },
     {
+     "name": "華視新聞網",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ORE5tQVBLbTV0QnZNZzU5TVFha25LeEFPQ2xhN1ZSeWkzTENoOWdfc3BJTHc3Rl8ySWIxd2xqODMyT0lQV2wwUTFCTnJLNm8tVFdhYUl1Q0Z3dGJmOThETjhvNmt2akpZY3RFajRrak4?oc=5",
+     "title": "橋頭合宜宅變移工宿舍居民陳情立委台糖：討論解決方案- 綜合"
+    },
+    {
+     "name": "公視新聞",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UdGlLMmNIVUFIeG5NZmZadHFxeFc4SXh3YTQ0YjhBT1gxRk45aVBTVWdEUk8xZE9KWHQxQm9BV2t6WU9xd3hxUDlZZmg3aVU?oc=5",
+     "title": "橋頭台糖大樓出租住宅 疑成移工宿舍居民籲回歸社宅"
+    },
+    {
+     "name": "中央社 CNA",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tNXJ5Rnd6bF9ocnZSdGE0cDV0VWVzOE4zOGxLNmxVM05aYXBZczJhMVRGd0NPWDQ1cFgzOHVvOVczVDdLY0gyU2VNaXVWMF9UV0NtUGJxbU9KdG5QM3RB?oc=5",
+     "title": "失聯移工情侶找無照業者埋死嬰 中檢起訴涉案5人"
+    },
+    {
+     "name": "太報 TaiSounds",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90Y0xOYXg0YXNMOUN2Q1lMUFdieE1vUXNoQjBXd1NwaFBidzYyb1JDUUxZc1ZpRWwyRGozSEpVZm9tUm1kRFpTME9iU2NjMmVrSEdHNEhFaHJfYWF0NEE?oc=5",
+     "title": "4億台糖住宅變移工宿舍！居民控交通、噪音問題台糖坦言沒想到"
+    },
+    {
+     "name": "自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCT0IwRmVTUUdlSUNxSDFVREhQRFh6YzVpMnJUS25IcTh1RlhabEVEWmVtc0ltVU1lOHVEZ2xfMkNTbF9aOUVKblNDaHd3Sk1vNGpFRmw5MmlHM04xUkx4eDI3RXh5cFE20gFuQVVfeXFMUEhUbEVyVlNJSGNtUF8xN0pHcXF5RjBYY2dISW5DbTRmcGY0aDJNZi1qeWxTZzdxM3VkTjNfaWtfbTd6UlJRTUtzT3ZjWXhvVlVSRWV0a3QzdG5SbVktN3dmN2NrMG1TT3RVZENJa1E?oc=5",
+     "title": "逃逸移工產子夭折棄屍！仲介牽線找土公仔埋公墓 中檢起訴5人"
+    },
+    {
+     "name": "今傳媒 JNEWS",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CUHhQWElSb29sckdOYzFXeFcyRlI4My04NG1xMVZyX1FVclRrNDVIaDl1ck04T2poY2oxMkJxeWJSWEh3RDBvdUg0c0V6MjZLd0HSAVJBVV95cUxOQlB4UFhJUm9vbHJHTmMxV3hXMkZSODMtODRtcTFWcl9RVXJUazQ1SGg5dXJNOE9qaGNqMTJCcXliUlhId0Qwb3VINHNFejI2S3dB?oc=5",
+     "title": "台糖出租宅竟成移工宿舍，邱志偉要求台糖提解決方案"
+    },
+    {
+     "name": "大紀元",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pNE9iWTBnRDhFZTNlUXlQaV9Vd1RSemlKLWIwLU1IbTdzc0pndDNxMnEyQ3lrTGFnZllERnQzaVRMcUg0V1VIWTRra3NpV3BqQWUwekhsSFp5bjdMeU1UQ9IBZkFVX3lxTE1vcUZQdDd5Q2FPNjlHWFFVa2g2elV1WFhoT1ZsdWdyMTZkYTg5amRUNHppUU1wTll1MS1IWV9sWGNMMTZwd1NxYTlqM054SnVZTTZad1hWYmJWRkVYRGxPd1JDQUN2dw?oc=5",
+     "title": "外籍看護缺替代人力 雇主提 5 訴求"
+    },
+    {
+     "name": "暢NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RN0RiVFdsQ0ZfeU4zbTZtWHo4R0ZRTm5UbzhzVng2R20wbkNaSGZRcnB4YUF4SDh1a3RPWG5KUkRuZHZiX1E?oc=5",
+     "title": "男嬰遺體遭私埋！失聯移工父母花5000元處理 檢方起訴5人求重刑"
+    },
+    {
+     "name": "CMoney",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5neVhPQTRkY1BQTVlwb1MtSUFaMWo3OXZveWF0TmQxdWxRVmJpMnZ0XzY2MVVOZERtX0R0c25VY1pCUUZZbkw3ckd6Zk42MFRKNnRQaElDNGk?oc=5",
+     "title": "外籍看護因不適任、懷孕或失聯導致照護空窗民團5訴求籲納入長照體系- 股市爆料同學會"
+    },
+    {
      "name": "鏡報",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xR1UyMEFzUHVJZWNlbldMSEV3Mnc1TkVXb3FReEcwcHBOUU9yX2QxUGxqVF80NWdYZWtXbjlMLVJsRVI0TV9SMFpBTXZOeWRTMjhZ?oc=5",
      "title": "逃逸移工產子夭折竟棄屍！運將牽線7000元買通無照「土公仔」 公墓埋嬰屍"
+    },
+    {
+     "name": "TVBS新聞",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yTjFOTnJSRjM0WU1CblpxNk1CWm16Unlpd1NvTXo2blJDMFJwem9vcUxyRzlwUmYyYks0Mk9RQ3F2Q0xQeV94Y2pqTWRXSzQ?oc=5",
+     "title": "怕失聯身分曝光！逃逸移工偷抱走夭折男嬰 花5千找無照土公仔掩埋"
+    },
+    {
+     "name": "三立新聞",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IZkwyeUhla2Z0YzV4Zk5iUXVFR2xWNnJfWG9VamgxRjJqM2JZT3k5RWpsX0xPelJVY3F4a3ZBTnlIRHl1MVpMetIBTEFVX3lxTE9ka0hPRnhJUDlMaU9pOG4tV1pxWW4tdENrWEk3eDV5QWhMUVpzWmp5bWE4TGoxWlR6MHR2bVZHQ0pPaU1iTklHZ2VfQXA?oc=5",
+     "title": "台中男嬰送醫亡！母怕失聯移工身分曝光抱走 花5千元私埋公墓起訴"
+    },
+    {
+     "name": "LINE TODAY",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yak03MkxnWW1mbXNOVzd2ZkNzWTVFVDB6QkFGeXI5UldJOWhtdEk5MDZyMWt2S2I1aU01bVNqRWE4ZklYb1JkMDZtTV9FOEdYRjVTU1R3?oc=5",
+     "title": "橋頭合宜宅變移工宿舍 居民陳情立委 台糖：討論解決方案"
     }
    ],
-   "score": 213.8
+   "score": 193.7
   },
   {
-   "title": "非法移工酒駕肇事還想逃 警緊追半小時飛撲壓制逮人",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KVzllZFR3WVh6OEJHdV9TS3l1UVg3TXRoZjYtT201SjVnY25mSDl3ckVuRzdrZXhBcDlhbTZJTjdOZTlneDhFT2tkeG5IRVdkTGJ2b3VSalpoaDZRX0HSAV5BVV95cUxNSlc5ZWRUd1lYejhCR3VfU0t5dVFYN010aGY2LU9tNUo1Z2NuZkg5d3JFbkc3a2V4QXA5YW02SU43TmU5Z3g4RU9rZHhuSEVXZExidm91UmpaaGg2UV9B?oc=5",
-   "source": "鏡新聞",
-   "pubDate": "2026-12-03T05:44:58.000Z",
-   "count": 4,
+   "title": "留學生變失聯移工「工頭」！越男落網打給女友淚崩：回去馬上結婚",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wMHJRZ2JCQW9BUUxqLU03bmdVdmYySlo3Z1FtVVVuRFZiTmtOYzVmQTduT19Rd1MwT2lncERHaWlYSWxBTjc3VVJfa2toTTRtR2NsQnNfOXhnNGRkM2FjODU3d2xZdmMy0gFuQVVfeXFMUG51bmQ4VUNRNVFvZjctcldndlViUjBqdGwyVFJXREZBcUtXYmFnMlBseWJodWZXVkFDTnlIeGJqNFBPR1dIam1vdmdHYXozSE8ycEdCdjdjODlJSk9wc0YwbTZFeF9xOERnOE9wTFE?oc=5",
+   "source": "自由時報",
+   "pubDate": "2026-12-03T08:48:55.000Z",
+   "count": 5,
    "sources": [
     {
-     "name": "鏡新聞",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KVzllZFR3WVh6OEJHdV9TS3l1UVg3TXRoZjYtT201SjVnY25mSDl3ckVuRzdrZXhBcDlhbTZJTjdOZTlneDhFT2tkeG5IRVdkTGJ2b3VSalpoaDZRX0HSAV5BVV95cUxNSlc5ZWRUd1lYejhCR3VfU0t5dVFYN010aGY2LU9tNUo1Z2NuZkg5d3JFbkc3a2V4QXA5YW02SU43TmU5Z3g4RU9rZHhuSEVXZExidm91UmpaaGg2UV9B?oc=5",
-     "title": "非法移工酒駕肇事還想逃 警緊追半小時飛撲壓制逮人"
+     "name": "自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wMHJRZ2JCQW9BUUxqLU03bmdVdmYySlo3Z1FtVVVuRFZiTmtOYzVmQTduT19Rd1MwT2lncERHaWlYSWxBTjc3VVJfa2toTTRtR2NsQnNfOXhnNGRkM2FjODU3d2xZdmMy0gFuQVVfeXFMUG51bmQ4VUNRNVFvZjctcldndlViUjBqdGwyVFJXREZBcUtXYmFnMlBseWJodWZXVkFDTnlIeGJqNFBPR1dIam1vdmdHYXozSE8ycEdCdjdjODlJSk9wc0YwbTZFeF9xOERnOE9wTFE?oc=5",
+     "title": "留學生變失聯移工「工頭」！越男落網打給女友淚崩：回去馬上結婚"
     },
     {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNNGQzYkExVFQ4NEF2d3BUMWg0OVpGcE1Ocy1QMDRaTVg2Qk50ZkdHUHZHTElJNnk5Y2pBNmF3SGxramp0Y1VUWHBKZnNnWVFxQVpWb180MjUxOEVxWnJKV0xSczNyVi1BZXFSUnpwdEViUEMzSXpRLTRscUo1VWRsMTJVMHF1YkhkRWdsYnByZXZ0cDFBN2FBUUNMTF9jY3k2djE5c2JLMHU0WldEQ3lJSDVvcjFPbHozLVBxNmNUTmFGVldkQjV2RjhQQXllaWRveEFPd1FFYlNib0FOaWdnZTZaWlFfandFajlhRC12S25IT1h0cG5WOVJNYTVScWVWVjg2LWdlcTkxVjMzVnFESXBjRFMyb1NvaTI1RkVoYmhJdzN4bnpXU1dHQjk4TThvYk5GcWNUYk5hcDF6MWxlM0pPcEFMeVpzdjNVcE9LWl94eGVTOW02Y050OGJRQmVvazY1SVlleEJMd3JlaVRSakhRWkZxX1c5blE0cFVZaWw5N0M3Z2ZvUi1OdklBZw?oc=5",
-     "title": "非法移工酒駕肇事還想逃 警緊追半小時飛撲壓制逮人｜#鏡新聞"
+     "name": "台灣好新聞",
+     "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNYkVBSUtTdU91elRrU2Y1WW1GWEpzdHlmYS00VVkxZjI4eUtPUl9zUk00bWdubGVqaXdaVmhzbFhJQkRCODZGY05GSEZFYjdIamd5NGlrM2ppb0hLWVRESnpYQkRMVzBfWVR3OHJxS3JWd3dfcVBjS1RtVkFVMl83X0dITVd0djFpdE9BT1Zqa0hDVklNODlHUzR6NFlKbTZKTmJHaWphUDZlNl9lTktya3RqUU1uQVFMcmlnd1FtTmJuNW5hNW9YVTJYUE5lS3I4V01HamF5bk9tUExaYkJxeEpQVi1nV0gxVGVFdW5IMTdLSTFuS3Itb2s3YjBSXzgyMUJCZVVPdmRLQVdKam9OdF92VG9XaGxNbnUzY1pJYkg1TTY4dFRJSDB2T1o3QVpZS3lnUFlHeDZWSlRRQmhaQ2pua0ZlQWxMS0tveVo1SGE5eUtKcFdjYnFHTzJMdlZkc3RmSlRBdjhGMGxHSXd3RjA5aXBvRnpvZk5ncHdwMlI4OVllMXEwZTl0b3ZPMXhZU0Z0WGU5ZTJCdVdoWVc2UzhjMTB3YTE2dUQzSDlISWxPZDRPZ2lnN2tGUEY?oc=5",
+     "title": "台中警方路檢意外逮3失聯移工 越籍男躲4年半落網淚崩喊：回國就結婚"
     },
     {
-     "name": "壹蘋新聞網",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45S2RlSkhtYUhwYUp6M1luUFY0M2hhS3RJUmRlN2htVG91TEIzZU1NYnBoRHlqNzNmNm5BcWw1YVNPbFFOVDF6WFpIT0ttU1UyRlJ5cWJoZXpyREJNd1A0MHB0OWZ6ODlKa1VHLW9FV0VJQUhEdGFMRkNPeEhmbWM?oc=5",
-     "title": "休旅車撞教練車！ 肇事者想跑被攔 一查竟是失聯移工還酒駕"
+     "name": "暢NEWS",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kRUR5dG1wdGlIUVF3ZHQzU2J0VHNNX3JXOC1mc29UWklIeTM0TlpLdkFJQ1NiVGViUGNvTjc5NTVkclR2dXc?oc=5",
+     "title": "躲台4年半當移工工頭 越籍男落網淚喊回國結婚"
     },
     {
-     "name": "Mobile01",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fc2xDeUZmd3AzWWxWVnZxa0M4b25QNUx4eFBxbzNkTmJaYjY1bUFicHlXcFJlSE5iQWx1SXBZcFN2MFRHdmdXZGNlN3JxM3JTbjhOeVZ0Tk9FR0N0R0lzd1prb0FFbHFkOEZqdQ?oc=5",
-     "title": "台南 外籍 失聯移工酒駕 肇事......🏃 🏃"
+     "name": "LINE TODAY",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYZDJTYU9kYlRXMnZpZGRWci1WMWtnZjRqU2U2dzNGZ0p0aWlPQnhRclN6anJybm1mdE5PYWZGSDc4MEk4OEdMenZhMjNoUE54UGpEcGN3?oc=5",
+     "title": "越南學生淪逃逸移工4年半 遭逮視訊女友哭喊「回去就結婚」"
+    },
+    {
+     "name": "蕃新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1YTBLcnU5bGJGOFJDbjdEaVRDMUppenJ2MlFaWGZrcE9sblp0UWxmVUpSUXdyUURzbEQ3NWE1OFNhMDJoU2JxNlVQRFZkSmZ2MGc?oc=5",
+     "title": "台中潭子查獲3名逾期居留移工！越籍工頭藏台4年半 落網吐心聲"
     }
    ],
-   "score": 41.4
+   "score": 51
   },
   {
-   "title": "印度移工選後要來了？7,286人在台真相曝光，勞動部最新回應",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vNEZ5eHA2bWxPd0lMX1NoY2N6S3BkTmhVc3ZFVmlQS0RGMXlRTjdvUTJNeUZMUGFMMVN0ZHNmdjg5WHdaQWsw?oc=5",
-   "source": "migrant.tw",
+   "title": "印度移工選後要來了？為何路上印度人好像變多了 勞動部最新進度、居留人數一次看",
+   "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOOW4tSHhsbG5CemllSkQwS2R2SDNSM1BQajFOX1JkUFVtYVNQa3YwWDdVV08yY0M4SWtXU1ZVeWtRSnhPQ2VMaXdGalR1bVhaNi03N1RNeFVCUl9Fem4xcHhrUmY0RVZ5MXlLQXIxb09PZFVocDZLWlNBY1Vra3Y0d1BnLXN3WkhRaENjTTktZEh1eXFlR1EtWUhDekpQbGE4QXEtajVZbENMcWppNGtySUxxRFFOUWxMSWY2cUxMdFR1LXJtMS0ybGlfbTd3ZzJTNXVqY3o2ZFdSTjFTVnYxRTRYUXZiYXhMQUtxRUpBdWtDUVdRUC1TUEdWUENHN2QzMkxmVkFCTk8wNjlDTEFWVEVFWHFSb2VqNndoRUxJVWVsRkstYXJ0V1A4dnlGZjNVRFBCNzh1NzE5eFMxOWhOVUJfTGRlbWRkczN6N2NJVXgzblVaellPRzZLSlI2OHNwQktLLTlZSW0wNXN1MTQwSlpmYUVDQjNEYVdMZ1dyMjVaVG5Ld2JJWGxfWmNQcGVtSC1UNmxfT1Y1aFV4Ukh3Yy1INTRlZ1ZKeVMzSkY4UUFCa1hZZXk4REljYm1HbFphVktHZ3hXOV9zSUhoX2VXd0puSHZ5NGRfbmtXSXdITkJ4WkUwdzB1SGNNbXNuU3JV?oc=5",
+   "source": "Yahoo新聞",
    "pubDate": "2026-12-02T05:17:09.000Z",
    "count": 3,
    "sources": [
-    {
-     "name": "migrant.tw",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vNEZ5eHA2bWxPd0lMX1NoY2N6S3BkTmhVc3ZFVmlQS0RGMXlRTjdvUTJNeUZMUGFMMVN0ZHNmdjg5WHdaQWsw?oc=5",
-     "title": "印度移工選後要來了？7,286人在台真相曝光，勞動部最新回應"
-    },
     {
      "name": "Yahoo新聞",
      "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOOW4tSHhsbG5CemllSkQwS2R2SDNSM1BQajFOX1JkUFVtYVNQa3YwWDdVV08yY0M4SWtXU1ZVeWtRSnhPQ2VMaXdGalR1bVhaNi03N1RNeFVCUl9Fem4xcHhrUmY0RVZ5MXlLQXIxb09PZFVocDZLWlNBY1Vra3Y0d1BnLXN3WkhRaENjTTktZEh1eXFlR1EtWUhDekpQbGE4QXEtajVZbENMcWppNGtySUxxRFFOUWxMSWY2cUxMdFR1LXJtMS0ybGlfbTd3ZzJTNXVqY3o2ZFdSTjFTVnYxRTRYUXZiYXhMQUtxRUpBdWtDUVdRUC1TUEdWUENHN2QzMkxmVkFCTk8wNjlDTEFWVEVFWHFSb2VqNndoRUxJVWVsRkstYXJ0V1A4dnlGZjNVRFBCNzh1NzE5eFMxOWhOVUJfTGRlbWRkczN6N2NJVXgzblVaellPRzZLSlI2OHNwQktLLTlZSW0wNXN1MTQwSlpmYUVDQjNEYVdMZ1dyMjVaVG5Ld2JJWGxfWmNQcGVtSC1UNmxfT1Y1aFV4Ukh3Yy1INTRlZ1ZKeVMzSkY4UUFCa1hZZXk4REljYm1HbFphVktHZ3hXOV9zSUhoX2VXd0puSHZ5NGRfbmtXSXdITkJ4WkUwdzB1SGNNbXNuU3JV?oc=5",
@@ -168,6 +158,11 @@
      "name": "風傳媒",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vazRLZmhKYXBySnktZDUxbGRwSU5IdHJ6dnZVdVpXWkFUc1htQkNPNWVXcVg2NVVyeVZHcUlZUk9yRWxQbUJMSmt1V05Udw?oc=5",
      "title": "印度移工選後要來了？為何路上印度人好像變多了勞動部最新進度、居留人數一次看"
+    },
+    {
+     "name": "migrant.tw",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vNEZ5eHA2bWxPd0lMX1NoY2N6S3BkTmhVc3ZFVmlQS0RGMXlRTjdvUTJNeUZMUGFMMVN0ZHNmdjg5WHdaQWsw?oc=5",
+     "title": "印度移工選後要來了？7,286人在台真相曝光，勞動部最新回應"
     }
    ],
    "score": 30
@@ -190,7 +185,7 @@
      "title": "國際身障日重症失能家庭遞求生書 雇主協會：衛福部別再與勞動部互踢「人肉皮球」"
     }
    ],
-   "score": 21.5
+   "score": 20.7
   },
   {
    "title": "失聯移工降至8.8萬人 洪申翰：多年來首見下降",
@@ -213,6 +208,66 @@
    "score": 20
   },
   {
+   "title": "移工來台數日就逃跑！月薪4倍誘惑大 9萬黑工僅600人抓",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44RFRSUXJOWVRnNUZWQW9rMjEtOVJkek56NS1HNkpaTGljdFZROGxsLWJscGR2OW9tc1NIcTNJMFlhRmkwS0pnUlF0ZHJqdVBNRGUwakdn?oc=5",
+   "source": "LINE TODAY",
+   "pubDate": "2026-12-02T10:54:53.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "LINE TODAY",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44RFRSUXJOWVRnNUZWQW9rMjEtOVJkek56NS1HNkpaTGljdFZROGxsLWJscGR2OW9tc1NIcTNJMFlhRmkwS0pnUlF0ZHJqdVBNRGUwakdn?oc=5",
+     "title": "移工來台數日就逃跑！月薪4倍誘惑大 9萬黑工僅600人抓"
+    },
+    {
+     "name": "TVBS新聞",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pdlAwNkNlV0Q5MVU3QVRQQkhRM0xSYnAyMWozcUF0SkJOU21Od08xMXdlRU1TUTlRUkRvbjdUUG5fMDJHQ2Y4NWtWZ3oyalk?oc=5",
+     "title": "移工來台數日就逃跑！月薪4倍誘惑大 9萬黑工僅600人抓"
+    }
+   ],
+   "score": 20
+  },
+  {
+   "title": "僱員再培訓修訂草案三讀通過 勞聯冀維持基層培訓資源 勿變「高才外勞培訓局」",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUWM0eHg1eHVxVkkzTnhTT09jWlZQdVVmNjNRcmlmRU15TXlYZ3N1S3pIa2lrNUFGNGI1YmxBQWhfQk5XWGplSm1kTVJlSmpFV1BMbFlpb0RGVTl1YWxWQ3QzWDl4NnUyQ0FrdDEyX1dBSXN0YWp6MmU0cHJhZUdWR0hrOVN5MHp3SjVteGNBcWd3bkVZRTVqV0FPMl93WU5HdTFJNWt5WGlqTGNPUlBnYnNvRks2SGdmSGVrR1FNdXg4eUUzR0pRbG9ha0RSLUxHWnBhNFhoWFM2NjlSWE9KR0V5aDZtRV9zd0xmQWtaQnJ3dm40V2840gGMAUFVX3lxTE54Ylk1YWlzUHRFbkNKVWRhU3B2Q1RZcXNUSmNzNmV4T3BXMm5ucnJQWEYtdk4wVFhCbkRlNEpPUVByNjU5bngwOEtZaFBDWkRBdGpzMlFOT2tNQlhTbEZBVlg0R3pCdEwyTXdheVNVLURhMm5XY1k5MVNESmxKWlFCY0hPTlN6bm52a1BR?oc=5",
+   "source": "singtao.ca",
+   "pubDate": "2026-12-02T09:50:41.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "singtao.ca",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOUWM0eHg1eHVxVkkzTnhTT09jWlZQdVVmNjNRcmlmRU15TXlYZ3N1S3pIa2lrNUFGNGI1YmxBQWhfQk5XWGplSm1kTVJlSmpFV1BMbFlpb0RGVTl1YWxWQ3QzWDl4NnUyQ0FrdDEyX1dBSXN0YWp6MmU0cHJhZUdWR0hrOVN5MHp3SjVteGNBcWd3bkVZRTVqV0FPMl93WU5HdTFJNWt5WGlqTGNPUlBnYnNvRks2SGdmSGVrR1FNdXg4eUUzR0pRbG9ha0RSLUxHWnBhNFhoWFM2NjlSWE9KR0V5aDZtRV9zd0xmQWtaQnJ3dm40V2840gGMAUFVX3lxTE54Ylk1YWlzUHRFbkNKVWRhU3B2Q1RZcXNUSmNzNmV4T3BXMm5ucnJQWEYtdk4wVFhCbkRlNEpPUVByNjU5bngwOEtZaFBDWkRBdGpzMlFOT2tNQlhTbEZBVlg0R3pCdEwyTXdheVNVLURhMm5XY1k5MVNESmxKWlFCY0hPTlN6bm52a1BR?oc=5",
+     "title": "僱員再培訓修訂草案三讀通過 勞聯冀維持基層培訓資源 勿變「高才外勞培訓局」"
+    },
+    {
+     "name": "星島頭條",
+     "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPNTB4RDZIbU5VeWlLRU45eXBHUXh3NHJ4TlY1Z09EOWwyWXdEcHJLVUxGMmRhMFdHaWpONmJxZHBuRkVkUkp4UzhGSDVJbUQ4R3d5RXJDb0JXTEgyVmQtdy1IbmRMbTUxZTdQc3RKSWN2RndNLWtFV0g0LUxZZGg2RWR5ZUdXY3BoN0NVc1R0X2xMZnVHQnRVRjRCMkNRMGRma19Sc2ZmVVpRZ1hnTklBQ3RXN3k3VDJhN1lvZm1NdC1nTHZkdGhKZ3BwV2VpLTVXZTRiTURxdlo2bUNtc1lBQXZ2UUhtWG41V192VHZ1cTdYdmU2SHctUVU5Vnp6M0stcW9xMWJkbDE0RC1MWEFid01BS0pGX1MwTzd3LXRpdER4aFpDOXBSV2V0T3hPeDdYczZCcE1zS0E4YlNzYVdENHo1LU5ValFCS0VpS3NYMXpLWjUyQi01b2RFQXZ5SXI0dzFjb19wVkNRc3Z2OWF2aExvLWZOdjh4U3c4eDN6N2h4TEVWVjFURkZWZENPVUpoZS1WcERwX1p0RlhxNjRzWE03LXZNc2pEalZXN2N0VlFhdGFKRXV1Vkxpelc0aThFZ1dyTkRYV2VVQll5ZWRYTHBldmViT1ZhVTBMZkNzSGpQQlJ3Zmc?oc=5",
+     "title": "僱員再培訓修訂草案三讀通過 勞聯冀維持基層培訓資源 勿變「高才外勞培訓局」"
+    }
+   ],
+   "score": 20
+  },
+  {
+   "title": "網瘋傳千人印度移工已來台？《台灣事實查核中心》揭真相",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCU3ZkVDFHVXVVUnhpU1dFSEJacU0tTmNLWnlVNm12VU0tUmhIREtEVjFSN1lYVzJLYlpQQzRaZ29uVDhaQS1FdFlvOXBBQjJGZ1hsQQ?oc=5",
+   "source": "東森新聞",
+   "pubDate": "2026-12-01T03:28:33.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "東森新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCU3ZkVDFHVXVVUnhpU1dFSEJacU0tTmNLWnlVNm12VU0tUmhIREtEVjFSN1lYVzJLYlpQQzRaZ29uVDhaQS1FdFlvOXBBQjJGZ1hsQQ?oc=5",
+     "title": "網瘋傳千人印度移工已來台？《台灣事實查核中心》揭真相"
+    },
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQODJyUmdJaDhTeklJVEowcnFWbXo2dHFzdTBHLUdvdVJsSDMyc0FaM2R6a0ZoOXhEemVYUUpEVWJRSFVvN3BRdEV6V0hjcTZXbHlLSWI1eGJFTTJUcVc4Qm5mQUpFRERGR2d5cU91VV9Fa2Y3MnNGQnNmd0tITkhta2RKREhETUZIN2NSLUxqVHcyMVdRanlHeTk1a21oN2tjLXlLeXlmX2d4c1JlUlhCR0xtMlhOUEVGQ2F2dm9fQUlaM1pvZzhIU21nQmZHQ2l1VlBvak5zbUI5dmRBT2hxb3NZOHN4QTN4ODRTWmZwQjFLR2IyOEx6WndvLW9WQmFXTmVWT1E0QVJkMWZ6Z2k4U2NkRkdkY3E3dVA1V3BqV05oRmRmNmpRMnZIb2F1eTN5eU81Q2xRcDJmUExMOWRKVlZ4X2EtV2RMNWd6cDBWLWlkRF9Pa3c3UjBSYktoZjVBVDFwTUJtcThQQQ?oc=5",
+     "title": "網瘋傳千人印度移工已來台？《台灣事實查核中心》揭真相"
+    }
+   ],
+   "score": 20
+  },
+  {
    "title": "卑詩鄉間雜貨店牽出外勞違規案 涉事公司遭罰15.6萬元",
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNU1dCd3VEd2Jla0Y4V0JiU0VUNlk2WjYxZk9iNHNkQ0Y3SElCWF8xb21PWmdIOTdUWnMtSW1RMXJwblI2bU8yRWhzWVBXTERqczNRLXUzc0NmdjU3V3d3Y3NuMlB5S2lqcTJ3LWJFQ0w4MHRVOGNnejNkNTVtVS1LU0dGVGZOd0ptS3JPdU1ra2lWbkk4R2sxWEY5QkJfWk5Xd1NuQ3RKcDIxRzFNbWt4QjZTWlVpbWdEWlJ2YzVfVllzeU1KZnhQeWd6NkxkOW1tZ0puOHREMzl2RWVrOW5tNFZXcXVvdjRVWThMbmlyNVVJR2dvM2ZVYUxzeWxiMkhCTmpr0gGKAUFVX3lxTE5kS1hLY09Fa0Z5cFJhai15MGtBUnZJVHVfVTFtNk93WkhWNHptVHhDX1AtbUJ3ejI2M09Da0xBZWVRYUREUEhvaUtJcDlJdkFycTdNcUFnV0hIOFc1bW1LMy1IYXN0LV82ajJ5RzNpZDliaVczUWthclN4TExCQ0FaZFl4dVdKMU04QQ?oc=5",
    "source": "singtao.ca",
@@ -225,58 +280,13 @@
      "title": "卑詩鄉間雜貨店牽出外勞違規案 涉事公司遭罰15.6萬元"
     }
    ],
-   "score": 13.5
-  },
-  {
-   "title": "外籍看護工缺訓練！雇主團體籲設淘汰機制 衛福部：持續檢討",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SZnJrbDh0dTY4X05ENEJVTVVTWFR5cGlDQVVTVy1WVmUwTUw0SmF2cjQ4NWg3SDhjdUU4VF85M2JCUWhaak1hREVSR3ZTUVdLTjdRTHhSd0ZFSE9jYUN0V0JCOVrSAWpBVV95cUxNeTV4QjV4SEZaM01fcnZjNzU1TW1IN3ZJVzkxcWwtRnpVNWdQelcxVDNkQW1FLW5ORjdteWNFVVRGS3U3MnpuTC1vNExQVGdsUE9nelJXMzByTkt2X2pxTmtMUENBOUNsMlhn?oc=5",
-   "source": "自由時報",
-   "pubDate": "2026-12-03T06:25:52.000Z",
-   "count": 1,
-   "sources": [
-    {
-     "name": "自由時報",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SZnJrbDh0dTY4X05ENEJVTVVTWFR5cGlDQVVTVy1WVmUwTUw0SmF2cjQ4NWg3SDhjdUU4VF85M2JCUWhaak1hREVSR3ZTUVdLTjdRTHhSd0ZFSE9jYUN0V0JCOVrSAWpBVV95cUxNeTV4QjV4SEZaM01fcnZjNzU1TW1IN3ZJVzkxcWwtRnpVNWdQelcxVDNkQW1FLW5ORjdteWNFVVRGS3U3MnpuTC1vNExQVGdsUE9nelJXMzByTkt2X2pxTmtMUENBOUNsMlhn?oc=5",
-     "title": "外籍看護工缺訓練！雇主團體籲設淘汰機制 衛福部：持續檢討"
-    }
-   ],
-   "score": 11.5
-  },
-  {
-   "title": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYllKWVFOQ1BxM2tncXdQVU1DbFFqSjdTUUVzUW1JcllDUTkyNVJfNVM0cXlMdlNIV2lKSGdyV0stSWZUdDE5elZPYzlOLWRkV3NCMmEwUXl5bnMyWHpSZjAyaXV3YU5EWHJWWVB2eU9taVVraTZHQnAtZXY1c2JiTzVpVkF0eWhr?oc=5",
-   "source": "富聯網",
-   "pubDate": "2026-12-03T05:40:00.000Z",
-   "count": 1,
-   "sources": [
-    {
-     "name": "富聯網",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYllKWVFOQ1BxM2tncXdQVU1DbFFqSjdTUUVzUW1JcllDUTkyNVJfNVM0cXlMdlNIV2lKSGdyV0stSWZUdDE5elZPYzlOLWRkV3NCMmEwUXl5bnMyWHpSZjAyaXV3YU5EWHJWWVB2eU9taVVraTZHQnAtZXY1c2JiTzVpVkF0eWhr?oc=5",
-     "title": "《新聞分析》印度人口紅利 移工、台商投資催生直航新商機"
-    }
-   ],
-   "score": 11.3
-  },
-  {
-   "title": "毒移工好爽1／9移工吸安拒離境！ 吃住雇主買單全民冤大頭",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpWHpuVjVBa3M0c3ZiUzRGWnFRU1dBeDlSOGFUVXdtM2VfUk5DZ21pV3djTW8xeXRKU2hQVHp3SjYwZENjZzBZVzkydWJCQjjSAVRBVV95cUxPYXVUR1hMeF9BVk1pQW9IVmItMzFoVlpzYXhIaktlU0t0TGZ6TGZ5R3BaZ2ZwU1NZY3NnaFZCYmVGc1hOZENEUGJxSGpESm4zeWREWmE?oc=5",
-   "source": "CTWANT",
-   "pubDate": "2026-12-02T22:00:00.000Z",
-   "count": 1,
-   "sources": [
-    {
-     "name": "CTWANT",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80Z1JQME9Sc2JKcERUcnpPLWZ0QlZnYVpGb0loWm03VXZsSldVbnBsVGJqT29ZSUpGSXJMb1huM0RWTmJYNXd5MDZfVWJQZ0nSAVRBVV95cUxQM2xLMlEtWmkzZUM5eVpYdTFLOGlUa1JDeXBIN2N5akU5aGFnNXZkSWppellmWEJrcGlTd0hWM053aWdnaWRfbTZqNEZjTnJ0Q0FzTnU?oc=5",
-     "title": "毒移工好爽2／5年狂領就安基金1.47億 勞工法規竟成免遣返金牌"
-    }
-   ],
-   "score": 10.1
+   "score": 12.7
   },
   {
    "title": "#新移工社會 明年將有第一批永久居留移工，商機跟著擴大",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WRFZxODlZNnRFajNTdVZyaW1zOTlQdGROalAzalVoQXBKSjVHWnR1c0g0S0N0RVQ2SGtRcURkdzU1M1pqdWNoc2YxMkowWTVrMjF0QklHUEExUWZPNUMxa0R6OHMzSkNpd1NUYU1EeUM?oc=5",
    "source": "商業周刊",
-   "pubDate": "2026-12-02T19:29:34.000Z",
+   "pubDate": "2026-12-03T09:45:00.000Z",
    "count": 1,
    "sources": [
     {
@@ -285,7 +295,7 @@
      "title": "#新移工社會 明年將有第一批永久居留移工，商機跟著擴大"
     }
    ],
-   "score": 10
+   "score": 11.2
   }
  ],
  "errors": []
