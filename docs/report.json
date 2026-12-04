@@ -1,24 +1,17 @@
 {
- "startedAt": "2026-12-03T21:37:09.597Z",
- "finishedAt": "2026-12-03T21:37:42.099Z",
+ "startedAt": "2026-12-04T11:06:06.335Z",
+ "finishedAt": "2026-12-04T11:06:26.888Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
    "ok": true,
-   "newItems": [
-    "LINE@移點通-【嘴破超過2週要注意！】-多國語言版－中文版",
-    "LINE@移點通-【嘴破超過2週要注意！】-多國語言版－印尼文版",
-    "LINE@移點通-【嘴破超過2週要注意！】-多國語言版－泰文版",
-    "LINE@移點通-【嘴破超過2週要注意！】-多國語言版－英文版",
-    "LINE@移點通-【嘴破超過2週要注意！】-多國語言版－越南文版",
-    "LINE@移點通-【嘴破超過2週要注意！】-多國語言版"
-   ],
+   "newItems": [],
    "errors": [],
    "listedDetails": 15,
-   "fetchedDetails": 1,
-   "newCount": 6
+   "fetchedDetails": 0,
+   "newCount": 0
   },
   {
    "id": "motc-168-vi",
