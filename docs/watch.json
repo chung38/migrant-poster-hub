@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05T21:27:50.862Z",
+ "checkedAt": "2026-12-06T02:41:30.632Z",
  "days": 60,
  "items": [
   {
@@ -8,6 +8,13 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITmRyOV9mMGgxaEladUFHT05qZnl1Z0ZvRG5QX09NbTVoR2JBNzNzSURHb1pFc2VUZjR2MUExVTJQcGMzczk0Y0liSXdlR0t0cVQ2VUVIVWFwcGo5YlZael9qRWx6MklicnFVVzhMWQ?oc=5",
    "source": "知新聞",
    "pubDate": "2026-11-27T09:53:00.000Z"
+  },
+  {
+   "topic": "最低工資",
+   "title": "400萬勞工注意! 明年最低工資調高 留意投保薪資是否跟漲",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XVVJfSUtHSzNCWGM1UkI3QW5tcG1JaHpMa1ZxcDBKS1NDWU94YTdmUmRzeXptdnVRYzRpWlVLbC0tbW4xZ3BaQ2kxTXZfN24wT2JrMDl0c2R3TnY1MkxN0gFkQVVfeXFMTjk5azdvV2VERnBRRFpibllXbTNLRExhYTh2THJaeEFFN2dPU2ZpTXNZNmxKTEh3Vm5OM3RfcDdSYzJZS29TYnROMzZIM3cwY1p5cC1lcU9YNWREUGRvMEYxQWxqSw?oc=5",
+   "source": "自由財經",
+   "pubDate": "2026-11-27T09:47:55.000Z"
   },
   {
    "topic": "最低工資",
@@ -99,13 +106,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qVnNDeDJZc1B1X0NWRkVTRzRlbFRPZjI0TDQycEpXZTJudVNmUWNaZmJYWFI2Q21na3Q3Unp3UEt3WF9tWEIwb042cjRfQkt4ZExmbGVTcHNXSk1tSXMtSGxITEJ2T3JfbnF6cEhaNXJMamNsN0E?oc=5",
    "source": "maygoddejia.com.tw",
    "pubDate": "2026-10-17T07:00:00.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "最低工資調至3萬900元 企業年增成本326.94億元",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81Q1QzMEpvakJGTFMtR0s0QmtrRHAxVzFWNEF3S2wtMjQwbWttNmxaRzFLQVhVYzNRN2pnMzB0MEVzZGRkRlNra05QeVJKbHdwWWozUA?oc=5",
-   "source": "集士國際開發股份有限公司",
-   "pubDate": "2026-10-16T07:00:00.000Z"
   }
  ],
  "errors": []
