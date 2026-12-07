@@ -1,7 +1,14 @@
 {
- "checkedAt": "2026-12-07T03:37:46.550Z",
+ "checkedAt": "2026-12-07T10:29:11.153Z",
  "days": 60,
  "items": [
+  {
+   "topic": "最低工資",
+   "title": "嘉義縣提醒116年1月1日起最低工資調升 月薪30,900元、時薪205元",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIUnNnSWdnUkVEakdJMWw4ODFBSmNhZjRTbDVQLW0taktFSlJENklwTTd2Qnh1bHlDS2NmOWhSU0ZEbVhzYUJBTF93d1ZjRTBxOEE?oc=5",
+   "source": "蕃新聞",
+   "pubDate": "2026-12-07T05:09:58.000Z"
+  },
   {
    "topic": "最低工資",
    "title": "最低工資明年起調漲 勞保局將主動調整勞保、勞退投保金額",
@@ -99,13 +106,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PVXB0c1FXbkZhaWVVbF9uZzgtSnBtVUNmR19xcXFJUUZ3N0xpMEZIcGNXRHZBZmZaY3Q0SEFHcEtFZzlTOHc4Z3JVS1JxR3dOZFJhSDNIWDVBeHF1MHRHT2VDTlNkWHhHejBRc2IyTTdIeDZBdGtONTBwV2E?oc=5",
    "source": "索引新聞",
    "pubDate": "2026-10-18T07:00:00.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "2027年最低工資正式公告：月薪3萬900元、時薪205元，誰要調薪？",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qVnNDeDJZc1B1X0NWRkVTRzRlbFRPZjI0TDQycEpXZTJudVNmUWNaZmJYWFI2Q21na3Q3Unp3UEt3WF9tWEIwb042cjRfQkt4ZExmbGVTcHNXSk1tSXMtSGxITEJ2T3JfbnF6cEhaNXJMamNsN0E?oc=5",
-   "source": "maygoddejia.com.tw",
-   "pubDate": "2026-10-17T07:00:00.000Z"
   }
  ],
  "errors": []
