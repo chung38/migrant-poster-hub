@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-07T03:36:29.470Z",
- "finishedAt": "2026-12-07T03:37:34.368Z",
+ "startedAt": "2026-12-08T07:45:59.916Z",
+ "finishedAt": "2026-12-08T07:48:41.580Z",
  "sources": [
   {
    "id": "wda-file",
@@ -8,12 +8,12 @@
    "agency": "勞動部",
    "ok": true,
    "newItems": [
-    "LINE@移點通-【行人過馬路也有交通規則要遵守！】-多國語言版－中文版",
-    "LINE@移點通-【行人過馬路也有交通規則要遵守！】-多國語言版－印尼文版",
-    "LINE@移點通-【行人過馬路也有交通規則要遵守！】-多國語言版－泰文版",
-    "LINE@移點通-【行人過馬路也有交通規則要遵守！】-多國語言版－英文版",
-    "LINE@移點通-【行人過馬路也有交通規則要遵守！】-多國語言版－越南文版",
-    "LINE@移點通-【行人過馬路也有交通規則要遵守！】-多國語言版"
+    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－中文版",
+    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－印尼文版",
+    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－泰文版",
+    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－英文版",
+    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－越南文版",
+    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－【千萬別大意!小火種也會釀大火】－消防"
    ],
    "errors": [],
    "listedDetails": 15,
@@ -24,22 +24,22 @@
    "id": "motc-168-vi",
    "name": "168交通安全入口網－越南文文宣",
    "agency": "交通部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 12,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
    "id": "motc-168-id",
    "name": "168交通安全入口網－印尼文文宣",
    "agency": "交通部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 12,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
@@ -79,22 +79,22 @@
    "id": "fda-promo",
    "name": "食品藥物管理署 文宣品下載（只收多國語／反毒）",
    "agency": "衛福部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 10,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
    "id": "chcg-lazybag",
    "name": "彰化縣外國人在地服務網－懶人包（中、英、印、越、泰）",
    "agency": "彰化縣政府",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 0,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed"
+   ],
    "newCount": 0
   }
  ]
