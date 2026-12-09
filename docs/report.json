@@ -1,45 +1,38 @@
 {
- "startedAt": "2026-12-08T07:45:59.916Z",
- "finishedAt": "2026-12-08T07:48:41.580Z",
+ "startedAt": "2026-12-09T06:52:05.463Z",
+ "finishedAt": "2026-12-09T06:52:43.168Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
-   "ok": true,
-   "newItems": [
-    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－中文版",
-    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－印尼文版",
-    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－泰文版",
-    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－英文版",
-    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－越南文版",
-    "LINE@移點通-【千萬別大意!小火種也會釀大火】-多國語言版－【千萬別大意!小火種也會釀大火】－消防"
+   "ok": false,
+   "newItems": [],
+   "errors": [
+    "列表頁讀取失敗：HTTP 503"
    ],
-   "errors": [],
-   "listedDetails": 15,
-   "fetchedDetails": 1,
-   "newCount": 6
+   "newCount": 0
   },
   {
    "id": "motc-168-vi",
    "name": "168交通安全入口網－越南文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-id",
    "name": "168交通安全入口網－印尼文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
@@ -79,22 +72,22 @@
    "id": "fda-promo",
    "name": "食品藥物管理署 文宣品下載（只收多國語／反毒）",
    "agency": "衛福部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 10,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "chcg-lazybag",
    "name": "彰化縣外國人在地服務網－懶人包（中、英、印、越、泰）",
    "agency": "彰化縣政府",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed"
-   ],
+   "errors": [],
+   "listedDetails": 0,
+   "fetchedDetails": 0,
    "newCount": 0
   }
  ]
