@@ -1,23 +1,17 @@
 {
- "startedAt": "2026-12-10T10:30:12.222Z",
- "finishedAt": "2026-12-10T10:30:41.592Z",
+ "startedAt": "2026-12-11T11:37:12.653Z",
+ "finishedAt": "2026-12-11T11:37:34.863Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
    "ok": true,
-   "newItems": [
-    "LINE@移點通-【遭遇職場性騷擾，該向誰申訴？】-多國語言版－中文版",
-    "LINE@移點通-【遭遇職場性騷擾，該向誰申訴？】-多國語言版－印尼文版",
-    "LINE@移點通-【遭遇職場性騷擾，該向誰申訴？】-多國語言版－泰文版",
-    "LINE@移點通-【遭遇職場性騷擾，該向誰申訴？】-多國語言版－英文版",
-    "LINE@移點通-【遭遇職場性騷擾，該向誰申訴？】-多國語言版－越南文版"
-   ],
+   "newItems": [],
    "errors": [],
-   "listedDetails": 15,
-   "fetchedDetails": 1,
-   "newCount": 5
+   "listedDetails": 0,
+   "fetchedDetails": 0,
+   "newCount": 0
   },
   {
    "id": "motc-168-vi",
