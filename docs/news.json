@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T11:54:29.019Z",
+ "updatedAt": "2026-12-12T20:59:40.182Z",
  "days": 3,
  "items": [
   {
@@ -7,13 +7,8 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GcDFYZGtBN0h5Y3pDRVptRk5BTUlQX3BoeWVxelgtVnRZVEhNMWRWc0doWXJXZjhaVlNiaHBEampWZlVPTVlQd182R3ZVVEFQSlV4d29oQjBVUXFOcVRF?oc=5",
    "source": "中央社 CNA",
    "pubDate": "2026-12-11T07:13:55.000Z",
-   "count": 13,
+   "count": 10,
    "sources": [
-    {
-     "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pNGZZRGpGZEVKaVpFYU91eVRTbEZZTTROdnRlX3paZFp0SWpLQnZsYlYtZlNwNVgxMkVlLXNSNGV5NlVkTllvRHNIbGFacWF50gFWQVVfeXFMT0tsank2dkpvdW42YXNYdDh2NmhqUmFoUWxWSkN5aXBDblI1YmtvYkRZeFlwdFRmV0pFcEhYUjNxaTlPLTMteTh5WGZOOFlvY0Y5NHAybkE?oc=5",
-     "title": "移工喊加薪、落實休假 勞動部：持續關注"
-    },
     {
      "name": "中央社 CNA",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GcDFYZGtBN0h5Y3pDRVptRk5BTUlQX3BoeWVxelgtVnRZVEhNMWRWc0doWXJXZjhaVlNiaHBEampWZlVPTVlQd182R3ZVVEFQSlV4d29oQjBVUXFOcVRF?oc=5",
@@ -25,9 +20,9 @@
      "title": "印尼家事移工爭取加薪及休假 勞動部：持續聽取意見及評估"
     },
     {
-     "name": "東森電視",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zb3F6TFJjWXBxOWJkUFhtVWRKZEpkQlBEVHlEcDFQM0ZSSmNER2VxR0U2eWlFUUxha1Z2aUlIRGtMcWZPdE45UzVhOU5ZcDViVENVY0o2TkFDUQ?oc=5",
-     "title": "家事移工號召北車爭加薪休假 勞動部說話了"
+     "name": "UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkVHVsOFRPeHJwZHBHQWdoRXVta0tjTndFVW9BeTVmZXhOYV9SbmdkNTZWNGktaXF6Wnp1ZjliblBfdnI2Q0RLM0NPMzV4OFBM0gFWQVVfeXFMTzJ1NXI0Vml1Z3FjNGVFNUYtNm9HYmVKTHlMc1N6SS0zNmsxMng3ZmRZcDF3Skh1ZFZsMEpBVE5NOXdaVzFXemtiTWY1WDNXdmxlY0Vfdmc?oc=5",
+     "title": "移工爭加薪、休假挨罵「不爽滾回去」 民團：台灣人權倒退20年"
     },
     {
      "name": "台灣新聞雲報",
@@ -35,19 +30,24 @@
      "title": "移工喊調薪、爭休假！雇主怒轟勞動部失能 12月20日號召雇主台北車站正面發聲"
     },
     {
+     "name": "東森電視",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zb3F6TFJjWXBxOWJkUFhtVWRKZEpkQlBEVHlEcDFQM0ZSSmNER2VxR0U2eWlFUUxha1Z2aUlIRGtMcWZPdE45UzVhOU5ZcDViVENVY0o2TkFDUQ?oc=5",
+     "title": "家事移工號召北車爭加薪休假 勞動部說話了"
+    },
+    {
      "name": "Yahoo新聞",
      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPcmtwRWs3bkRBM1pjcUNaNEtERHhSNTVjR3AwZzZWRkhENWxxTmhKMVdFVVBIZUFkSTd4Y3lBZTZIMFUxX0NfajdOdDhNRl9Yd2J4VW1ubFNOQ25neGJXX3FSTGstR2xYN2lCcU42OGc1RkRDV1YtclNkb0otTHVXbWhmaEN5Z3pqSjdsdlBUS1Z6eWgxeXBDZmY0aVRfU0FoMUI4dUdPNGN1elQ5WkJ6WUhFNXBFSV9abmQ1WEZSOXdQblJWVmJESlViZ2xGVGhWNS1EZlZ1aldneENIU00yUFFGS0RWaDl0Q1hfRmZYY0tOdHNyMlZpSnJ5aHNfV01RelM4MTk4NjBYX3NsM3VRTk83VTFWYXBBc2tlVWFuNkRQVGdwRmY4VF9tUFhXdi1yRUhBNy01bEEySG5wQUNqNnZnQWpBcGZlMjd5ZG1YOVFOWTJodDMzSFozbzJWeEY4NTFMN2RTUWczTWJoek5aUE0zUE9kTkpVYzZHdmZvcTk?oc=5",
      "title": "移工號召北車示威遊行！新任里長主張借鏡新加坡管理制度"
     },
     {
-     "name": "經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1luc0lKV0c1QV9UbXJvME5sTVFNUC1jM2MxSEFOc3pKQVluYWxWM0VrNnV5V09JMW56M2Z1LTlzNWVNV1B3QmlTUHFfN2JDMDN5aDZFTTVGU19FbUhGdWhXZGVTR05sU0ZqeDdYck5seUVHMG5sTkdVcTBjbUlfZFB6THc0TEVBbDBRb29xb1DSAV9BVV95cUxPbXFKQ1FVMnc5Z3NBRUYxYWh1V0RJUkFEMkxZdk9DVlU1UEZ0RjFMNTN6M1B5ZGM4MXI1OFBXVWpsVTEwalotQ0lXRVdDMEl3TWxBR2NWYnhWSlh1MURlcw?oc=5",
-     "title": "家事移工爭取加薪休假 勞動部：持續蒐集各界意見"
-    },
-    {
      "name": "CMoney",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40VTBfMWtCNGJPM3l5YV9VcUJGME8ySmowZjE4TEFWdjRvSHhCTk9LZTZSRS1fWTIyWF9xekhsWXBVeF83ZTgydThLbjdvZkdKcUZhaWIyRVc?oc=5",
      "title": "TWA00 加權指數- 北車禁坐、躺、臥！移工喊加薪「揪抗議」20號看臺鐵如何執法？"
+    },
+    {
+     "name": "經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1luc0lKV0c1QV9UbXJvME5sTVFNUC1jM2MxSEFOc3pKQVluYWxWM0VrNnV5V09JMW56M2Z1LTlzNWVNV1B3QmlTUHFfN2JDMDN5aDZFTTVGU19FbUhGdWhXZGVTR05sU0ZqeDdYck5seUVHMG5sTkdVcTBjbUlfZFB6THc0TEVBbDBRb29xb1DSAV9BVV95cUxPbXFKQ1FVMnc5Z3NBRUYxYWh1V0RJUkFEMkxZdk9DVlU1UEZ0RjFMNTN6M1B5ZGM4MXI1OFBXVWpsVTEwalotQ0lXRVdDMEl3TWxBR2NWYnhWSlh1MURlcw?oc=5",
+     "title": "家事移工爭取加薪休假 勞動部：持續蒐集各界意見"
     },
     {
      "name": "享新聞",
@@ -58,32 +58,22 @@
      "name": "LIFE 生活網",
      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPS0c1c3R0dFp1TEl2TEI4UWs0TDctVnk4X3ZZZXFnd1kxM1BQWEMtNWw5b0xRWWNMV3owemZKMlk2WWJYSEZ3NXhrbDJld0QwWGNaelN1MjdZZUFaOThYbUZFRDVvelRZNVI3dTlOWVdUSkVtZDRLMXNfaUNueklmaVJmeWdXZ2hlclN5cExQQmZ0dU0wUV9IcEw4RVBRSUdMNkJibmRTQnowUTB2anBZVVE3UXd3QllBOGlud0NEOU9zek5YSjFheFVMbldHLWJsdDhiQzF3UEZ5RFVCYmYweEJ1QXhmUHhoVDlNSFNHODVwdXZZY25TMkVIc1pnSHlIUWlmaGZnR3VpSVRoUmV3Y3FzOHk1MFpZT3JTeHBoWVJJTTlxU2dYazRIUkhvUEhxRzgycUtDVlhhS0l6X3h4cDA0S3k5QWxsSmFPamgwRm0zRWZoa0s2MVNtcjNDUzljZjhFR2dtNEN5VXd2bXNRZkJtcGI?oc=5",
      "title": "移工號召北車示威遊行！新任里長主張借鏡新加坡管理制度"
-    },
-    {
-     "name": "104職場力",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB3d1R5WXB5X2R1bERKR1FJRmhvMEdqYmxnMHNwbTdtMDEyZGc5OGRyZDJSSmRaVnNta2xhMmNyMzN1a1Itd1IxWXB2cEl4cHlRdFpaMDNXcl9MTmI3?oc=5",
-     "title": "移工喊加薪、落實休假 勞動部：持續關注"
-    },
-    {
-     "name": "公民行動影音紀錄資料庫",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91TXdGcERqS2pLQzZYYWRRNGprRDFGb1VjUXRNekFic080ZXIyRmhieTVjaWpZOGI5UkJpczBtUDJ0UHBjeUpjcmlpSE04aElYQ3B3?oc=5",
-     "title": "長榮賺飽飽、員工錢變少！外籍空服暴增、臺籍保障在哪？"
-    },
-    {
-     "name": "臺灣時報 Taiwan Times",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOTV5U2hZN2VRTXZ1X1I0cnNXa3hpOWQ0dGxJTFBpX3E4ckpxeUpKRUtZbVRZZ3Z5b0NmYmNGWC1Yd0RTcnRwQjAzNFZzVXUwVFNCV1ZlYUh2Sm44MjRza0ZkUjdoUFR0Y2ZkQUIxQnNubXQxUkFaV01lY0RMcU1id0hpOTBqbXdGLTJ1SE9RcjlIQVNvZE9mOUprZ2dRamoxN0xOUFYxRlpKZXNiSnpNZEItdmVUZGUtN0I0VXZKdHVVd3Q2UzZ6d0c5cG1pMnkyYWFZUmZrNWFUQzctMm5iYzIwNl9pUQ?oc=5",
-     "title": "長榮賺飽飽、員工錢變少！外籍空服暴增、臺籍保障在哪？ 勞動部說話了..."
     }
    ],
-   "score": 130
+   "score": 100
   },
   {
-   "title": "台糖4億橋頭青年宅成移工宿舍惹議邱志偉：移工搬離、後續解約",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmZVhXMTgyclF5ZURrbDJqQ2VuVjNWc3VFUXQtQXdjd1FWT2hFc0FvZkJaTmhhZHNGZ0hyNlNQT3Y3Uk5FUnd2WXk4QkU1MGo5Y0kwYmpndmhWRnh2?oc=5",
-   "source": "udn房地產",
+   "title": "立委邱志偉：台糖橋頭出租宅，本週日前移工全數遷出",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZXFNa1FITjg3MnRZUGxVRlpjbEtlRkpVeU1PaTYzb0Z4WmR2TTZjNGhwNnd2OHJxLWRxNDJZV0RWcF80Tm1DLUxlZWR2Tks1SEHSAVJBVV95cUxPdWVxTWtRSE44NzJ0WVBsVUZaY2xLZUZKVXlNT2k2M29GeFpkdk02YzRocDZ3djhycS1kcTQyWVdEVnBfNE5tQy1MZWVkdk5LNUhB?oc=5",
+   "source": "今傳媒 JNEWS",
    "pubDate": "2026-12-12T11:11:44.000Z",
-   "count": 9,
+   "count": 8,
    "sources": [
+    {
+     "name": "今傳媒 JNEWS",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91ZXFNa1FITjg3MnRZUGxVRlpjbEtlRkpVeU1PaTYzb0Z4WmR2TTZjNGhwNnd2OHJxLWRxNDJZV0RWcF80Tm1DLUxlZWR2Tks1SEHSAVJBVV95cUxPdWVxTWtRSE44NzJ0WVBsVUZaY2xLZUZKVXlNT2k2M29GeFpkdk02YzRocDZ3djhycS1kcTQyWVdEVnBfNE5tQy1MZWVkdk5LNUhB?oc=5",
+     "title": "立委邱志偉：台糖橋頭出租宅，本週日前移工全數遷出"
+    },
     {
      "name": "udn房地產",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmZVhXMTgyclF5ZURrbDJqQ2VuVjNWc3VFUXQtQXdjd1FWT2hFc0FvZkJaTmhhZHNGZ0hyNlNQT3Y3Uk5FUnd2WXk4QkU1MGo5Y0kwYmpndmhWRnh2?oc=5",
@@ -95,11 +85,6 @@
      "title": "橋頭台糖出租宅移工12/13全數搬離！邱志偉要求解約、恢復原始規劃"
     },
     {
-     "name": "蕃新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5acDU0OTIwc3NMU1E3Ni1XZWtBWUJPVC1oYXU3YUZuLU04bmZoNWpYQmRwS0drcGU5RG5xYnNZNTZXVmM1RFJuanRoT1JaOGNPWkE?oc=5",
-     "title": "立委邱志偉：台糖橋頭出租宅，本週日前移工全數遷出"
-    },
-    {
      "name": "自由時報",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MQUpnOWNueElDY0E5LXFMR0Q0Nm02cUZXMEFMN2ZEaDAtM1NKN3U0OXgyXzU5cFpSQ3BzOVQyM1dVN3RyTnFwbl9YWlhKR3JXamNudS1FbXBnWVQ4QXBnbFVLUjBxaFg2d0EzM00ySmbSAXBBVV95cUxPTEFKZzljbnhJQ2NBOS1xTEdENDZtNnFGVzBBTDdmRGgwLTNTSjd1NDl4Ml81OXBaUkNwczlUMjNXVTd0ck5xcG5fWFpYSkdyV2pjbnUtRW1wZ1lUOEFwZ2xVS1IwcWhYNndBMzNNMkpm?oc=5",
      "title": "出租宅變移工宿舍惹民怨 台糖解約、週日前全搬離"
@@ -108,11 +93,6 @@
      "name": "公視新聞",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xbjlfb0J6cDI2bHFEdk1DMEVZVVc4VGY3bjdHcEk2UlhueThld3A0VzQ4SXRySGppcjBrc2VtckhkNjlaREw4UkZhUnZXd00?oc=5",
      "title": "高雄橋科出租住宅成移工宿舍 台糖：已協調4個月內遷出"
-    },
-    {
-     "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYME5hZVlSOVdieWVBME1LcDdPTWhObHpwbnJkdzFzODVVRERiMVV4SEhpbkRscTRPTWtoaGdDT3NYczVPMllmSXhqSGlUMDR50gFWQVVfeXFMTWRENDFUUkZTVTVRYWlFZE80OXprUlUzbVBrdGZhRXdydTQxckNLMGx6azc1aTdYQzl1Y29fWlFjUXl0OXNKT2E0TjdKTW9SUmxJVDltUmc?oc=5",
-     "title": "政策變調急喊卡…高雄橋頭出租宅爭議 台糖：將協助移工遷離、回歸青年宅"
     },
     {
      "name": "尋夢園聊天室",
@@ -130,7 +110,7 @@
      "title": "出租宅變移工宿舍惹民怨台糖解約、週日前全搬離- 股市爆料同學會"
     }
    ],
-   "score": 93.9
+   "score": 82.4
   },
   {
    "title": "失能家庭不是搖錢樹！ 雇主協會：移工政策改革「不能只顧勞權」",
@@ -145,19 +125,19 @@
      "title": "失能家庭不是搖錢樹！ 雇主協會：移工政策改革「不能只顧勞權」"
     },
     {
-     "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81TmNLaGhjb1MxcGtzRnRBR2czVlJWakZ3dF9MVVB6VktuSTVJUVVDVnh3blBqSUhMbDB4N0MwLVgxN2hKeGhqZzhkWXNYWGlC0gFWQVVfeXFMTWhwckhZcDhRY1RBMC1TcjUyV2ZabVRmbUJIOFowNlFQUzFJYlpINjBrNXQ1MEhYSlVtRS1tTmFsU0sxUGxZR3JkQUlXTGd1R2h0dWZHWHc?oc=5",
-     "title": "世界人權日 民團赴政院：移工、跨性別等弱勢不應成為代罪羔羊"
-    },
-    {
      "name": "Yahoo新聞",
      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbHJ6OTBfNkxpWWJwRmZ1NU94MkhxX042OTMyX0JlcnctMWlzVFhDcUtidUpGZkZfbDNsX2o2b29ndWRvcGJaYk1uaU5aMElDZnBaZm93VGVUVXM0SUg3S1VuYV91WWRwUXgtY2NUMkZQMHhOZkRBd0RadnU0LThUYjh2anMyREFHZl93Wm5PZ1kycFdLa180WEIzSlJJdFgtbjlPcy1MOGtTS2U4aGtKazdYd0cwZFZ0RWczMmdxeXN6UGxRWUZfVTgtck5HajM4aFFhS2pSdGE0bVB4Q0JSZEtObi1WbkRhWWI5Nm9ZUGM1aTZDWl9zT2pVVnVUWE85bnlsbE8wcHdaTl9iT3hWRW03VkwwZw?oc=5",
      "title": "世界人權日 學生團體舉牌聲援移工 (圖)"
     },
     {
-     "name": "CTWANT",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpcVpVekVqN25tSEZENF9NRXd1UXNDWDd4RmlfM3pfVGlFVU9mdFlVbW1jSUZoMEhkUjZnd0R5MTQ3TFVTa2R2LS00V0FRYUHSAVRBVV95cUxNc2RkZi1jcVVaR2FaTnY4R2tnU0EzeDlGQ28tQlhBVE9JYXg1dUhkSU9nMGxEZFQ2NnhKRG1GSklYd0VIMGlvNV9Kang3b0VfcDY3WVI?oc=5",
-     "title": "移工倡議人士稱雇主困境是「報應」 雇主協會譴責：貶抑失能家庭人格尊嚴"
+     "name": "UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81TmNLaGhjb1MxcGtzRnRBR2czVlJWakZ3dF9MVVB6VktuSTVJUVVDVnh3blBqSUhMbDB4N0MwLVgxN2hKeGhqZzhkWXNYWGlC0gFWQVVfeXFMTWhwckhZcDhRY1RBMC1TcjUyV2ZabVRmbUJIOFowNlFQUzFJYlpINjBrNXQ1MEhYSlVtRS1tTmFsU0sxUGxZR3JkQUlXTGd1R2h0dWZHWHc?oc=5",
+     "title": "世界人權日 民團赴政院：移工、跨性別等弱勢不應成為代罪羔羊"
+    },
+    {
+     "name": "中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zX2hxbHJiWVdnT3UxWE1JQVUteDU0WV81aHhJcTJfT3hhSFRvNWc2YURHN1pPUElQOWVkNDRkU1NMTjhpcVJTbS1ETHdsQUJlVUF3czQ0SUFHWnNzb0E3eDV5NURGVXdXY1NjeWln?oc=5",
+     "title": "世界人權日發聲！雇主不是搖錢樹 籲移工政策納入失能家庭"
     },
     {
      "name": "LINE TODAY",
@@ -165,9 +145,9 @@
      "title": "失能家庭不是搖錢樹！ 雇主協會：移工政策改革「不能只顧勞權」"
     },
     {
-     "name": "中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zX2hxbHJiWVdnT3UxWE1JQVUteDU0WV81aHhJcTJfT3hhSFRvNWc2YURHN1pPUElQOWVkNDRkU1NMTjhpcVJTbS1ETHdsQUJlVUF3czQ0SUFHWnNzb0E3eDV5NURGVXdXY1NjeWln?oc=5",
-     "title": "世界人權日發聲！雇主不是搖錢樹 籲移工政策納入失能家庭"
+     "name": "CTWANT",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpcVpVekVqN25tSEZENF9NRXd1UXNDWDd4RmlfM3pfVGlFVU9mdFlVbW1jSUZoMEhkUjZnd0R5MTQ3TFVTa2R2LS00V0FRYUHSAVRBVV95cUxNc2RkZi1jcVVaR2FaTnY4R2tnU0EzeDlGQ28tQlhBVE9JYXg1dUhkSU9nMGxEZFQ2NnhKRG1GSklYd0VIMGlvNV9Kang3b0VfcDY3WVI?oc=5",
+     "title": "移工倡議人士稱雇主困境是「報應」 雇主協會譴責：貶抑失能家庭人格尊嚴"
     },
     {
      "name": "鏡週刊Mirror Media",
@@ -183,21 +163,21 @@
    "score": 80
   },
   {
-   "title": "台南民宅3樓全面燃燒 外籍看護「連人帶床狂推」救出2長者",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZHZZME9CSzBRM2hpZFVSUUdiWGJEMUU5UndyZ0lRMTlsak5EMUdtekRJcDJ1QXZabVlnWHZ2U21zTGxnQnlWYnNOLThnSENQTkhIemZXNlUwNklKNGfSAUtBVV95cUxQRnlabS11Nk5GdTNrNmVuMEdpRE1ZU3hYdHVEcTd1MjRBWHd6VzFtTkV3eHRPWnhRT2xQYy1MeXpaYUhTZTVoM09QR00?oc=5",
-   "source": "ETtoday新聞雲",
+   "title": "台南民宅大火！外籍看護超英勇 連人帶床救出2名九旬老人家",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsSDNuQW4tcU5nekUtV3dFUGRyZlZPVU1pcWZId0l3SXRBTkJKVjh5c3hfY3o0d2FSak1wd0lBRU9qS2hRUlR5UDkzX0RMNTJLQ2d1Sk1aT1lGYkliT0VKNzRMNUgxSV9ZR0JqM19oSQ?oc=5",
+   "source": "知新聞",
    "pubDate": "2026-12-12T01:30:09.000Z",
    "count": 5,
    "sources": [
     {
-     "name": "ETtoday新聞雲",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZHZZME9CSzBRM2hpZFVSUUdiWGJEMUU5UndyZ0lRMTlsak5EMUdtekRJcDJ1QXZabVlnWHZ2U21zTGxnQnlWYnNOLThnSENQTkhIemZXNlUwNklKNGfSAUtBVV95cUxQRnlabS11Nk5GdTNrNmVuMEdpRE1ZU3hYdHVEcTd1MjRBWHd6VzFtTkV3eHRPWnhRT2xQYy1MeXpaYUhTZTVoM09QR00?oc=5",
-     "title": "台南民宅3樓全面燃燒 外籍看護「連人帶床狂推」救出2長者"
-    },
-    {
      "name": "知新聞",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsSDNuQW4tcU5nekUtV3dFUGRyZlZPVU1pcWZId0l3SXRBTkJKVjh5c3hfY3o0d2FSak1wd0lBRU9qS2hRUlR5UDkzX0RMNTJLQ2d1Sk1aT1lGYkliT0VKNzRMNUgxSV9ZR0JqM19oSQ?oc=5",
      "title": "台南民宅大火！外籍看護超英勇 連人帶床救出2名九旬老人家"
+    },
+    {
+     "name": "ETtoday新聞雲",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZHZZME9CSzBRM2hpZFVSUUdiWGJEMUU5UndyZ0lRMTlsak5EMUdtekRJcDJ1QXZabVlnWHZ2U21zTGxnQnlWYnNOLThnSENQTkhIemZXNlUwNklKNGfSAUtBVV95cUxQRnlabS11Nk5GdTNrNmVuMEdpRE1ZU3hYdHVEcTd1MjRBWHd6VzFtTkV3eHRPWnhRT2xQYy1MeXpaYUhTZTVoM09QR00?oc=5",
+     "title": "台南民宅3樓全面燃燒 外籍看護「連人帶床狂推」救出2長者"
     },
     {
      "name": "三立新聞",
@@ -215,20 +195,15 @@
      "title": "台南民宅3樓突火海！外籍看護冷靜救援「連病床一起推」救出2長者"
     }
    ],
-   "score": 52.3
+   "score": 50.8
   },
   {
    "title": "新北勞工局攜手6單位關懷外籍漁工送暖過好年",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Jb0F3U0Vva25PdFEyaXJyUXlWcGluUlhaZUpyWWZrWFAwejN2YVNvVmozWG04cG43ZEt6SklVSENtamc0VUpNWEdWWDlucUE?oc=5",
-   "source": "品傳媒",
-   "pubDate": "2026-12-10T20:08:04.000Z",
-   "count": 5,
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qMjJDaGYzaWlYTFlEcmNhX0NHV1FhLVpqZ2t0d0F0cmh0bTRtb3ZrTjVDOE16Ti1WRGNNM21yLS0yeGtXRlBVY1d4NHROajRQY3c?oc=5",
+   "source": "蕃新聞",
+   "pubDate": "2026-12-10T14:31:24.000Z",
+   "count": 4,
    "sources": [
-    {
-     "name": "品傳媒",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oUzRlWndPaXdDU3RPMl9nQzNpRDM1MTZaeXBLTmdVV3JFcTh4V2cwREVteHNqaUNSc1ZvaVdhNXlJaEM3cWRWUGp4bG82MGM?oc=5",
-     "title": "新北勞工局邀6單位秋冬聯合送暖外籍漁工 搭配義剪+視障按摩傳遞暖心過好年"
-    },
     {
      "name": "蕃新聞",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UOThmb3FRZUFtLTR4b1NYZkZrOWszTXlpZUxtSVRicWNnSnNlckxJUDk5ZHRVSThJS1UwV1d2Sl83eDdlcWQtYnNwcTlNdmMzUWc?oc=5",
@@ -240,17 +215,72 @@
      "title": "新北關懷外籍漁工 發放內刷絨發熱衣及保暖手套等禦寒物資"
     },
     {
+     "name": "品傳媒",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oUzRlWndPaXdDU3RPMl9nQzNpRDM1MTZaeXBLTmdVV3JFcTh4V2cwREVteHNqaUNSc1ZvaVdhNXlJaEM3cWRWUGp4bG82MGM?oc=5",
+     "title": "新北勞工局邀6單位秋冬聯合送暖外籍漁工 搭配義剪+視障按摩傳遞暖心過好年"
+    },
+    {
      "name": "maygoddejia.com.tw",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10MmZ5d0FoUHlkQ0U5RUFwMTVnaHVnNUcyc2c0eGpSSV9ITm9PNFI3TEowS1dwMlp0RzJTN19zb2o5b0NRdDdJZzRR?oc=5",
      "title": "新北年終暖心關懷外籍漁工！發保暖衣還有按摩義剪"
-    },
-    {
-     "name": "LIFE 生活網",
-     "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxObXZYZjgyb293YmpsV3ZHY3ozZXhVdVI4X0FnSWZJdEZ6NldNQXR0MHhKamVBNGlCcUFWQkxCZ0xuRGFjeU9najd6Y1RDTkR0bXFIajROcW1xN0M1dGEzU1htMm9DSUdLOTdEeGlQSWlVNGRMdkZFWHNBM3NvYUJxRHd6b1c5ZG9IM0JIaDVrRjluXzVfc1JBYmw4NTZyTGVuaGRMeDlSdVlQR3IyaFlESVVQZmowclk4b0w0WXZabWNjcXdiUk90ekNoZXRQVlRSV1ZKaU4tS212a3NFaWFRbTdvd2lfemtET0pCbUI5N09HNjJENjBqUFQyUWdleUZFNlZQbm9yTHQ5TS0tdVpyTEZKRFFpWl84SVhvUlQyNkxzXzlEVUJTMlRRcl8zMG9MbDVMRjdRaTlpWFItSDZ4bmthTTNSdjFMSEVTQVVoT3c2Vm5FN2RMM2tqTy1JbU5PM1RCSzExN1NzUUNlLWNjSC1NUHFxNlF2Y0E?oc=5",
-     "title": "新北萬里區漁會12月10日關懷外籍漁工 發放發熱衣與保暖手套等禦寒物資"
     }
    ],
-   "score": 50
+   "score": 40
+  },
+  {
+   "title": "臺南推動移工健康平等有成 勞工局勇奪健康城市獎",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWdGpKWVVfNFJQZGdPM0szZEJIcFB4NTZqVzJCMHFCV0YtRHhfdWVDcE5CbmdOZW1ob251b0lNMFJoNDU1V3JibkNpbnh2cjNXLXZtZmJQcS1LcnM5QV9iZ040ZFBSSzIx?oc=5",
+   "source": "視傳媒",
+   "pubDate": "2026-12-10T07:15:12.000Z",
+   "count": 4,
+   "sources": [
+    {
+     "name": "視傳媒",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWdGpKWVVfNFJQZGdPM0szZEJIcFB4NTZqVzJCMHFCV0YtRHhfdWVDcE5CbmdOZW1ob251b0lNMFJoNDU1V3JibkNpbnh2cjNXLXZtZmJQcS1LcnM5QV9iZ040ZFBSSzIx?oc=5",
+     "title": "臺南推動移工健康平等有成 勞工局勇奪健康城市獎"
+    },
+    {
+     "name": "台灣民眾電子報",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQQkxya2x1N0F4OUlxSUNCbi1IUDcwMVQxQWlkNG5rX0VDMFYzNEhwZHV4c3BuSDhESmUyWXJpWWM3WVRfZ0ViMA?oc=5",
+     "title": "台南市勞工局推動移工健康平等有成勇奪健康城市獎"
+    },
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPRHJzNnFVUEx5TDRlZ2tObGNWMTBTZ1FhVVVKMW95UV9HMUduWjRRTUFVdVJ3TmZvMjg5U2VwQy16a3pPSG9sNjhHSzdOcHBKYjQzOHIyNVdBR1hWMVhjUFhqNXk5VU93aUxxdWlUVW1OLVpTdE9STkk2eGdTX2hZUVM5WVBVcGxSTkVBdF92VEl5REZud0ZpbWJOZ1RaREo4dklFMHkyMUhpT3Z2UTl0SFU5UGIyQUY0NlYwNTl4T1dvVXlYMnUxZGtUY2RXakR5enpnQ2VFSDRwZjBzbGJaU2ZWUkg1ZG81SmNXc2Ryc2pXVDV2TzRHQWMwdno5ek02eDdoc0xSS1Y2ZEx6UmJmVDJnNW1XVXI0U2owVEUtUXhVdnlmdGlCM2VGZ3RwVkRQUzFKczd2UzYyQ05oOTVZT0tXZFZ1Y2dDTVRfLWdFQnhFWWt2dHhTaHo0T1Q?oc=5",
+     "title": "台南推動移工健康平等有成 勞工局勇奪健康城市獎"
+    },
+    {
+     "name": "國際獅子會300C-3區",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UYy0wZmRHU25hbEs5XzdEaFZGcFZiUnFFME93cHg5X2VGUUFWb2hCOTd4bS1TUllkSWNCMjB2UXVieGEta3QwaWJ0cE95endjZVRjaDhNaXlwSnN6UVFILTFnZXI5UDRaTWw4?oc=5",
+     "title": "臺南推動移工健康平等有成 勞工局勇奪健康城市獎"
+    }
+   ],
+   "score": 40
+  },
+  {
+   "title": "媒體識讀／網傳涉毒移工安置政府買單勞動部：就業安定費由雇主繳納",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MbmJNeEZ1SHJfTE0yZTRGSVB2SlVMd3FPX0hhNXlSOXZ3VXpleWhvcUpHQWxXRXRDb2c4VExTYkVuQVdLd1J4eGVicTNodHJDejB4NlhEc0RtWVI1bjRj?oc=5",
+   "source": "中央社 CNA",
+   "pubDate": "2026-12-12T13:06:37.000Z",
+   "count": 3,
+   "sources": [
+    {
+     "name": "台灣事實查核中心",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHQ5OW9oUWs3N1UtUnNHTEZDaC1abUwzaVl3VWcwQVVOaWhXYTJLdURvanRpc0Fob2Z1aEJZcVRBeFltN2JTWUhTMUt2VHlibzRNZ3Y3NHA5Y2thU3NaQ3dCZHkyQ3MyNHREMUFPNDAtMnc4UFF5Y3NodG1lV1cyZHRzTDhxM1QxblktSA?oc=5",
+     "title": "網傳「菲籍移工吸毒拒絕遣返，勞動部協助安置」為錯誤訊息。移工先因勞資糾紛被安置，後續才被通報疑似涉毒。"
+    },
+    {
+     "name": "中央社 CNA",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MbmJNeEZ1SHJfTE0yZTRGSVB2SlVMd3FPX0hhNXlSOXZ3VXpleWhvcUpHQWxXRXRDb2c4VExTYkVuQVdLd1J4eGVicTNodHJDejB4NlhEc0RtWVI1bjRj?oc=5",
+     "title": "媒體識讀／網傳涉毒移工安置政府買單勞動部：就業安定費由雇主繳納"
+    },
+    {
+     "name": "自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vMzJZYk5wNmxBeVNENUx0dW5YWHk0UElBS0t1UVVYN29RRnk1a1Y5SzdFYjdVS1ozaVdBTTVKRUNKZFBKSDl3bTU3a0JrR2FWZWVOeUlVeWUxaDFhZnA3NjRzdmPSAWpBVV95cUxQZTJLT3FNRkpNUWhhLXJSQVEtUlBGX3plMklCamtha1dXVmNYZWRGWmNpYjU5ZlFFUlVCcHkwX2NocWJmcnV1TnZnNTA0bmdPVkkzdEZNcGh3R2psTkdOTnNsSU1CLTdtTDRB?oc=5",
+     "title": "網傳涉毒移工安置政府買單 勞動部：就業安定費由僱主繳納"
+    }
+   ],
+   "score": 32.7
   },
   {
    "title": "網酸小草利己主義！愛莉莎莎搬「移工事件」嗆：讓難民都進台灣？",
@@ -275,92 +305,47 @@
      "title": "網酸小草利己主義 愛莉莎莎提「移工事件」回嗆：讓難民都進台灣嗎？"
     }
    ],
-   "score": 33.1
+   "score": 31.5
   },
   {
-   "title": "臺南推動移工健康平等有成 勞工局勇奪健康城市獎",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWdGpKWVVfNFJQZGdPM0szZEJIcFB4NTZqVzJCMHFCV0YtRHhfdWVDcE5CbmdOZW1ob251b0lNMFJoNDU1V3JibkNpbnh2cjNXLXZtZmJQcS1LcnM5QV9iZ040ZFBSSzIx?oc=5",
-   "source": "視傳媒",
-   "pubDate": "2026-12-10T07:15:12.000Z",
-   "count": 3,
-   "sources": [
-    {
-     "name": "視傳媒",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWdGpKWVVfNFJQZGdPM0szZEJIcFB4NTZqVzJCMHFCV0YtRHhfdWVDcE5CbmdOZW1ob251b0lNMFJoNDU1V3JibkNpbnh2cjNXLXZtZmJQcS1LcnM5QV9iZ040ZFBSSzIx?oc=5",
-     "title": "臺南推動移工健康平等有成 勞工局勇奪健康城市獎"
-    },
-    {
-     "name": "台灣民眾電子報",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQQkxya2x1N0F4OUlxSUNCbi1IUDcwMVQxQWlkNG5rX0VDMFYzNEhwZHV4c3BuSDhESmUyWXJpWWM3WVRfZ0ViMA?oc=5",
-     "title": "台南市勞工局推動移工健康平等有成勇奪健康城市獎"
-    },
-    {
-     "name": "國際獅子會300C-3區",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UYy0wZmRHU25hbEs5XzdEaFZGcFZiUnFFME93cHg5X2VGUUFWb2hCOTd4bS1TUllkSWNCMjB2UXVieGEta3QwaWJ0cE95endjZVRjaDhNaXlwSnN6UVFILTFnZXI5UDRaTWw4?oc=5",
-     "title": "臺南推動移工健康平等有成 勞工局勇奪健康城市獎"
-    }
-   ],
-   "score": 30
-  },
-  {
-   "title": "菲籍移工刺殺惡霸男！又詭奪「染血佛牌」",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hSVgwVnVseUtfaFBtdVJEYlAtUUlSSFNZQUVtanliN1hma0VZWVdDS1loWUJLdG9COEZYakRaZlEzdVVTeWVFdk9ESGdkel9WeFNfd0Z6ZmFiclZz?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "pubDate": "2026-12-11T04:35:00.000Z",
+   "title": "台北車站黑白格大廳坐下罰7500元？神秘都市傳說：與印尼移工抗議有關嗎，台鐵規範一次看",
+   "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQdVo4dW1YcjZfZTcxUXBVdW5oR1dvUWJvcnpmbmdaVHltc254VktKSUhjT2dMMjN3a1VwZm5ZVG9TNHJMejZQWFFhbEFWMWEwZFBLdnpGZG52YkVNbW5QckRURDd2YmZSdXFXb2owQ1U1Rk1peXRUQ2NrX1BkRWJDZHFseWFrby14bnFETDVaVUpaR2N0b1pQZmx1ckFHVEp3R3otcncxTUlGOXdpNXhHQnFoSDZUQUFpVnc1SDRXeEJtR1RZQU5ib1NDekNWTDdZd3Fxck1kbTJiZlM0WFRYdnhGaURONFBsM1BhWlpXU1J6QnoyWFJDZTVDS0RjN3dKLVdnZUxKUTFCRjJRT3plR21UZTlSZmVrRFp1bnk0a2RrOXJHZ0dxYkM5TlZPMDFaVWJFNVZqZmZYZkU0TGI4bHQ2QXlqYkhEeFFEdmVIbjBLSTZHNnBfdUZPTE1hVVMwY3UweEkxSk5mSG5UeFFlM1RoaFMyNm1LcURQZlBjd3kyNU0zemlFcVVmTm1VRzFEb1RuNWgxU3ZGWE1EZnFjX2p0enFocUVoYmo4YVMxMl9OM3hhRnJ1cGVSMlBqQ2ZaaXF2Q2dORmxfUzVMZWs5T0lIbmY2LTBJY3djcENBQ0toOFNBMWp4YThFalJ1ZTZMdTQ0cFdB?oc=5",
+   "source": "Yahoo新聞",
+   "pubDate": "2026-12-12T07:28:51.000Z",
    "count": 2,
    "sources": [
     {
-     "name": "鏡週刊Mirror Media",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hSVgwVnVseUtfaFBtdVJEYlAtUUlSSFNZQUVtanliN1hma0VZWVdDS1loWUJLdG9COEZYakRaZlEzdVVTeWVFdk9ESGdkel9WeFNfd0Z6ZmFiclZz?oc=5",
-     "title": "菲籍移工刺殺惡霸男！又詭奪「染血佛牌」"
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQdVo4dW1YcjZfZTcxUXBVdW5oR1dvUWJvcnpmbmdaVHltc254VktKSUhjT2dMMjN3a1VwZm5ZVG9TNHJMejZQWFFhbEFWMWEwZFBLdnpGZG52YkVNbW5QckRURDd2YmZSdXFXb2owQ1U1Rk1peXRUQ2NrX1BkRWJDZHFseWFrby14bnFETDVaVUpaR2N0b1pQZmx1ckFHVEp3R3otcncxTUlGOXdpNXhHQnFoSDZUQUFpVnc1SDRXeEJtR1RZQU5ib1NDekNWTDdZd3Fxck1kbTJiZlM0WFRYdnhGaURONFBsM1BhWlpXU1J6QnoyWFJDZTVDS0RjN3dKLVdnZUxKUTFCRjJRT3plR21UZTlSZmVrRFp1bnk0a2RrOXJHZ0dxYkM5TlZPMDFaVWJFNVZqZmZYZkU0TGI4bHQ2QXlqYkhEeFFEdmVIbjBLSTZHNnBfdUZPTE1hVVMwY3UweEkxSk5mSG5UeFFlM1RoaFMyNm1LcURQZlBjd3kyNU0zemlFcVVmTm1VRzFEb1RuNWgxU3ZGWE1EZnFjX2p0enFocUVoYmo4YVMxMl9OM3hhRnJ1cGVSMlBqQ2ZaaXF2Q2dORmxfUzVMZWs5T0lIbmY2LTBJY3djcENBQ0toOFNBMWp4YThFalJ1ZTZMdTQ0cFdB?oc=5",
+     "title": "台北車站黑白格大廳坐下罰7500元？神秘都市傳說：與印尼移工抗議有關嗎，台鐵規範一次看"
     },
     {
-     "name": "三立新聞",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BQ3Qtb0NVS3A2MkNxNEJLSXFhenMwUE1qLXhEWjMyX3JjYlBSempNQ2RIWkdqQXFVQl9ac1I2QnN6Z1JQT0xzatIBTEFVX3lxTE1QVmtJbDdPMVpqQWZVcWJKQm90REdDSmVXa2dUNjY0ZTRhTTB0QlM1ZFpCUENJenFVNFpzZjNoR3JPWG1DWWxMME4zU2k?oc=5",
-     "title": "持刀刺殺惡霸男！菲籍移工詭奪「染血佛牌」：超自然現象能保護自己"
+     "name": "中視全球資訊網",
+     "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOdFNXVW56ZUllSzRQYzg5dS1Ubm1YUFE1ZUQtUlhjdkE5TEtVRWJneHZmN2wtelMwTy02RVFaSkNLNG5lbVgxaVh0ejAxU1kzRDJpZ2xYUVdvQmJyRTVad050Q1ExbnNTOUcyaWNYbHRXeFVVYzdqbDlSN0g4UkFyQi0wSFlLZlRDaHF6cWhPT3lhcVNHZDR1OWU5SUV3SEZaa0RTQ280WFBrdWJmTTNSUWdzaEZHOTR3Z3NtOXR6ZnJBQ19DUFlhOWFLWDBteUxnTlp5dEJzQTN4cXgzelNCVzB1UXR6S01YQjNtZVl6UHNvRVhoSGE4SE5ldTl6SnhJLXlMMGVxSEZOMjI0eXBhamNWVEpjU3R5T010T3ZGTnQ5a242Z0Z6aG1iWngwdjJ6WWNqRzkycnQxM2E2TUtQUE5CUnRwMUtyTmhGUFd5bm5OVGxzemNqaWJuVF9NbF9qV2c?oc=5",
+     "title": "《生活一把罩》北車下「禁坐令」違者重罰7500元？！ 疑防12/20移工抗爭？！"
     }
    ],
-   "score": 20
+   "score": 21.7
   },
   {
-   "title": "「工」不應求只能寄望放寬移工? 國內勞動力缺口續擴大",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jakx0VFpMRnE2NFZ0cWVtb180T3o1b1lDSUJ1NE16UU84aHM3cFlOTk1XRnpHbDdQVlpDWW52ZDVfQlFTckVMUWNHSjJ5a2o4WlUteF93?oc=5",
-   "source": "LINE TODAY",
-   "pubDate": "2026-12-10T11:15:37.000Z",
+   "title": "美國調高H-1B 簽證最低薪資門檻防低價外籍人力衝擊本土就業- 財經新聞",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDFfM09xaHhGM29wWDYzRmk2d1pMUlVFaHU1cDY3YVhvSlEzRHg0di13VmM5TUNEZlFnc3ZqOVhPNGxTZmxfbHplZ2h2SG1rX1NScWNuTjZqTXdNbjlPa0Y3eTQxMXpWOVZGWHFLUXhvUW1GMnM1M1FpQTZLWTNwc05aR3JScGRabWhMNg?oc=5",
+   "source": "PChome Online 新聞",
+   "pubDate": "2026-12-12T02:16:24.000Z",
    "count": 2,
    "sources": [
     {
-     "name": "LINE TODAY",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jakx0VFpMRnE2NFZ0cWVtb180T3o1b1lDSUJ1NE16UU84aHM3cFlOTk1XRnpHbDdQVlpDWW52ZDVfQlFTckVMUWNHSjJ5a2o4WlUteF93?oc=5",
-     "title": "「工」不應求只能寄望放寬移工? 國內勞動力缺口續擴大"
+     "name": "PChome Online 新聞",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDFfM09xaHhGM29wWDYzRmk2d1pMUlVFaHU1cDY3YVhvSlEzRHg0di13VmM5TUNEZlFnc3ZqOVhPNGxTZmxfbHplZ2h2SG1rX1NScWNuTjZqTXdNbjlPa0Y3eTQxMXpWOVZGWHFLUXhvUW1GMnM1M1FpQTZLWTNwc05aR3JScGRabWhMNg?oc=5",
+     "title": "美國調高H-1B 簽證最低薪資門檻防低價外籍人力衝擊本土就業- 財經新聞"
     },
     {
-     "name": "TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PMlloaUxHS3VXTnQ3MkVUYmFDQmMwVGo4aGE1enJBTFROMGRNamZuVFZiSmw1bW9DM0hXRHRoSWZxMUlDcHRTRmI0MGhGQQ?oc=5",
-     "title": "「工」不應求只能寄望放寬移工? 國內勞動力缺口續擴大"
+     "name": "商傳媒",
+     "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVGZsTUtDV1ZHZ0R0N0dGTHVLd2gzMDZRQkowR19CME54a0U4UjRaek9pV2FZY0UyS3B0N1Y0dlhEVHg4SDFGVW1JUW9IWTdZM2xobE5tZldKN0JNcExrdlBuZTNaZWYxRkNHMGp5SmdnbzBHT1RkOXZEenBSTDVRUGRULVNnaWg4aDhqRi1QT3dNRUUwWGRTcjV0YUlObXBQanRnYkV1djk2WUN5WUhOYmlvT2ZSd2JJMnlsV1l5OHJ2NXNmb01uX2ROamx2bk41bmJiMkNwRFBQMGJJQ1JEY2sySWgxakRSM1gzMUdleVdhOU5oNUxsYkVIbFlvZFdla3dJZnF0TzhmbktISVRNUm4xX0VrdV84THhLdzdCRWkybU1aTmV5cXgyOWJjOVpYLW1fcTFGdG1mUjFpdnNrZnI2YU9RTjZnSGNZZlo2MFhHZWk0SGxVWkpqc013dElrT2JaOEJ0R0oxYkxJQUYyNmEwY2U3bFllM2NzTk9EQVpWTkJkZENYeWo1eDNhVGJmUnpSbWRzR0pReGRqTVF6akRBcDZ1N21tbUpabHRR?oc=5",
+     "title": "美國調高 H-1B 簽證最低薪資門檻 防低價外籍人力衝擊本土就業"
     }
    ],
-   "score": 20
-  },
-  {
-   "title": "市府新聞稿-把專業帶進家門！北市「到宅訓練」手把手助外籍看護工上手",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaUtLMWZHTFZFeEdTbVdxREd1UGdYZHNBY0k5bldkT2JGZE5LNkZidDhneEJtdUVINW1QMFBwYk5fVnBqeE0ydFhFVGhobm1mT1RmSDFYSDJTa2FSQXNiZ19VZzMtNXF2a1ZzRkF1dXpzRFZKaU8zelRZaWxtdDFZdXljQlM?oc=5",
-   "source": "臺北市政府全球資訊網",
-   "pubDate": "2026-12-10T02:52:36.000Z",
-   "count": 2,
-   "sources": [
-    {
-     "name": "臺北市政府全球資訊網",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaUtLMWZHTFZFeEdTbVdxREd1UGdYZHNBY0k5bldkT2JGZE5LNkZidDhneEJtdUVINW1QMFBwYk5fVnBqeE0ydFhFVGhobm1mT1RmSDFYSDJTa2FSQXNiZ19VZzMtNXF2a1ZzRkF1dXpzRFZKaU8zelRZaWxtdDFZdXljQlM?oc=5",
-     "title": "市府新聞稿-把專業帶進家門！北市「到宅訓練」手把手助外籍看護工上手"
-    },
-    {
-     "name": "蕃新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NQkpMUEo2R3VrNnBNQlhPWU5pd3VDeXplYnJmWW0zN1VDNkJxSk1CUXU1QlJlV01td1BtUUs5N0JxbXdnNllFenZXMnNmLWZhYWc?oc=5",
-     "title": "臺北市免費到宅訓練服務助530家外籍看護工提升專業技能"
-    }
-   ],
-   "score": 20
+   "score": 20.9
   }
  ],
  "errors": []
