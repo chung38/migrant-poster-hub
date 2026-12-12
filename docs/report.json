@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-11T11:37:12.653Z",
- "finishedAt": "2026-12-11T11:37:34.863Z",
+ "startedAt": "2026-12-12T11:54:07.201Z",
+ "finishedAt": "2026-12-12T11:54:21.562Z",
  "sources": [
   {
    "id": "wda-file",
@@ -9,7 +9,7 @@
    "ok": true,
    "newItems": [],
    "errors": [],
-   "listedDetails": 0,
+   "listedDetails": 15,
    "fetchedDetails": 0,
    "newCount": 0
   },
