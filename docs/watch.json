@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-14T10:03:17.434Z",
+ "checkedAt": "2026-12-14T16:19:00.188Z",
  "days": 60,
  "items": [
   {
@@ -8,6 +8,13 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51MGVCMXZCVGdVcklFU3Rnc2lNakNfSHhfYS1rUGNBYy16dWtpbk5NVEpULXNyejd0bWZ4bjUyR1FKdG56SEltX0pQa00?oc=5",
    "source": "桃園電子報",
    "pubDate": "2026-12-09T03:46:10.000Z"
+  },
+  {
+   "topic": "最低工資",
+   "title": "嘉義縣提醒116年1月1日起最低工資調升 月薪30,900元、時薪205元",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIUnNnSWdnUkVEakdJMWw4ODFBSmNhZjRTbDVQLW0taktFSlJENklwTTd2Qnh1bHlDS2NmOWhSU0ZEbVhzYUJBTF93d1ZjRTBxOEE?oc=5",
+   "source": "蕃新聞",
+   "pubDate": "2026-12-07T05:09:58.000Z"
   },
   {
    "topic": "最低工資",
@@ -99,13 +106,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOTEY1MmpRUGsxNm43c0lON2pLdGluTXBOc1NNN05Td2t2aFpTVHphNXMwWG9EZ3c0ckFsdHl4NEh4TWRIb2ZZTFBTMXVQVkNPYlBiMnlpeE9EaHhWSUdsNjVicDBXS2ZsNWUwY3JFZTQ?oc=5",
    "source": "大成報",
    "pubDate": "2026-10-20T07:00:00.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "最低工資公告：2027年月薪30,900元、時薪205元 1/1生效",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PVXB0c1FXbkZhaWVVbF9uZzgtSnBtVUNmR19xcXFJUUZ3N0xpMEZIcGNXRHZBZmZaY3Q0SEFHcEtFZzlTOHc4Z3JVS1JxR3dOZFJhSDNIWDVBeHF1MHRHT2VDTlNkWHhHejBRc2IyTTdIeDZBdGtONTBwV2E?oc=5",
-   "source": "索引新聞",
-   "pubDate": "2026-10-18T07:00:00.000Z"
   }
  ],
  "errors": []
