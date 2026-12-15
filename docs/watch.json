@@ -1,27 +1,20 @@
 {
- "checkedAt": "2026-12-14T16:19:00.188Z",
+ "checkedAt": "2026-12-15T16:05:24.057Z",
  "days": 60,
  "items": [
+  {
+   "topic": "最低工資",
+   "title": "自116年1月1日起，每月最低工資調整為新臺幣(以下同)30,900元；每小時最低工資調整為205元。",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajktYmtmZ0h1Qlo1S0ktcEN0cjRDY3JLQTl0QVlTcEtFZmtvcnNiSzYzMnlfdy0yMnhoMkxkSzZocGZCNGt6bFo4d0RhTjJlaFMzVzNwMEt6a2JJZUZBelo1T05JXzJ5a2dybzJHVUZrRnVHRUpwMkM3ZG9QVEs3QUJKRUxHbmU1VUM1dnF5RFdCRm5EYXpRaUdxOU9tY3V2YkU1Z2ZhNDhFMHFz?oc=5",
+   "source": "屏東縣政府全球資訊網",
+   "pubDate": "2026-12-14T19:29:52.000Z"
+  },
   {
    "topic": "最低工資",
    "title": "明年元旦起基本工資調漲 月薪30900元、時薪205元",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51MGVCMXZCVGdVcklFU3Rnc2lNakNfSHhfYS1rUGNBYy16dWtpbk5NVEpULXNyejd0bWZ4bjUyR1FKdG56SEltX0pQa00?oc=5",
    "source": "桃園電子報",
    "pubDate": "2026-12-09T03:46:10.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "嘉義縣提醒116年1月1日起最低工資調升 月薪30,900元、時薪205元",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIUnNnSWdnUkVEakdJMWw4ODFBSmNhZjRTbDVQLW0taktFSlJENklwTTd2Qnh1bHlDS2NmOWhSU0ZEbVhzYUJBTF93d1ZjRTBxOEE?oc=5",
-   "source": "蕃新聞",
-   "pubDate": "2026-12-07T05:09:58.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "最低工資明年起調漲 勞保局將主動調整勞保、勞退投保金額",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITmRyOV9mMGgxaEladUFHT05qZnl1Z0ZvRG5QX09NbTVoR2JBNzNzSURHb1pFc2VUZjR2MUExVTJQcGMzczk0Y0liSXdlR0t0cVQ2VUVIVWFwcGo5YlZael9qRWx6MklicnFVVzhMWQ?oc=5",
-   "source": "知新聞",
-   "pubDate": "2026-11-27T09:53:00.000Z"
   },
   {
    "topic": "最低工資",
@@ -32,17 +25,17 @@
   },
   {
    "topic": "最低工資",
+   "title": "最低工資明年起調漲 勞保局將主動調整勞保、勞退投保金額",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBITmRyOV9mMGgxaEladUFHT05qZnl1Z0ZvRG5QX09NbTVoR2JBNzNzSURHb1pFc2VUZjR2MUExVTJQcGMzczk0Y0liSXdlR0t0cVQ2VUVIVWFwcGo5YlZael9qRWx6MklicnFVVzhMWQ?oc=5",
+   "source": "知新聞",
+   "pubDate": "2026-11-27T08:00:00.000Z"
+  },
+  {
+   "topic": "最低工資",
    "title": "最低工資明年調漲效應…勞退級距調整 135萬名勞工退休金變多",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS3Z4S095TjFKN202bEhOWmlDcWtnWjRWbEE5ZThYQmk2azRaVHh2R3VCYnFZWmw5aXFQMFRLNkNGbmJBUUlvQjg5Q2FPUkJMaWp3RTBOMkhtTUt0Nkg5WWc5cUV0VjhOV2R6UGlyREhJQ09LTTZ5RGdHRVMzNWx3Mg?oc=5",
    "source": "104職場力",
    "pubDate": "2026-11-26T08:00:00.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "最低工資明年調漲效應勞退級距調整135萬名勞工退休金變多- 股市爆料同學會",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82c0YxaFlYdkFFaEFKU0NnQ1VsSElSZDB4a2dzNHVJOUFlMGRFMnB4OFZ2TURmX21rSjhNZnlXRElPTGFBZVA1dTZBNmctYXNkY2JYbFhVaFA?oc=5",
-   "source": "CMoney",
-   "pubDate": "2026-11-24T18:46:11.000Z"
   },
   {
    "topic": "最低工資",
@@ -70,6 +63,13 @@
    "title": "最低工資再調漲 勞保投保分級表縮至10級、306萬勞工保費調升",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1neXI4bDhvRWhXZ3g1MVJ1S0xJeXpMcDQ0S2xiYV9CVFRRVVhaUG1Ud09jRU92Qkt5OHNsdkowNWgtWUlsdGxwWGFIcHN6clNJTFMxWTE3eEJtRkV2bWZJ0gFkQVVfeXFMTzdxN0dtUjdFT01fT3ZQM3BPLV95dHJCd3lQN3ZvckUzZ1JXc0Q1NmJCSHFlWnVQNFBJM0o5d3puNHBObDdDdW9wQkRMdWlkM0E5eERZUkw5dE1sbTYySmtXWGtMVw?oc=5",
    "source": "自由財經",
+   "pubDate": "2026-11-18T08:00:00.000Z"
+  },
+  {
+   "topic": "最低工資",
+   "title": "明年306萬勞工調漲最低工資 勞保投保薪資分級一起更新",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhNXZ4MHBablhsQ0tHY0twTTBncWtPYXI0a01HQUdkdm1xVkh3SGtPTjBZdm9SbC1SSjlJc1BIbUFraDliMUVxdTBGREg5S29WU1hEMDZkdjIwUdIBX0FVX3lxTE5ZMGRWcUdHWkRQX09SR2ZQR1h4TENmX0NGRHBGRy16Njk5WjV0a3ZjNjMwclQtaWRpMTFTTnI5V0NiXzZzd213X013RjMyZjF3R01Wb1haUmxLb1JhZ0ZV?oc=5",
+   "source": "經濟日報",
    "pubDate": "2026-11-18T08:00:00.000Z"
   },
   {

@@ -1,60 +1,73 @@
 {
- "startedAt": "2026-12-14T10:02:03.202Z",
- "finishedAt": "2026-12-14T10:03:04.702Z",
+ "startedAt": "2026-12-15T16:04:30.910Z",
+ "finishedAt": "2026-12-15T16:05:11.629Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
    "ok": true,
-   "newItems": [],
+   "newItems": [
+    "LINE@移點通-【投資穩賺不賠？小心「假投資」】-多國語言版－中文版",
+    "LINE@移點通-【投資穩賺不賠？小心「假投資」】-多國語言版－印尼文版",
+    "LINE@移點通-【投資穩賺不賠？小心「假投資」】-多國語言版－泰文版",
+    "LINE@移點通-【投資穩賺不賠？小心「假投資」】-多國語言版－英文版",
+    "LINE@移點通-【投資穩賺不賠？小心「假投資」】-多國語言版－越南文版",
+    "LINE@移點通-【投資穩賺不賠？小心「假投資」】-多國語言版－【投資穩賺不賠？小心「假投資」】-詐騙",
+    "LINE@移點通-【手機下注也是賭博！別讓一時好奇越陷越深】-多國語言版－中文版",
+    "LINE@移點通-【手機下注也是賭博！別讓一時好奇越陷越深】-多國語言版－印尼文版",
+    "LINE@移點通-【手機下注也是賭博！別讓一時好奇越陷越深】-多國語言版－泰文版",
+    "LINE@移點通-【手機下注也是賭博！別讓一時好奇越陷越深】-多國語言版－英文版",
+    "LINE@移點通-【手機下注也是賭博！別讓一時好奇越陷越深】-多國語言版－越南文版",
+    "LINE@移點通-【手機下注也是賭博！別讓一時好奇越陷越深】-多國語言版"
+   ],
    "errors": [],
    "listedDetails": 15,
-   "fetchedDetails": 0,
-   "newCount": 0
+   "fetchedDetails": 2,
+   "newCount": 12
   },
   {
    "id": "motc-168-vi",
    "name": "168交通安全入口網－越南文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-id",
    "name": "168交通安全入口網－印尼文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-th",
    "name": "168交通安全入口網－泰文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-en",
    "name": "168交通安全入口網－英文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
