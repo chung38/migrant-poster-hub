@@ -1,60 +1,68 @@
 {
- "startedAt": "2026-12-17T02:32:50.167Z",
- "finishedAt": "2026-12-17T02:33:55.202Z",
+ "startedAt": "2026-12-18T01:32:54.788Z",
+ "finishedAt": "2026-12-18T01:33:57.804Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
    "ok": true,
-   "newItems": [],
+   "newItems": [
+    "LINE@移點通-【大眾運輸禮儀：乘坐捷運】-多國語言版－中文版",
+    "LINE@移點通-【大眾運輸禮儀：乘坐捷運】-多國語言版－印尼文版",
+    "LINE@移點通-【大眾運輸禮儀：乘坐捷運】-多國語言版－泰文版",
+    "LINE@移點通-【大眾運輸禮儀：乘坐捷運】-多國語言版－英文版",
+    "LINE@移點通-【大眾運輸禮儀：乘坐捷運】-多國語言版－越南文版",
+    "LINE@移點通-【大眾運輸禮儀：乘坐捷運】-多國語言版",
+    "LINE@移點通-【移工休假、失聯或重大傷病時，照顧需求怎麼辦？】"
+   ],
    "errors": [],
    "listedDetails": 15,
-   "fetchedDetails": 0,
-   "newCount": 0
+   "fetchedDetails": 2,
+   "newCount": 7
   },
   {
    "id": "motc-168-vi",
    "name": "168交通安全入口網－越南文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-id",
    "name": "168交通安全入口網－印尼文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-th",
    "name": "168交通安全入口網－泰文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-en",
    "name": "168交通安全入口網－英文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
