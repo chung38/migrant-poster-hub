@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T01:26:41.497Z",
+ "checkedAt": "2026-12-19T06:54:22.406Z",
  "days": 60,
  "items": [
   {
@@ -7,7 +7,7 @@
    "title": "2027 年 1 月新制一次看：普發一萬先行動支通過、最低工資3 萬 900 元、勞保費13%、產假 14 週",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUTlLQk1FTjBVZGJqWTlreS0tdVpqdHZpSWoyeWVCSmN0Z3liSTg5dHpOamtTWlBZQWNfckpJb2JxLUQ1azZURTFmc09HUTZVeERvQUxoX1lGMjFpZ2o0Qg?oc=5",
    "source": "經理人",
-   "pubDate": "2026-12-18T22:03:48.000Z"
+   "pubDate": "2026-12-19T04:44:08.000Z"
   },
   {
    "topic": "最低工資",
@@ -32,10 +32,24 @@
   },
   {
    "topic": "最低工資",
+   "title": "明年元旦起基本工資調漲 月薪30900元、時薪205元",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51MGVCMXZCVGdVcklFU3Rnc2lNakNfSHhfYS1rUGNBYy16dWtpbk5NVEpULXNyejd0bWZ4bjUyR1FKdG56SEltX0pQa00?oc=5",
+   "source": "桃園電子報",
+   "pubDate": "2026-12-09T03:46:10.000Z"
+  },
+  {
+   "topic": "最低工資",
    "title": "嘉義縣提醒116年1月1日起最低工資調升 月薪30,900元、時薪205元",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIUnNnSWdnUkVEakdJMWw4ODFBSmNhZjRTbDVQLW0taktFSlJENklwTTd2Qnh1bHlDS2NmOWhSU0ZEbVhzYUJBTF93d1ZjRTBxOEE?oc=5",
    "source": "蕃新聞",
    "pubDate": "2026-12-07T08:00:00.000Z"
+  },
+  {
+   "topic": "最低工資",
+   "title": "配合最低工資 健保級距將連動上調 移工自付額約479元 以實際公告為準",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PdGlPY0lkbk54b3N0ZDRRQ2UwS2hZa1FoYU96TGdrVVhWTjE2Um5sOWxGQUZnU2tCYmNGZGNnTWdPblhZZm15LWRFeTRFYWtZNkRkLQ?oc=5",
+   "source": "集士國際開發股份有限公司",
+   "pubDate": "2026-11-30T08:00:00.000Z"
   },
   {
    "topic": "最低工資",
@@ -92,20 +106,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhNXZ4MHBablhsQ0tHY0twTTBncWtPYXI0a01HQUdkdm1xVkh3SGtPTjBZdm9SbC1SSjlJc1BIbUFraDliMUVxdTBGREg5S29WU1hEMDZkdjIwUdIBX0FVX3lxTE5ZMGRWcUdHWkRQX09SR2ZQR1h4TENmX0NGRHBGRy16Njk5WjV0a3ZjNjMwclQtaWRpMTFTTnI5V0NiXzZzd213X013RjMyZjF3R01Wb1haUmxLb1JhZ0ZV?oc=5",
    "source": "經濟日報",
    "pubDate": "2026-11-18T08:00:00.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "違反最低工資將按次累罰 新制明年元旦上路",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLbDFITWdMTnJVSzYzRlY5NUZ2ZDdmclR0ZkxoaVRuQnJaODQxNUU2NmRSWUlwRTZtS2pySzU4dThNY1VFNmczWVJGVWJFTkN5cVFiUXVjaTRYQXc?oc=5",
-   "source": "Newtalk新聞",
-   "pubDate": "2026-11-11T08:00:00.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "基本工資連 11 漲！2027 最低月薪 30900 元、企業違規將按次加罰",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qaFFUMDNkNW9SVUp3RWx4Tm1kY1dENFctUVJjVnVVMTZ6RVJwdHllcURUN2pVdjdiQ0FRWF93R2ZuRFJpcC1TazRYTTlkRXBxdUpUM1JqdW9VNElnWTdJdA?oc=5",
-   "source": "經理人",
-   "pubDate": "2026-11-09T08:00:00.000Z"
   }
  ],
  "errors": []
