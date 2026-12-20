@@ -1,16 +1,16 @@
 {
- "startedAt": "2026-12-19T01:25:44.959Z",
- "finishedAt": "2026-12-19T01:26:29.364Z",
+ "startedAt": "2026-12-20T01:06:50.880Z",
+ "finishedAt": "2026-12-20T01:07:10.575Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：HTTP 504"
-   ],
+   "errors": [],
+   "listedDetails": 15,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
