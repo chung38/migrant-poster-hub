@@ -1,17 +1,25 @@
 {
- "startedAt": "2026-12-24T02:45:09.358Z",
- "finishedAt": "2026-12-24T02:45:25.267Z",
+ "startedAt": "2026-12-25T02:38:58.699Z",
+ "finishedAt": "2026-12-25T02:41:20.435Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
    "ok": true,
-   "newItems": [],
+   "newItems": [
+    "LINE@移點通-【聖誕快樂】-多國語言版－中文版",
+    "LINE@移點通-【聖誕快樂】-多國語言版－印尼文版",
+    "LINE@移點通-【聖誕快樂】-多國語言版－泰文版",
+    "LINE@移點通-【聖誕快樂】-多國語言版－英文版",
+    "LINE@移點通-【聖誕快樂】-多國語言版－越南文版",
+    "LINE@移點通-【聖誕快樂】-多國語言版－雇主版",
+    "LINE@移點通-【聖誕快樂】-多國語言版－【聖誕快樂】－節慶"
+   ],
    "errors": [],
    "listedDetails": 15,
-   "fetchedDetails": 0,
-   "newCount": 0
+   "fetchedDetails": 1,
+   "newCount": 7
   },
   {
    "id": "motc-168-vi",
@@ -61,22 +69,22 @@
    "id": "judicial-labor",
    "name": "司法院 勞動事件法專區（多國語推廣單）",
    "agency": "司法院",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 14,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
    "id": "fda-promo",
    "name": "食品藥物管理署 文宣品下載（只收多國語／反毒）",
    "agency": "衛福部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 10,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：The operation was aborted due to timeout"
+   ],
    "newCount": 0
   },
   {

@@ -1,6 +1,192 @@
 {
  "items": [
   {
+   "id": "26f9024d1a92",
+   "title": "LINE@移點通-【聖誕快樂】-多國語言版－中文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a277c97201a28838a3462941",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a277c97201a28838a324293b.pdf",
+   "ext": "png",
+   "size": 522043,
+   "sha256": "b729762a8d7374146ae8e7b7cbe8f5f3ece2c218e1e7098a887c222a5c00c824",
+   "thumb": "thumbs/26f9024d1a92.webp",
+   "phash": "1011101110001101001100111000011000011011111110111100101101111111110001010111111111100101111111110000111111111000000011101111000000001000100110100010101010111101010001000101101001000100010110001011010101111101100000000111000000110001001101000111010100110100",
+   "date": "2026-12-25",
+   "langs": [
+    "multi"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2026/12/25更新日期：2026/12/25 標題：LINE@移點通-【聖誕快樂】-多國語言版 內容： ▍Merry Christmas聖誕節即將到來，街道上點亮繽紛燈飾，處處洋溢著歡樂的節慶氣氛！祝大家聖誕節快樂 英文版▍Merry ChristmasChristmas is coming, the streets are decor",
+   "addedAt": "2026-12-25T02:39:02.751Z"
+  },
+  {
+   "id": "a0facc5380b6",
+   "title": "LINE@移點通-【聖誕快樂】-多國語言版－印尼文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a277c97201a28838a3462941",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a277c97201a28838a32f293d.pdf",
+   "ext": "png",
+   "size": 515617,
+   "sha256": "c2920fbd61a125952711b86d1969e0e726ce4596066d84d05b07c45aa06538d3",
+   "thumb": "thumbs/a0facc5380b6.webp",
+   "phash": "0011101110001101001100111000011000011011111101110110101101111111101000110111110111101001111111010000010111010000000001000101000000001010100110100010101010111101010001000101101001000100010110001011010101111000010100010011110100110011000001010111010100110100",
+   "date": "2026-12-25",
+   "langs": [
+    "multi",
+    "id"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2026/12/25更新日期：2026/12/25 標題：LINE@移點通-【聖誕快樂】-多國語言版 內容： ▍Merry Christmas聖誕節即將到來，街道上點亮繽紛燈飾，處處洋溢著歡樂的節慶氣氛！祝大家聖誕節快樂 英文版▍Merry ChristmasChristmas is coming, the streets are decor",
+   "addedAt": "2026-12-25T02:39:03.784Z"
+  },
+  {
+   "id": "64c9dba3a95c",
+   "title": "LINE@移點通-【聖誕快樂】-多國語言版－泰文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a277c97201a28838a3462941",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a277c97201a28838a33a293f.pdf",
+   "ext": "png",
+   "size": 527999,
+   "sha256": "1b7b33d0f9410dec0cad993d939427a70425321e52687c5cdf384de1a73dc466",
+   "thumb": "thumbs/64c9dba3a95c.webp",
+   "phash": "0011101110001101001100111010011000011011111010110111101111110011111100111111111101100101111111110000010111101000000001001110100000001010100010100010101010011101010001000101101001000100010110001011010101111000100011001011111000110101000101100111010100110100",
+   "date": "2026-12-25",
+   "langs": [
+    "multi",
+    "th"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2026/12/25更新日期：2026/12/25 標題：LINE@移點通-【聖誕快樂】-多國語言版 內容： ▍Merry Christmas聖誕節即將到來，街道上點亮繽紛燈飾，處處洋溢著歡樂的節慶氣氛！祝大家聖誕節快樂 英文版▍Merry ChristmasChristmas is coming, the streets are decor",
+   "addedAt": "2026-12-25T02:39:04.979Z"
+  },
+  {
+   "id": "34ea4e48bb16",
+   "title": "LINE@移點通-【聖誕快樂】-多國語言版－英文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a277c97201a28838a3462941",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a277c97201a28838a32a293c.pdf",
+   "ext": "png",
+   "size": 511834,
+   "sha256": "1ee36a40e1abc21c84c9e850c8157e80300570c5f6dfdfc2d26f0efc448b03bb",
+   "thumb": "thumbs/34ea4e48bb16.webp",
+   "phash": "0011101110001101001100111000111000011011111011110100101111110111110001011111111111100101111111110000111111111000000011101111000000001000100110100010101010111101010001000101101001000100010110001011010101111001100110111011010000010011001001000111010100110100",
+   "date": "2026-12-25",
+   "langs": [
+    "multi",
+    "en"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2026/12/25更新日期：2026/12/25 標題：LINE@移點通-【聖誕快樂】-多國語言版 內容： ▍Merry Christmas聖誕節即將到來，街道上點亮繽紛燈飾，處處洋溢著歡樂的節慶氣氛！祝大家聖誕節快樂 英文版▍Merry ChristmasChristmas is coming, the streets are decor",
+   "addedAt": "2026-12-25T02:39:06.171Z"
+  },
+  {
+   "id": "d8c5ff91ec56",
+   "title": "LINE@移點通-【聖誕快樂】-多國語言版－越南文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a277c97201a28838a3462941",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a277c97201a28838a334293e.pdf",
+   "ext": "png",
+   "size": 501711,
+   "sha256": "10916d68e0b4a66a87345f869e82b461a672a9359b9c078deca4e4b35972fdc9",
+   "thumb": "thumbs/d8c5ff91ec56.webp",
+   "phash": "0011101110001101001100111000011000011011111011110100001111111111110000111111111111101001111111110000001111101100000000101110111000001010100110100010101010111101010001000101100001000100010110001011010101111000010010010111100100110011001010000111010100110100",
+   "date": "2026-12-25",
+   "langs": [
+    "multi",
+    "vi"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2026/12/25更新日期：2026/12/25 標題：LINE@移點通-【聖誕快樂】-多國語言版 內容： ▍Merry Christmas聖誕節即將到來，街道上點亮繽紛燈飾，處處洋溢著歡樂的節慶氣氛！祝大家聖誕節快樂 英文版▍Merry ChristmasChristmas is coming, the streets are decor",
+   "addedAt": "2026-12-25T02:39:07.372Z"
+  },
+  {
+   "id": "ac27055c26ff",
+   "title": "LINE@移點通-【聖誕快樂】-多國語言版－雇主版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a277c97201a28838a3462941",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a277c97201a28838a33f2940.pdf",
+   "ext": "png",
+   "size": 525390,
+   "sha256": "4ea25809ee79a8643cff87c8760c7ccde07d13b11aa42538f405495696c768b7",
+   "thumb": "thumbs/ac27055c26ff.webp",
+   "phash": "1011101111100101001100111100011000011011110100111100101111110111111001010111111111000101110111110000111111100000000011101111100000001000111110100010100000111101010010001101100001000100010110001011010101111000010010010010011100001001001001110100101000100100",
+   "date": "2026-12-25",
+   "langs": [
+    "multi"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2026/12/25更新日期：2026/12/25 標題：LINE@移點通-【聖誕快樂】-多國語言版 內容： ▍Merry Christmas聖誕節即將到來，街道上點亮繽紛燈飾，處處洋溢著歡樂的節慶氣氛！祝大家聖誕節快樂 英文版▍Merry ChristmasChristmas is coming, the streets are decor",
+   "addedAt": "2026-12-25T02:39:08.580Z"
+  },
+  {
+   "id": "30e0d8a3f36d",
+   "title": "LINE@移點通-【聖誕快樂】-多國語言版－【聖誕快樂】－節慶",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a277c97201a28838a3462941",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a277c97201a28839500e294c.pdf",
+   "ext": "pdf",
+   "size": 3934296,
+   "sha256": "c2eef4fd66d63db25ce2546c4b7c92e9db7ebae02e950ce53572478a8a35ef04",
+   "thumb": "thumbs/30e0d8a3f36d.webp",
+   "phash": "1011101110001101001100111010011000011011111010111100101111111111110001011111111111100101111111110000111111101000000011101111000000001000100110100010101010111101010001000101100001000100010110001011010101111101100101010101010000110101010001000111010100110100",
+   "date": "2026-12-25",
+   "langs": [
+    "multi"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2026/12/25更新日期：2026/12/25 標題：LINE@移點通-【聖誕快樂】-多國語言版 內容： ▍Merry Christmas聖誕節即將到來，街道上點亮繽紛燈飾，處處洋溢著歡樂的節慶氣氛！祝大家聖誕節快樂 英文版▍Merry ChristmasChristmas is coming, the streets are decor",
+   "addedAt": "2026-12-25T02:39:14.174Z"
+  },
+  {
    "id": "a9ed96058d4e",
    "title": "LINE@移點通-【請把安全帽戴好、安全帶繫好】-多國語言版－中文版",
    "agency": "勞動部",
@@ -17915,7 +18101,7 @@
    "version": "印尼語版（Indonesia）"
   }
  ],
- "updatedAt": "2026-12-24T02:45:25.254Z",
+ "updatedAt": "2026-12-25T02:41:20.427Z",
  "repo": "chung38/migrant-poster-hub",
  "branch": "main",
  "categories": [
