@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:54:11.335Z",
+ "updatedAt": "2026-12-25T17:13:52.597Z",
  "mode": "headline",
  "countries": [
   {
@@ -11,24 +11,24 @@
    "items": [
     {
      "kind": "headline",
-     "url": "https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E5%B7%A9%E5%9B%BA%E8%B6%8A%E5%8D%97%E4%BD%9C%E4%B8%BA%E5%9C%B0%E5%8C%BA%E5%92%8C%E5%9B%BD%E9%99%85%E8%88%9E%E5%8F%B0%E4%B8%8A%E7%A7%AF%E6%9E%81%E8%B4%9F%E8%B4%A3%E4%BB%BB%E7%9A%84%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%9C%B0%E4%BD%8D-post148212.html",
-     "title": "2026年越南外交：鞏固越南作為地區和國際舞臺上積極、負責任的戰略伙伴地位",
+     "url": "https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E5%88%9B%E9%80%A0%E6%9D%A1%E4%BB%B6%E8%AE%A9%E4%BA%BA%E6%B0%91%E6%9B%B4%E5%8A%A0%E5%B9%BF%E6%B3%9B%E5%88%87%E5%AE%9E%E5%9C%B0%E5%8F%82%E4%B8%8E%E5%9B%BD%E5%AE%B6%E4%BA%8B%E5%8A%A1-post148235.html",
+     "title": "黨中央總書記、國家主席蘇林：創造條件，讓人民更加廣泛、切實地參與國家事務",
      "date": null,
      "source": "西貢解放日報（華文版）",
      "hot": true
     },
     {
      "kind": "headline",
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%85%A8%E9%9D%A2%E6%8F%90%E5%8D%87%E6%B5%B7%E6%B4%8B%E6%B5%B7%E5%B2%9B%E5%8C%BB%E7%96%97%E6%9C%8D%E5%8A%A1%E8%83%BD%E5%8A%9B-post148197.html",
-     "title": "胡志明市全面提升海洋海島醫療服務能力",
+     "url": "https://cn.sggp.org.vn/%E6%B5%B7%E5%86%9B%E7%AC%AC%E4%BA%8C%E5%8C%BA%E5%8A%A9%E5%8A%9B%E6%B8%94%E6%B0%91%E5%87%BA%E6%B5%B7%E5%AE%88%E6%B5%B7-post148234.html",
+     "title": "海軍第二區助力漁民出海守海",
      "date": null,
      "source": "西貢解放日報（華文版）",
      "hot": true
     },
     {
      "kind": "headline",
-     "url": "https://cn.sggp.org.vn/%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%BB%A5%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%88%90%E6%95%88%E8%A1%A1%E9%87%8F%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%B7%A5%E4%BD%9C%E8%B4%A8%E9%87%8F-post148187.html",
-     "title": "政府總理黎明興：以經濟發展成效衡量銀行業工作質量",
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%8C%BB%E7%96%97%E9%83%A8%E9%97%A8%E8%81%9A%E7%84%A6%E5%85%AD%E9%A1%B9%E9%87%8D%E7%82%B9%E4%BB%BB%E5%8A%A1-%E6%8F%90%E5%8D%87%E8%AF%8A%E7%96%97%E8%B4%A8%E9%87%8F-post148223.html",
+     "title": "胡志明市醫療部門聚焦六項重點任務 提升診療質量",
      "date": null,
      "source": "西貢解放日報（華文版）",
      "hot": true
@@ -44,6 +44,13 @@
    "items": [
     {
      "kind": "headline",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-25/210516.shtml",
+     "title": "菲重申對沙巴法律權利 馬來西亞斷然拒絕聲索",
+     "date": "2026-12-25",
+     "source": "菲律賓商報"
+    },
+    {
+     "kind": "headline",
      "url": "https://www.shangbao.com.ph/fgyw/2026/12-24/210464.shtml",
      "title": "國會確認蘇道為第16任副總統",
      "date": "2026-12-24",
@@ -53,13 +60,6 @@
      "kind": "headline",
      "url": "https://www.shangbao.com.ph/fgyw/2026/12-24/210463.shtml",
      "title": "小馬料1月4日簽署 2027年7.2兆元預算",
-     "date": "2026-12-24",
-     "source": "菲律賓商報"
-    },
-    {
-     "kind": "headline",
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-24/210461.shtml",
-     "title": "預算監督機構： 明年預算有1兆「可疑跡象」",
      "date": "2026-12-24",
      "source": "菲律賓商報"
     }
