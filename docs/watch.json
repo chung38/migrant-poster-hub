@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T15:51:42.520Z",
+ "checkedAt": "2026-12-26T21:03:34.422Z",
  "days": 60,
  "items": [
   {
@@ -15,13 +15,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BWHRhSTJvbl9DV3pGcEd2MUQtRmdhYjUxZ2l6ZWw5aElXSml1YWt4enRIUE5iOTI1eUdkbjB5clNLeU9uQVlwNTltTU1aSWwwY2Vka09B?oc=5",
    "source": "LINE TODAY",
    "pubDate": "2026-12-24T09:53:12.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "響應明年最低工資調漲 foodpanda「這時間」起調整基本報酬至47.1元",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWXZXWWhIWVpzbFJtR0NoQy1JbzFsaDB2N2hycWNTVU5FdnYzMDlxZTBEbGxMcW1RWXBFUXRHcm12YjNHQzF1a0tDdlJOZGR4UXN4NF8wVnBfTHJNSXdPV0JVLXhkUQ?oc=5",
-   "source": "民視財經網",
-   "pubDate": "2026-12-24T07:06:37.000Z"
   },
   {
    "topic": "最低工資",
@@ -106,6 +99,13 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51MGVCMXZCVGdVcklFU3Rnc2lNakNfSHhfYS1rUGNBYy16dWtpbk5NVEpULXNyejd0bWZ4bjUyR1FKdG56SEltX0pQa00?oc=5",
    "source": "桃園電子報",
    "pubDate": "2026-12-09T03:46:10.000Z"
+  },
+  {
+   "topic": "最低工資",
+   "title": "嘉義縣提醒116年1月1日起最低工資調升 月薪30,900元、時薪205元",
+   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOUzVDaGMwMFZ6OHNHNHB0UFM2Z1JNYVdwSURvLVNTeExoVUlhcDhlZTZRaGRqRERsVWFfZWVkeV9ockRwWXlSZndXTHFqVWdKVmgwc1ptLXZYLXVDa3NXbkJORVVudzMzZFZZaWpUSDBMbUJWWXFEUUJSQ2Ftdms5VTFGQkxlWF90NXAyZUhzX3FtMHI2cWstRWNoUjFsRkY4VVBEbXRtLXhGOHpDQ2s5dzZUQ2UwR0tLR1RPMERzNFhhY0RHME5SSnhpeFZxZEpodXAwT2w3SGpmYWt1NFlmb3ZEdXktQjRnZnhwcUlXdVhkb1Y3UnYyVlJXTlJBcktwV0VGbk9BRm1BT1dELVc3TjNpazREa193SnptUmFTbDhNejJ0bDg3VHhyb2ZEMVI0YzFfY0E5endEa3R5cmZUbUE0aVl2QmdkeGwyQ1hHTjJkVDFIQkdCaXNlY3ZLUklLV0c3VnkzRFE?oc=5",
+   "source": "報新聞 Mega News",
+   "pubDate": "2026-12-07T08:00:00.000Z"
   }
  ],
  "errors": []
