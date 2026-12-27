@@ -1,18 +1,73 @@
 {
- "updatedAt": "2026-12-27T01:41:18.326Z",
+ "updatedAt": "2026-12-27T16:34:17.761Z",
  "days": 3,
  "items": [
   {
-   "title": "高雄燕巢2移工下水道清淤吸入有害氣體送命 勞檢發現3大缺失勒令停工",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OMno0d3E1ZjNzejMwTjBwNHR0RVY4QWhnU0lma2J3dnk2T01IYmhtX2FaM09QZmt3MW4xYXFNa2oyUUYwSEdOcFowemNEVmdw0gFWQVVfeXFMTWpyM0llanJjaEFhb3ZGYnA2UzhjaHR2Tnh3THVSMnZ4NlJvbGdFbjhSbkN0cTFiRi1DSmVUZ2RXaGFYY0RNVVBQMWtiTGNXQkN2bjhuRnc?oc=5",
-   "source": "UDN",
-   "pubDate": "2026-12-26T00:52:33.000Z",
-   "count": 14,
+   "title": "失聯移工減少挨批「攬功」 移民署再強調「長期綜合成果」",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xQnNsNzVIOC1XYzJoVmZXbkhPMlZ6VGd3TGVHcEF5WUxLTTdKcmxwMkJDYy02Q1lXVmNOaVZQalVtQ0hhODI1RTBPTTlXUUgzdlRMRlNQLWdpUdIBX0FVX3lxTE03WGNoWUE5YW1NTUhJQ3cwRVFlcExKNGN0eExYbm5ISFE1dWxnQWFjbTU0SC1WRXZVdzNKRjk1b0R4VnBMUHlMcndhbWNZekN3TWFQbUxkLUxpNnR4TVRr?oc=5",
+   "source": "經濟日報",
+   "pubDate": "2026-12-27T13:58:10.000Z",
+   "count": 9,
    "sources": [
     {
-     "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OMno0d3E1ZjNzejMwTjBwNHR0RVY4QWhnU0lma2J3dnk2T01IYmhtX2FaM09QZmt3MW4xYXFNa2oyUUYwSEdOcFowemNEVmdw0gFWQVVfeXFMTWpyM0llanJjaEFhb3ZGYnA2UzhjaHR2Tnh3THVSMnZ4NlJvbGdFbjhSbkN0cTFiRi1DSmVUZ2RXaGFYY0RNVVBQMWtiTGNXQkN2bjhuRnc?oc=5",
-     "title": "高雄燕巢2移工下水道清淤吸入有害氣體送命 勞檢發現3大缺失勒令停工"
+     "name": "經濟日報",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xQnNsNzVIOC1XYzJoVmZXbkhPMlZ6VGd3TGVHcEF5WUxLTTdKcmxwMkJDYy02Q1lXVmNOaVZQalVtQ0hhODI1RTBPTTlXUUgzdlRMRlNQLWdpUdIBX0FVX3lxTE03WGNoWUE5YW1NTUhJQ3cwRVFlcExKNGN0eExYbm5ISFE1dWxnQWFjbTU0SC1WRXZVdzNKRjk1b0R4VnBMUHlMcndhbWNZekN3TWFQbUxkLUxpNnR4TVRr?oc=5",
+     "title": "失聯移工減少挨批「攬功」 移民署再強調「長期綜合成果」"
+    },
+    {
+     "name": "Rti 中央廣播電臺",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94OG5tUnBzYUkweGIwbTNqc1Z2aG5PTm5MSWhEaFJrenlEeVRzeHhPTFRFTm42R3VvV21EWk1nVUNZbkNpZmVfV2M1Nk1xVk9wbnRnOTQ2MUw?oc=5",
+     "title": "失聯移工人數下降 移民署：多重政策奏效"
+    },
+    {
+     "name": "自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUnpZTDZyUHh5YmIxV3BlMWJubjRVRWRNWTlOdFpObFdCSFRZbFFiQ2ZQT20wYmFJOHk2UjY1UjNWQnVNZ1U2SVhqUEx1YlJ4eVZKREthWm56TV95cHFWTDBxUkwtLXVq0gFuQVVfeXFMTS1URDBIUUluLVBpeEEzaEdLN1oyTExCVjJYVzZMRVZDdjJSYzFkRndFeE5Ea3A0Ym5CRjB1STlOZDNpZ0hiYUF6MHlhZ2ZDRVNrcDJLOTNpNHpTT2otdUJ0VFM3MzZMYWxXdlRCZUE?oc=5",
+     "title": "失聯移工下降 移民署：查緝非法仲介與源頭管理成果"
+    },
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNMmJJVzU2MDdZb214dFlYcG55Q2J2OTRxOFB3S05va2FSbENKekdaRlMxRE0yWDlmYmRrY1N6aGN5TjUwVDNyVExlaEVhU3NQcUc3TXhXeEtnTlVraWU4NjJiYTg2a2gyeXBlekM4bUo4aVNvWUdMaDR0WkpUTy14eGNaRHUxeFpnUS0ycVFzTWZnTWc2aFN1UDlKd3hZekhPN0hrWGp1WG1BVVhvX3RySnp0Zm0zd3B4ZjltNjBVQnlsZ3RzLXFoUkN5dHdLSndNWDZjZTk3VUtFREkwaGg5dGdaSWdfdHcyMkd2dk5wYW9BYzROcUhHbVdiUmFQSUc1dW9jNGJEVVplcmVBT3VYdUM2LTVfZVhRTHlkVTJZRm9LSklINXpYQjNqdm53eGdnTTI3VjVhZm5vRmV2aFQ3b2hxNFRURlFia09DVUhzWHM2bi12ZzlrdlRNWVk5QQ?oc=5",
+     "title": "失聯移工人數下降靠越南重罰？移民署：早就逐月下降"
+    },
+    {
+     "name": "中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GcVBWT0s5Q0wybW0wUkVzdXQ1bndyZ3lZQzYxTXlnSGhmN1dUMXNQbXR5WG1WTFVXOVlfUDhmMW4wX1RoNzkzeFVCMi1XR3hXc3lJZU1obHgxNmEwUDhTNlN2WFlyNFhnSVNDUTRR?oc=5",
+     "title": "新增失聯移工一年近2萬人 移民署澄清數據下滑非全靠越方"
+    },
+    {
+     "name": "富聯網",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNejdjY3RWN1VCR1hxVzU4OTUyNjZBTzVlZ1RndHBsaGt2aV9VY2cxLWJJYkVVWUtPV1BDQVNHU1dVa0M1Q0VFQWg3WWRvenhKd1JzNkRVUzNfcXJsb2lOcjZNYjA1SmZlNjY3eFJzSU9lSWJFN1FTTS1aazRXc2xxRlJ6bjA1R0lN?oc=5",
+     "title": "《社會》新增失聯移工一年近2萬人 移民署澄清數據下滑非全靠越方"
+    },
+    {
+     "name": "蕃新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ONUFuQmlfSzNNcXRMZHZ6ZE5hMC1XbGJJdjVJM0UyWW5Mano1N3RWQXNWNmF3WGFab3JRX3pHV3poX3RBWnZPczg5d1VEMnJ1R2c?oc=5",
+     "title": "移民署：失聯移工下降是綜合成果 非單靠越南重罰"
+    },
+    {
+     "name": "CMoney",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96MHBBWVNDYzc0OHp1M1gwNFk5cm5jT3pYemt1QS1jTnhmR3laLUlvbnN3QlByd2JKVmduemZwS1lRc25saFdpemhzZ1JOcTBmR1JFaldGTlU?oc=5",
+     "title": "失聯移工減少挨批「攬功」 移民署再強調「長期綜合成果」"
+    },
+    {
+     "name": "旺得富理財網",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yX180UVVXQ29pTURjdElKOGptaTdibk1EOVYwVG4yMEctcENLV2dmc0d5NHRkUDkxd1g4N2pzUUk5ZWFzcnBZTkdIM2s0Zk5fY09XQW9XSV9wdWVFT3VJWEl3cm1ZRHlqRXc?oc=5",
+     "title": "越南重罰嚇出黑工移民署攬功- 國際"
+    }
+   ],
+   "score": 93.6
+  },
+  {
+   "title": "高雄燕巢涵洞清淤2名移工死亡 勞檢處查出3項缺失勒令停工 雇主最高可罰300萬元",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGdIZ0RGbWhDWVBUcFIycEdPVWRwQVp5ZC1pUFRMclJEa3gyNGxtVmdtV0xtZnZqOG9hTFZJdk1qMC0yUElEMldNNWFYM21CWHpsYkNGQmk3Sk5ySzV2Mk9jMnAwSUhXdXhGN25QVnZJdEh3NC14UVVuMjZuS05GV1F4Y1pKZ09DRllVNmdKQjNCY040Wmt2enFoX3NSd3M?oc=5",
+   "source": "報新聞 Mega News",
+   "pubDate": "2026-12-26T00:52:33.000Z",
+   "count": 4,
+   "sources": [
+    {
+     "name": "報新聞 Mega News",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGdIZ0RGbWhDWVBUcFIycEdPVWRwQVp5ZC1pUFRMclJEa3gyNGxtVmdtV0xtZnZqOG9hTFZJdk1qMC0yUElEMldNNWFYM21CWHpsYkNGQmk3Sk5ySzV2Mk9jMnAwSUhXdXhGN25QVnZJdEh3NC14UVVuMjZuS05GV1F4Y1pKZ09DRllVNmdKQjNCY040Wmt2enFoX3NSd3M?oc=5",
+     "title": "高雄燕巢涵洞清淤2名移工死亡 勞檢處查出3項缺失勒令停工 雇主最高可罰300萬元"
     },
     {
      "name": "migrant.tw",
@@ -20,184 +75,24 @@
      "title": "高雄下水道工程兩名移工不治，勞檢勒令停工：救援不能再讓同事冒險"
     },
     {
-     "name": "報新聞 Mega News",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGdIZ0RGbWhDWVBUcFIycEdPVWRwQVp5ZC1pUFRMclJEa3gyNGxtVmdtV0xtZnZqOG9hTFZJdk1qMC0yUElEMldNNWFYM21CWHpsYkNGQmk3Sk5ySzV2Mk9jMnAwSUhXdXhGN25QVnZJdEh3NC14UVVuMjZuS05GV1F4Y1pKZ09DRllVNmdKQjNCY040Wmt2enFoX3NSd3M?oc=5",
-     "title": "高雄燕巢涵洞清淤2名移工死亡 勞檢處查出3項缺失勒令停工 雇主最高可罰300萬元"
-    },
-    {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOb3RWSDNWUDJkSl85M1FRR0I3eGdSNTJmamp4bmVhT1kyRkI4T01Md0duOVVmMFhSeVJNc1Bwei0yOFlOcUJiTDdtX3ZscFQyeTVhRmZGTVhaZ3d3Tk1sc3NIbzN1N0NPaTh0SjdoMjhDWDlXaUt1ZWZPR3FLX3MyNWh3bWtKdERTVXN1Z0UyOUJyQXpHdU45VFNEdmFKSjI5X1J0SllmSGNNTkxOVGdBU0R1bGZsbjZvYVZHTXhJQllleFhVU0sxSkRuNlV0M0dkQXQwVlRVSEZsUDNvb2x5b0U0b0hUZnN6OG9Zb0RFVnZkRG54YldBeTQ5QmktSFZsNFZ1ODdieHFudkZsc0lGTXM3VDVFYm1WZ2IwZndOMkRrZ3J5Zy1ILUpqb2NySERvTzRYd05fTFNVbmNMTDNrTjhxYmVpUWhDMldwci14ZzdMVDZEMTFpakZOQUxZNkZyVUozRXEzRDItaExjN1lLWVd4RHpPcFNUd3N2cm50TDNCUGV4?oc=5",
-     "title": "台南新營移工宿舍清晨大火釀3死6傷 房客嘆：早就擔心會出事"
-    },
-    {
-     "name": "中國時報- 翻爆",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPem5ZbzVXSTZBaG1XVjNaNTF1V056Z2psdGJxckxsSVIzNHFVUnRLdDgzY0RhVm82S0xtN21sT2dBV0xsNzh3ZUZFUW9vcy1hTGhSaTdXSlh1ZnlmSlp4ODNJdERVdkhiaFVheUQ2SWdfcFN5OERVVEhreFg1cGpFRWxVSFVIUQ?oc=5",
-     "title": "台南新營移工宿舍大火 3死6傷"
-    },
-    {
-     "name": "自由時報",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lbTZ5bVFsQnROZ2Y4Qzh6NTVfR1NIU0pOaDludzYxOXZkTVBFMW05NjdVMnk5Q0FlblBjOXd4YW9XMlNFMl8wX3JsRmhaZl9tRE9DTjg2V19lcEY0RzdvSnluNGNSWmJo0gFuQVVfeXFMT3ByNnpPdXBEMG9VdzN6b0FuTUFTLTNJRDB3bENKbTVrS09tME42WEFmc081TG8yME5zQXBLeHVzaG9JZE9JckJXZGxEbmlGTXVTVllDRFE2VU9iTHZHdkM1cXRySndkZXNVWTN6QlE?oc=5",
-     "title": "高雄下水道工程疑氣體外洩 5移工送醫2人不治"
-    },
-    {
      "name": "三立新聞",
      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfbXprUWlBSF9KY3cwc1AxWTN4S0U3UVBJcDczb3R3ZjViQUYwQTdZdjkwak43RldZYXBtanNFb2oyZGR4STVXS9IBTEFVX3lxTE91S25DbGdzOXM5SklFVXVYOXBmVGNOMHJOQklHTS0xMjVoOEdmYzRyNWpKcHpJVS1qZlVMeFNlamFHWVhabVFLd3FaSF8?oc=5",
      "title": "燕巢涵洞清淤奪2命！4移工中毒1路人救援受害 遭勒令停工恐高罰300萬"
     },
     {
-     "name": "TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZOG4xX0NwMkZTNWZCR1ZNYzJQaHA3SjFRZjRtRWRhdXNWbThWTVV3cFZZbHc1R0dfRHZSWXdlQWVCOTVaNXBHd3kxdkRPeGFvNC0zbkF3?oc=5",
-     "title": "高雄涵洞清淤工安意外 5移工吸有害氣體2人亡｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網"
-    },
-    {
-     "name": "CTWANT",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CMHN5bmV1Si1nWnJPVXdKLThMS0NrLUNNc3prSmdMd0g0TVNNVld3NHg3LXNHMzVya1FQcHl3TTZkRXhqMkgxdmotZTB5bDjSAVRBVV95cUxQRU9IM09vRDFvYVlsSl9kNV9hVGNNb0JKeFhPVEtBZ09lZW9ibi1LWUxKelZ5ZnFSYzIxeGJNUXBaNkpERjZhUHE2SHJwWnYyVHJOQzk?oc=5",
-     "title": "高雄下水道施工疑毒氣外洩 5移工2死3傷"
-    },
-    {
-     "name": "LIFE 生活網",
-     "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQeHN3VGVtblI2RktQYW1tMExJMlhmY09OTjNkTnhxa2c1eE4zV0ltSTdhbVFCaFBQRFdnZVNBaW9wTU9TYWxDRXpMRU1oQWpac1FrakwxV1N2Z3ZlSFAteGpJSk5xUDFjTFdpeWxIaHFwSHdqVzVTT3l0ODFwSnN0cy00QlNCM3JlelpNcE0yWGFTbTAtZU1PT1o2a29lZUl3dDNsSWs0TkJyMHZsM1gzdlNaQmJwMnJyX190X2NveV8yZjVOM1RSWjRubmI2OWVhVzFYd0RrTzRXNW1EQmZiaF80clR6TE9hTEF4cnBERmJVMkpiclQ0cUtYNUZmRi05MDRMaE5IemhmcklUcjRES0pyMFZMZFMxVTlPanF1OF82S2lxb2dyd1YxeXJ5T0ZWTm9Za1Q5c21rcTh4?oc=5",
-     "title": "高雄工地疑氣體外洩！5外籍工人中毒 2人身亡"
-    },
-    {
-     "name": "CMoney",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSZmVIWERuZlFCdkVUMGFZaUM2TTNCVjYyaktMM05wWkxUSFlteU5zSXdUSEhEV3R2R1VRUEpnRkNhS21CaWdHWEV2TzZjM2R0UWMwcXNQMmI?oc=5",
-     "title": "高雄燕巢下水道工地疑氣體外洩 5移工中毒2死3傷"
-    },
-    {
-     "name": "民視新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ORU9tTkhxTXFVNjNaYmdIZ0IyNlpyd0kzRFBLemdnTWRCWWdlSTc0MnhhSWJWbUFBVzNSallwU0JNc2pXaDJESlBlV1FoUFZ1T3BHajNmZkI4Sk5uaXJUSy1RSU0zVlU?oc=5",
-     "title": "台南新營移工鐵皮屋宿舍大火 9人送醫、3人宣告不治－民視台語新聞"
-    },
-    {
-     "name": "世界新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YMjdGVk9rbTdGREdmZDlURG5rcFBTN0R5LXhHS0tSNXZaVUpidkRBQURDVGk0ZFgyTFlLa3N5eGVXekRZSE5UYU9ISmNsSHdYU2pNSkxOSVlYeFlScUo0M2dB0gFnQVVfeXFMUFA2YkplbXZRQmFRVlhIQkJnOVVRNjlLSnhQTVpiYksyZzdkMFF4ZnI4V1RzY1dtLUQ2NkJlajFuSnV6eUF0bjRWUWRTOUlPZHIzMWItQ0VRZ3NTMFMwVS1NeEp3LXlRbw?oc=5",
-     "title": "3死6傷 台南移工宿舍火警 疑微型電動車釀災"
-    },
-    {
-     "name": "堅料網",
-     "link": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPaFV2TjVVcXc5N2JvWHVzOVF3WG1qM2FqZExwRHotOHB6ZHNnZnhCM1NvclZSX2tJQ3RJQjd4V3RRWm1IVkhUWXlpVEtNVTVzVHhWQ0R2d3pkeWJNV0JmczVaTjEwOU5Bd19PNnByS2k2NENKVFJ6aTRRMEpBRlBEblBfckM1WEtQdGIwOTA0RFBoU0VIRUJpV2xRRmh5VUtYaWJ6TjItSmUtT2xjNzBnSVcxVVJpQnZXeFo4Tk5ld2xhQzhvRjNEUWt3T016Sk5SWUhCRktNZ3VfNnZqVHVMYjlPdzhsT3prbzNWZWVzRnh0OWVXTWlKSDRrazdyTlRKcGRTYzBZRXRrT1h6OFdiT2NIQjlhMFBjSnVkcHhQOHBZTS12NHN4VkNNNTdCX3ZtMEx1b2g2Um5MWmItcVYxZlgzUWlDZ001d3BoSl94YUFlaHBDbTFEMF9zU1RkODNoWWU2TjdMcTNvb2JQT2tscEtIaXhmVXpVVDFtNmFuV2JwZjlOZjRZbWhta0ZzNTJEQURVTGtveUxnOHhKTkJYQnlQMlM0SnZWQkZUeHdsVkdWUkd4M2gyV21adlpFWjFfRUd3RFhzREpTVnZXV0V3WmtVeFJXUEVVRjhyQzlPWTV6X2lOenZjaG13TzZNcHhMS215TEZRdFJMVUZTblE?oc=5",
-     "title": "高雄燕巢清淤事故兩外勞死亡 勞工局查出三項安全缺失勒令停工"
+     "name": "LINE TODAY",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05V1M0dHd1Ym5EbUxFR0pzeGdHVW9YdUtSdzEzZ2tBREFzZVFyb2JkYVZreFVMTkxodDM0a0NwcnBqYUFPUTFWVjFBb3NRTXE4Z3ZQTFdR?oc=5",
+     "title": "燕巢涵洞清淤奪2命！4移工中毒1路人救援受害 遭勒令停工恐高罰300萬"
     }
    ],
-   "score": 140
-  },
-  {
-   "title": "聘外籍看護家庭衛福部擬放寬長照給付項目及額度",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNjR6MnRSY3R4QThCMHo1N0hCVXpsWm5LSHhPUkFCOVZjOEZyU0Y1QklvTlZyZlcyQ2hvNHpfODh4bm1VSWoxWHRyWUxYbTlmY2lUcGZhZW50T0VFcnZF?oc=5",
-   "source": "中央社 CNA",
-   "pubDate": "2026-12-24T12:11:31.000Z",
-   "count": 12,
-   "sources": [
-    {
-     "name": "自由時報",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zYVpYSVJvbHNWd0xPUXJFcWlTQTNDaW9XVDB3VU5QV1g3eUF2TTN2WndRRmctUzV0NnBpQVJybmhvVnQ1SWtHUnNrZDFzZnEtbnlOLTNRdmhQZ2NHM3ExZ3FQTFrSAWpBVV95cUxOS2xEbHpIaVRsR2NfcUc1OVZ5WmhkZHNZZVhlLV9nTkJSeUltcURpclV6ZjlEMjRSN3g3N0xiMXlxY3VSeklfOGpES2pHbFRzVVRxNURwa2piWUtwRjd6UGVaSVkwV1dVejZR?oc=5",
-     "title": "仲介籲補貼看護移工調薪 衛福部：長照服務非給錢"
-    },
-    {
-     "name": "中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBESHhsdWdzaTVSdS02bDR0cVN5cFNNWnFEQkZlLUJUbDlUcDZKbGRFMm10Tjkwb3EyUkhKRWx2V20wMUh0RkxVN19EQVFzRGlrSXRaWVU0MHpKeTJPSlJhZHJNZDlnNGNkZVphUl9n?oc=5",
-     "title": "移工爭加薪掀勞雇爭議 仲介籲衛福部每月至少補助5000元"
-    },
-    {
-     "name": "公視新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubWdPLWdEbTJjenFLR213YnpMNGxxRXp1QzBlbTIzaFBPVmJHekZYU1Fpa201eUpGNGxCM2lPMnAxa1pIekhadWRfdEU4Mms?oc=5",
-     "title": "勞動部擬修法 開放重症家庭增聘第2外籍看護"
-    },
-    {
-     "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10VHZ1NVU3RC1VTk1yRW02Q21SYlR6WEJtOHAtTThNVTZlXzJzVXBKTzRmUDU0d2RDdjV0TGhudjFJR1JtN2VGd296R2lPUmRMckxSazRn0gFWQVVfeXFMTXRUdnU1VTdELVVOTXJFbTZDbVJiVHpYQm04cC1NOE1VNmVfMnNVcEpPNGZQNTR3ZEN2NXRMaG52MUlHUm03ZUZ3b3pHaU9SZExyTFJrNGc?oc=5",
-     "title": "外籍看護工、失能家庭爭權益 仲介全聯會：籲衛福部增夜間喘息服務"
-    },
-    {
-     "name": "中央社 CNA",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNjR6MnRSY3R4QThCMHo1N0hCVXpsWm5LSHhPUkFCOVZjOEZyU0Y1QklvTlZyZlcyQ2hvNHpfODh4bm1VSWoxWHRyWUxYbTlmY2lUcGZhZW50T0VFcnZF?oc=5",
-     "title": "聘外籍看護家庭衛福部擬放寬長照給付項目及額度"
-    },
-    {
-     "name": "報新聞 Mega News",
-     "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPZUpNblo3ZjVyek1uR3pSaHRlZmdqSTdidURseGpZMVpnRW96OHVuOHo2MmNZb1JDOGdzaHk1UlFjMDVIQVpnUlk5dnYtSnRDMmhZMmFZSWpQS29uSEx5QXVHQ1NoQkJtalNvQW1GYkpmazBUSFcyYm9JSTVISWpWRHFQVjNrWmVCYnZKUG01ZkwwRmM3T2oxaFRmUk9lbTJfd01jTE04bTQ3aF90cXhmLW5vUFZXMl9EZUZha0wzQ1oyMVRHd1N5V1UwREZhZl9LMHh3MjI2UUdWWUROZHhCcXZtS0dMcXlPRFNzamYtOVZRN0RTTllIRkREYXJ5bWppVXkxeE13Mnd3TEZEYlZBWG84RlI0N0xsRDlOclBhcUNld19FM1lwVTU1enkyd1loSTBRb0xReGpONkdaVFA2Qk1GQTRCaTJHQTZib1hLMDFZejFSSlkzVzhkOXo3T3VpVnFVSTVNRQ?oc=5",
-     "title": "聘外籍看護家庭擬可用居家長照 兩部會討論到最後階段"
-    },
-    {
-     "name": "TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCc0pMU2F5SzRnbEg5WTRGYTRReG8xMDBUOHBXN09MUEVwYlJyVUFWdFl3a2FCUFNTTERkT2FueFBWUlNaMnk0VmhPX0dWQQ?oc=5",
-     "title": "重症家庭擬放寬聘2名外籍看護！家屬憂每月近10萬負擔"
-    },
-    {
-     "name": "LIFE 生活網",
-     "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQUzNNUHo4c2U2eDAwNTEzSGQwRVI5eUU5V2F6cmNmeW4zd2c3eVVyWHpQRGJzVW5nVGduRWp5aXhpYmQ5ZWt4Zl9BdmZ4anFQMlBLSHN6SHN1bVRYcURfcm5xa2JtSjhEUVN4a2tabmctSjN1UmRKR3NlYTdEWGVPSkNzdERnWmpuOUZlOFkwcFJMa0tKX3NNbHpSUTc3UERIX1Q0NU1TdUN3dVZfM3c1b2ZqaTM2dWZWNFlYeGVUOWtuMzlWUWRSZjB3aTBpWGZ2UVRSS00tNGI0bFJhSDBVTTNUeHNNWTdCSDZJbUZ6LXY3clVLMVNuRFVnemtQYXg2UHJKVDJ1NFAzMVJ1TzNPZ2wzQlh1NWxscFdYTnVIUnBueFU1cDdjMGtSSENEbEVoV0JDYS1IeU1DZ0g4enJqYUk5S0FuY2lFT3hQQlE1MDhsMnRXcWF4RlJnaUg?oc=5",
-     "title": "重症家庭擬開放增聘第二名外籍看護 長照配套引關注"
-    },
-    {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPQ2NuMlVjNUJ4ZWIxekRqS0pVUzJBWE5QNWRkTFFrdDlzeDN1V2FUeFZXRFhQc01EZXlWVWJ4TW5veXBueG51R0pfQ0tIeUowd2VKRVFzOGx5eTlSWGJvNWp0aUR6cENxa3haR2FmT3RSRE0tZG9MOFlCMlRMZW5QX0k2T1AybWJlVzNhajhkWTR3SGJOX1RPQjhoMENMYzBZdUczUjAydm5wTWdscTEtSlJONWwwU2U0X255QmM3cnJrd3hGZ1FSVE8zVTFkenc0SlN0SV9sMW5wMExuM1BMYlZBeUJwd25ybVVoeGdSZDN1c3diN3c3aHBJZFlzOXM4OVc5Qlh6QmJQZDR2TU9MbVJTRk9RNHh5QTRtREtHQ0tnZVRTemhmaDYxQzNfUEVRRUx4YTBsdXZFUQ?oc=5",
-     "title": "勞動部擬修法 開放重症家庭增聘第2外籍看護"
-    },
-    {
-     "name": "vocus.cc",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GNWdLQ0tiY2tjWHk1MDN5WU5UaG1JTnpWMXQ2MENmYTUwOU9ZeTRhTGxNQko3WC03SFM0amJYQUVINk9pLTJoTnpId1VRLW10V2hlYUVmb19hYnFnS2fSAWNBVV95cUxNS2tndTdCcW9Vd0FEZk9EaW9NRmJfSERRamk1VUFWV2xURHNaY2U4QW50MUJQNkVXSzRPeWVRUEZHaXRwNlhRbjkzVFNGTVBySnotUjZob0FucndjZW5hRUFPQ3c?oc=5",
-     "title": "2027 外籍看護可以請兩個人嗎？第二名看護申請資格、重症家庭條件與費用一次看"
-    },
-    {
-     "name": "經濟日報",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1odW1rTWg0UUFLVTBpVGMyZndTMXJzQnpCd2x3WjZRNmFpQlQ4ZTJlZGEtM3lYYzdQQzhuUjluT0tmbzlNTC1FOS1ZYnZlb0dOWDZ6ejJBTl9laG13R1lz0gFfQVVfeXFMTWh1bWtNaDRRQUtVMGlUYzJmd1MxcnNCekJ3bHdaNlE2YWlCVDhlMmVkYS0zeVhjN1BDOG5SOW5PS2ZvOU1MLUU5LVlidmVvR05YNnp6MkFOX2VobXdHWXM?oc=5",
-     "title": "聘外籍看護家庭 衛福部擬放寬長照給付項目及額度"
-    },
-    {
-     "name": "翻爆",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uaXp3VlY4ajRHYjY4Y1BmeGdoSlh0YVNPUUk1R1liaTlOdVp4T1Y3UFptSzVlbThLd2xUNzlkV0pKWURDV0hzRDZtSUhvWENoOHFCSUdTMGtRTFU2UXVzazROb25oMUZqWGFV?oc=5",
-     "title": "移工爭加薪掀勞雇爭議 仲介籲衛福部每月至少補助5000元"
-    }
-   ],
-   "score": 120
-  },
-  {
-   "title": "家事移工納勞基法？洪申翰：現階段有困難",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tMmdjZ3QwMEFQQ1ZCaF9NMmZQYm50bzJwcWtRdHBhUFlhSVprR2s0cUdteTZwcURleUVhRkN5bjZMX0ZqeTNJSnlJMXdfTlZEYy1ZTUs0UGp5dm5BMzhn?oc=5",
-   "source": "中央社 CNA",
-   "pubDate": "2026-12-24T18:34:10.000Z",
-   "count": 6,
-   "sources": [
-    {
-     "name": "客新聞 HakkaNews",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQ2diaGtyTkNHX1RHTWxBcG5QS1JZWmhlaExmb3pETmRQRUo2T0NNVVkwUkRubkFtejV4bHI2TGlrNlNBelNsYzJUa2VyN0p6?oc=5",
-     "title": "家事移工納勞基法？洪申翰：現階段有困難"
-    },
-    {
-     "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkYVAySFVXNklacGJCWGlnS1dORm1KRy1rb1BFa045SEZ0dXpxUURQdDkxRGowMXg0RjdiVENyaTNlRTU5Si1SWUJJUWdHc0Vp0gFWQVVfeXFMTkpYVmZ4MjFsNEliWmNwSVRVMUlTX3NaMjljSWlIOWdLYkk0RFQ4LWRwUjJHZk5VRDVxS0ZFcjFzbU5DN0pMeUk4RFVPSVpyTTJ6YXJLQ1E?oc=5",
-     "title": "勞長洪申翰：家事移工納勞基法「有困難」現階段先協助雇主照顧需求"
-    },
-    {
-     "name": "中央社 CNA",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tMmdjZ3QwMEFQQ1ZCaF9NMmZQYm50bzJwcWtRdHBhUFlhSVprR2s0cUdteTZwcURleUVhRkN5bjZMX0ZqeTNJSnlJMXdfTlZEYy1ZTUs0UGp5dm5BMzhn?oc=5",
-     "title": "家事移工納勞基法？洪申翰：現階段有困難"
-    },
-    {
-     "name": "鉅亨網",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tUEVyTnRpcDFfNjdzbVNySzhRYWlHM1RQMlRpQ3kzUkxDLTYxYVdaeUljdVcyZTVhdGg2M002QmJfdWFuQmk5dGVyVzBELVJuMWIw?oc=5",
-     "title": "洪申翰揭家事移工納勞基法「有困難」 明年1月推修法免等1個月空窗期"
-    },
-    {
-     "name": "Newtalk新聞",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GaUdtcG51YS1RLVRBaGdXRl9DeTNDVFNJSW1yaXpTMGdMdDlTeE1sNTMxUm5DeXN1d0NfNXJqeXllNFNaa2NlMkJYZlVOazFMVzRpcE92M05RLWs?oc=5",
-     "title": "認現階段家事移工納勞基法「有困難」 洪申翰拋4解方、一月中提修法"
-    },
-    {
-     "name": "台灣大紀元",
-     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZHZJTGxnanY3bzB0cDU1WkprdzVUMkQ5Q2lLZVQzWGU4NVh5SHJoa1VZYkhsbWU2XzF3M1VMVWFLMndiS0JlOEQxeHFFaHpCN3QxdnZXckk1ckUzVGctNmlzc2FydEUzRi1RcTdadUJkcnJCdUV6RklNSnI1UlltTFpYdGZTd0d5SmgweFBHdFIyaDVtT3ZLRGFxWG5HTDF3dW9NN0Vwb2YyYjhXaHpuUUxWNHBDNlFoeWNzcWgzMlEzUFNkLUlQY3NxYVV5MVkxTmVlNWNMU3VHUThKajE4STlCelBLTzhIUFhycnlKb0s2QzFobWkyWmVkNk5wdUM5YVp6TEFTNWFrY1VBQnBDQkZrejFEQ0lQdS1J?oc=5",
-     "title": "勞動部明年1月提修法免雇主30天等待期"
-    }
-   ],
-   "score": 60
+   "score": 40
   },
   {
    "title": "AI辨識異常車牌助攻 鎖定異常車牌桃警逮獲失聯移工",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xSm9sckExdk5yTWN1UEctRkgwSW9QUVFRYk5zM1Z2ZGFreFRRLTJjWXVVN1lSN1ZLQ0xPSXBWQ0F4VjRMem00UllZVjh2OTliOHE2NVB3TQ?oc=5",
    "source": "觀傳媒",
    "pubDate": "2026-12-26T02:48:50.000Z",
-   "count": 5,
+   "count": 3,
    "sources": [
     {
      "name": "觀傳媒",
@@ -210,77 +105,92 @@
      "title": "AI巡防揪註銷車 桃警追至機場工地逮失聯移工"
     },
     {
-     "name": "桃園電子報",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kOHVZM1Y0Tk9UY1h1Yk5SN3Jlak1pbURPb21aN3kzVDBJSFFrMjVCNHhfUDcxTzBLMW54MmR6Z3oxekFHbjlKYldrQjU?oc=5",
-     "title": "桃警AI巡防建功大園圍捕註銷車 衝機場工地查獲失聯移工"
-    },
-    {
-     "name": "報新聞 Mega News",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yLUJsU2tKamRuOGNXQnhvV0tiRXFPS1dfSXBHQm9YNE9kLW5YVmFlZzBuZmFqNWdSS085TW9jUnBlV3BWQ1JVLXYwVDJjdklyNFE1YzVhMjlYWHg2RjhKMUNFR2RSUXc?oc=5",
-     "title": "拒檢一路狂飆！AI巡防揪註銷車 桃警追至機場工地逮失聯移工"
-    },
-    {
      "name": "自由時報",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZN2EwTVBjNURBcmRta0VvWjdJc1VhU1BfOXRYX2FCRXBqSWF2aDRZRGdOYkhYU0RrSzlIaEJZWXV2QmNVZWxySnBLa3AzcVhWMnduNlJVdjFiVTJPWUZaOGFKWjVDUkFG0gFuQVVfeXFMTnBUMkRMMXA4SDhzOVNOS09Qb1JsMV83cHBtZnAzMGJ6ZVY0OTJaVW9qcWlONEJRa1VRSDNSa09aMUwxVF80Y05aTF9fTVU5ZlNXUXY2MHRlQzg1WjlxNVQxR0lScWhJMmNKVWowckE?oc=5",
      "title": "AI巡防系統立功 桃園警攔查註銷車查獲失聯移工"
     }
    ],
-   "score": 50.2
+   "score": 30
   },
   {
-   "title": "我國單車、紡織、電子業上榜美國「強迫勞動清單」 民團：須改善移工政策",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JTElFMFNHMkZaMlZKcHQzdGx5NVdwVS03V0o4UE50dmJ1NnZJNTBOM2UwYW84NzNNbWpDS1lJTHVESXdJSXhILXNSS1ZJRF9jWXhEdVcxbVlhUUVo?oc=5",
-   "source": "太報 TaiSounds",
-   "pubDate": "2026-12-25T03:29:28.000Z",
-   "count": 4,
+   "title": "老天就是不收她！93歲嬤2度火警倖存 外籍看護視其更甚己命",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XY0RIZGdTaE9LVzh5b0tOUlJQajNMTHVyRlhGcE5XYU91am5SWG44aHBBTWVFV1A2MUpCc3JneUlwNEVFNW40VFhFY3lqclVBdmxtMERlLU1mMkQ2UjVweGYxVTdMMEpT0gFuQVVfeXFMTkpROFM3X0VIY0ZLWmd4TWhkOFoycDdKTlVKYTFEd1NXRmhnWHBPb2tVU202bWtza2tKUTNTQkZOc3EtMVFDcDJMa3AzQk9mQmRZazJad2NOZmxHR1dKQUZLb2FIX1VlTEdsSlR6U0E?oc=5",
+   "source": "自由時報",
+   "pubDate": "2026-12-27T16:05:25.000Z",
+   "count": 2,
    "sources": [
     {
-     "name": "太報 TaiSounds",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JTElFMFNHMkZaMlZKcHQzdGx5NVdwVS03V0o4UE50dmJ1NnZJNTBOM2UwYW84NzNNbWpDS1lJTHVESXdJSXhILXNSS1ZJRF9jWXhEdVcxbVlhUUVo?oc=5",
-     "title": "我國單車、紡織、電子業上榜美國「強迫勞動清單」 民團：須改善移工政策"
+     "name": "自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XY0RIZGdTaE9LVzh5b0tOUlJQajNMTHVyRlhGcE5XYU91am5SWG44aHBBTWVFV1A2MUpCc3JneUlwNEVFNW40VFhFY3lqclVBdmxtMERlLU1mMkQ2UjVweGYxVTdMMEpT0gFuQVVfeXFMTkpROFM3X0VIY0ZLWmd4TWhkOFoycDdKTlVKYTFEd1NXRmhnWHBPb2tVU202bWtza2tKUTNTQkZOc3EtMVFDcDJMa3AzQk9mQmRZazJad2NOZmxHR1dKQUZLb2FIX1VlTEdsSlR6U0E?oc=5",
+     "title": "老天就是不收她！93歲嬤2度火警倖存 外籍看護視其更甚己命"
     },
     {
-     "name": "波新聞",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QZkRMejk0TkNMaFNxTUZ2NFFKT0drbVU2eW5KTU1mR2lfYlBPSVFSaGFPNEQyamNXNjk3ZzlPWnM4RFpuSjZlaWVtMnBsS0FZenh6alVWY2VIaWEzLXY5OXcxRQ?oc=5",
-     "title": "美國勞工部更新童工或強迫勞動生產貨品清單 漁業署將持續深化漁業與外籍船員權益保障措施"
-    },
-    {
-     "name": "LINE TODAY",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OMUtGVktITkdZLXhhRUpGcTU4aHI3d2duSXBUN1poQTktT1VPemoxNU5ieDhGRkJYTE9BQlFHRGU0MTVVZW5aQjdTOFZLZkQxblVSQWJ3?oc=5",
-     "title": "連6年未除名！台遠洋漁獲再列美「強迫勞動」清單明年外籍船員調薪救火"
-    },
-    {
-     "name": "蕃新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEekU1aE4tVDhKMVZVTVhMWUNjdmMxV09TbmZ0anhFT2JKbWJFLVE5c0NKaVJCT2E0Tng0cll1c1FmLXM4dURKTG5HYjYyTTlrWGc?oc=5",
-     "title": "美國勞工部更新童工或強迫勞動生產貨品清單 漁業署將持續深化漁業與外籍船員權益保障措施"
+     "name": "CMoney",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fOE40X0JLYUVLbTN6MzhSbUZGeHFnSjV3WkphNVd3b2VDNHhKdFBmRzFSM1Uzb1h2UWpzRnByY3h4ZU9lNkFmaFlFck1QSmZOZ2VCWnduYU0?oc=5",
+     "title": "老天就是不收她！93歲嬤2度火警倖存 外籍看護視其更甚己命"
     }
    ],
-   "score": 40
+   "score": 23.9
   },
   {
-   "title": "外籍移工懷孕誰負責？一對一照護家庭陷困境雇主怒問勞動部：移工權益有保障，台灣雇主誰來保障？",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QSG1pblc3T3ZlLXg5RjJEZ2lfRlF5WUNRN3BjM09USUs5UDFtbGlYTFhNM1dtdE84Tkt3QUtJaUpNV3NCblE?oc=5",
-   "source": "台灣新聞雲報",
-   "pubDate": "2026-12-24T06:00:21.000Z",
-   "count": 3,
+   "title": "「朋友幫忙」不算違規？2失聯移工清市場廁所 業者挨罰15萬訴願遭駁",
+   "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPVHJ1M2VyZVBsemZVOFJEa1E5ckNrbFNVYVNlM3RlUzhOdFhlYmpHbE5TTGRYOEt3X3ZSNGVjNWs2V3NKR1BSVmptUzhvUFRWc2NGNzB0UFBtcURJdjhvbjhPNWF6VXh5OEx5WjIxMHJ1RW8yZzljR1NNV3lhUmFTdjk0OEhWQ3lkR3V0Rm1QcW9yRHVVTjU3MFBHZ2JVMk5mV21mVzZRVlFmRmRwYzJoXzFwaDB1bDFJb3Y2ZUh4Nm9TalZTdVZyOVM4RmFRX3BaWm9kSUpWYXFZQ2Y3endBSHBydGl5aE4wN2xxQ01oRTZZU3lxekZHV2dmZlozNVF4cmVXWlBCYTZtbEpTQnprOHo0VEVjVnNVUXdvckw3c01XSkNzM1BqSFNra3BPSW4wM193a1lMN3FTQndDUHZEY3VlOC0yR2FNMnZYOVRvYkxsWjVDUjBkY29sSVV5blBwX2hNM1NJdVRGdzhuLTdxZnd2X2ZfLVVYRVFoV0xHR0g1UlJqb3F4d2tydFNrZW40TEFN?oc=5",
+   "source": "Yahoo新聞",
+   "pubDate": "2026-12-27T14:54:00.000Z",
+   "count": 2,
    "sources": [
-    {
-     "name": "台灣新聞雲報",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9QSG1pblc3T3ZlLXg5RjJEZ2lfRlF5WUNRN3BjM09USUs5UDFtbGlYTFhNM1dtdE84Tkt3QUtJaUpNV3NCblE?oc=5",
-     "title": "外籍移工懷孕誰負責？一對一照護家庭陷困境雇主怒問勞動部：移工權益有保障，台灣雇主誰來保障？"
-    },
-    {
-     "name": "墨新聞-MORE News",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA0Z2dKQlpxd3c5Qk9CdmZZMHp6TmVFZF9zY0M5RjM4Yk0tMEdTVmw0dWxHOEdmdWRXTW04UjZjWGNhQQ?oc=5",
-     "title": "外籍移工懷孕誰負責？一對一照護家庭陷困境雇主怒問勞動部：移工權益有保障，台灣雇主誰來保障？"
-    },
     {
      "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ja0NQQUxBTG9rT256QWJBUWIzVWFIZXpLdm04RnhwbXlYRFUtZF9CY1dMdEFReGpOZnBMb2FWNE80TTFudEo4bXVtQ0ZGd0E4VlR0amE0R0swa3k4X3BXWU83enV4Ny1ZaHBUMTZDc05PWERhMTNkd3R2eGZUQQ?oc=5",
-     "title": "外籍家庭看護工權益與雇主對立｜新聞事件整理與重點摘要"
+     "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQMkdhX3Rzank0d2E1amMzZmM1UUxuVDM0VlNDd3lvYUE2TXlhbGxkRFo4dTVNT2lLZ0E2dll5ZGlGalVkMHJ3dU9uSFA0V0J5NnhNdEJmdDVwWEZzWkQzUWFkLW1fSEh4ckFIeHdpN0g0TXZ6V1BpZEFKMHpGR21jSTRnTXR5TVl2cUNDLUVvTENKamphcUJwLWZmZkE5bFN5QXJvczRTX2tVS1Q4SGhNUjJvOFBDVk5renV0WnZlSXdEd0ZZaU02S0V3Rl90eFhaZ1NpMXN6b0JIZW85ZkE4NUFhWHl6VWlwTnZ2U3NILXRacjZuTFZPMmxsODcyOURvVm5ycnVTWTdyUUdsUTZWSHNNcUNjVGpnQl9pMEVURVYtT3ZQTldoTXNRMUIyLXVoTFhvbGZ3VmxvQ3dYM09FamxqNi1pckd3NnNBUlRQc1ZJMnZfQmlabUVqZ04wS3RreFNETUJrOG1ZbXpzWjVJLWZIeEZxaWtwZGlR?oc=5",
+     "title": "沒簽約、沒付薪水也違法！公司讓2失聯移工清廁所 挨罰15萬元"
+    },
+    {
+     "name": "UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaVZhcHZTRDRJd1pGeWl6VWlNaTVNSlhSOGhJc1pDdHU2aGxpV3J5UndPS2c2Yl9odUlmNVI3d21jYUFlNURYbHRjNWtKUVFq0gFWQVVfeXFMTjFWaXM4NnY0ZjhUQlRKYWU2MUtMd083cGdJanV1VVV4d2lJSkhxc1pJZmdUMm53RmdTMHhUYmVXdTRIRGtCeEk1b3pwR2FQalVQdjNKaUE?oc=5",
+     "title": "非法容留2名印尼移工 清潔公司遭罰15萬元 無薪幫忙也違法"
     }
    ],
-   "score": 30
+   "score": 23.7
+  },
+  {
+   "title": "退還移工1億元、歷經448天 巨大如何讓美國解除暫扣令？",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VQnVYRG05TFphS3VDcmgxV012Z0cxYnhySnJiN2NUSHpDZjIzRE5JXzhMdnBVUzhsd2xqN3BVMGtoRTBuVGo5Y0RhUklqNmFB?oc=5",
+   "source": "UDN",
+   "pubDate": "2026-12-27T11:14:04.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "UDN",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VQnVYRG05TFphS3VDcmgxV012Z0cxYnhySnJiN2NUSHpDZjIzRE5JXzhMdnBVUzhsd2xqN3BVMGtoRTBuVGo5Y0RhUklqNmFB?oc=5",
+     "title": "退還移工1億元、歷經448天 巨大如何讓美國解除暫扣令？"
+    },
+    {
+     "name": "CMoney",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wZU1ReGQ4T2Z5dzRfUTRQMkFjbmNpalBlVUNzUWplUjNQMzRsU2JqMWRvRmRNYW16SFpfZ3V1ZnRacEI3aHFac2xFRVhPUzVHaXNGeFY3QVU?oc=5",
+     "title": "退還移工1億元、歷經448天 巨大如何讓美國解除暫扣令？"
+    }
+   ],
+   "score": 23.1
+  },
+  {
+   "title": "本周感動一瞬間｜汐止張家鹹湯圓飄香60年／看護移工、雇主同日冒雨上街叫陣",
+   "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNaGhyWXlyWE5pblMtT3hRcTFDSXYyem5TaVZub3JlanNDR3ZhNzNUNlExV3MweTN4cHRXc0lHcVhHS2l1WHJLS3pJcEF1bWNtV29WcG9GMWxJT0lsTDdXWExseU5iNjVXUGlyTjE1YkpYQTBDclJBaFV0Q0drSGxZakN2Nkx1S3lIdjJ2QUtjcVNWMy1mUE5LQUI5YURtUVNnTDQzeEtQSXV1YllBcS1vbUU1YlBUQks1c002dUQzRlpJZTVKalJHSEd1UUxUcWdGcVp1QktDMmw5SlFhMTJqT29jMmtXZmNZSXlGelRJUnVpVzhaT0pRU0dXcHRtQ1NzbEl2NmFDT3JBTkhNM2Z0cHVSdTJMaml5bVM4VHlOQ21qdDI4eVdPQWt3MTBkTmlKRkpsVk1yME9ZRTFwYmR4ZUY2Ump3N1RwX0dIYU9hNVdoWUF3bDhuZTVUOTdrM0Yzd2c5bTM4cGVGNXMwM24walo1eHJYUHNLY19MbGN5cWRLMkVHRHlscGxwS2JWYWM5Qmh2TmtlbXhrWG5Zc0pBUFg3R2NrVkNrajJ3U2FQc3U0T1ZhN0NjcUV1dVA3cDhwVDVR?oc=5",
+   "source": "Yahoo新聞",
+   "pubDate": "2026-12-27T06:26:35.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNaGhyWXlyWE5pblMtT3hRcTFDSXYyem5TaVZub3JlanNDR3ZhNzNUNlExV3MweTN4cHRXc0lHcVhHS2l1WHJLS3pJcEF1bWNtV29WcG9GMWxJT0lsTDdXWExseU5iNjVXUGlyTjE1YkpYQTBDclJBaFV0Q0drSGxZakN2Nkx1S3lIdjJ2QUtjcVNWMy1mUE5LQUI5YURtUVNnTDQzeEtQSXV1YllBcS1vbUU1YlBUQks1c002dUQzRlpJZTVKalJHSEd1UUxUcWdGcVp1QktDMmw5SlFhMTJqT29jMmtXZmNZSXlGelRJUnVpVzhaT0pRU0dXcHRtQ1NzbEl2NmFDT3JBTkhNM2Z0cHVSdTJMaml5bVM4VHlOQ21qdDI4eVdPQWt3MTBkTmlKRkpsVk1yME9ZRTFwYmR4ZUY2Ump3N1RwX0dIYU9hNVdoWUF3bDhuZTVUOTdrM0Yzd2c5bTM4cGVGNXMwM24walo1eHJYUHNLY19MbGN5cWRLMkVHRHlscGxwS2JWYWM5Qmh2TmtlbXhrWG5Zc0pBUFg3R2NrVkNrajJ3U2FQc3U0T1ZhN0NjcUV1dVA3cDhwVDVR?oc=5",
+     "title": "本周感動一瞬間｜汐止張家鹹湯圓飄香60年／看護移工、雇主同日冒雨上街叫陣"
+    },
+    {
+     "name": "知新聞",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ObXJIdVZsMjVId2trM1ZsSkpRRG5xNEUwaXdXd2xCMWo5WmpRdHBTOF9iaEs4bTNZRWhQUGJnUUNaanVNbEl2RTNKT25VUVZsM0NsTTdtUC1oUFpOOW4zc2ZjYVA2VDZrdWFaeDFVSQ?oc=5",
+     "title": "本周感動一瞬間｜汐止張家鹹湯圓飄香60年／看護移工、雇主同日冒雨上街叫陣"
+    }
+   ],
+   "score": 22.3
   },
   {
    "title": "從「照護零空窗」到調薪爭論：北車抗議背後，移工與外籍看護爭議如何解？",
@@ -300,27 +210,7 @@
      "title": "從「照護零空窗」到調薪爭論：北車抗議背後，移工與外籍看護爭議如何解？"
     }
    ],
-   "score": 21.2
-  },
-  {
-   "title": "勞動部帶頭歧視外國人才？ 外專人才失業給付加發 僅限國內居留",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yczFONXVxWUxmVm5EenhWaEdDUW5lRDBGTU9jSG02QjVodWN5ZmlzcGhfWGx6TFdFZ3FtSW85TDJrWjBvUGVaVGxMcW5sd0N0Y0YtZ0kzMTFka3ptOXkteEVybVBDVnVNQVlj?oc=5",
-   "source": "翻爆",
-   "pubDate": "2026-12-26T03:53:33.000Z",
-   "count": 2,
-   "sources": [
-    {
-     "name": "翻爆",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yczFONXVxWUxmVm5EenhWaEdDUW5lRDBGTU9jSG02QjVodWN5ZmlzcGhfWGx6TFdFZ3FtSW85TDJrWjBvUGVaVGxMcW5sd0N0Y0YtZ0kzMTFka3ptOXkteEVybVBDVnVNQVlj?oc=5",
-     "title": "勞動部帶頭歧視外國人才？ 外專人才失業給付加發 僅限國內居留"
-    },
-    {
-     "name": "中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNTdKbFFub1NJaGdiakVoWHZ5WUFGbGdFSXBPXzBUZXpnaWxseUtiS3A0aDEzRjJwcE81YTVCQ0FvYXY0UExKcGw1WnFGTWVabzFaQmNnSHVPZ0lRTE93d2RYLVh6NXR0a0tPVmdn?oc=5",
-     "title": "勞動部帶頭歧視外國人才？ 外專人才失業給付加發 僅限國內居留"
-    }
-   ],
-   "score": 20.4
+   "score": 20
   },
   {
    "title": "12/25國際晚報｜印尼政黨點名台灣2起移工死亡案籲雇主負擔招募費、日本行政系統遭駭約30萬人個資恐外洩、南韓槓桿ETF虧83%",
@@ -356,7 +246,7 @@
     },
     {
      "name": "中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxRGQtcHdDZzJqaTI1LXVGaGU1S1Z3eU1ybU9leDFNTF9KRnd3eUxQLUxqU2NXV0U3a3dTM1JaYVl0d2Fsbmo2WVhaZXBLcFV3dThwQWFyU3dTMVlUblRnOVA0WElHb1BZTmxN?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUXdEdFo3MVBOWUtBMHlxcnVNSFpkd1U4R0lRd0RlSU9DcERub2x5RVVUT1lyZkJPTzJLQmxFdXZwOTFvTUtLN0kwaUhSLW0zSlhyLTFBWjU2cE44U252b1o0Y3hZNHZjWHln?oc=5",
      "title": "台39線重大工安 5移工昏迷奪2命"
     }
    ],
