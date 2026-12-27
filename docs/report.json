@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-26T02:25:44.787Z",
- "finishedAt": "2026-12-26T02:26:58.945Z",
+ "startedAt": "2026-12-27T01:40:46.112Z",
+ "finishedAt": "2026-12-27T01:41:10.683Z",
  "sources": [
   {
    "id": "wda-file",
@@ -17,44 +17,44 @@
    "id": "motc-168-vi",
    "name": "168交通安全入口網－越南文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-id",
    "name": "168交通安全入口網－印尼文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-th",
    "name": "168交通安全入口網－泰文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
    "id": "motc-168-en",
    "name": "168交通安全入口網－英文文宣",
    "agency": "交通部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
-   ],
+   "errors": [],
+   "listedDetails": 12,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {

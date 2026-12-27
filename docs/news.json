@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T01:00:17.166Z",
+ "updatedAt": "2026-12-27T01:41:18.326Z",
  "days": 3,
  "items": [
   {
@@ -87,7 +87,7 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNjR6MnRSY3R4QThCMHo1N0hCVXpsWm5LSHhPUkFCOVZjOEZyU0Y1QklvTlZyZlcyQ2hvNHpfODh4bm1VSWoxWHRyWUxYbTlmY2lUcGZhZW50T0VFcnZF?oc=5",
    "source": "中央社 CNA",
    "pubDate": "2026-12-24T12:11:31.000Z",
-   "count": 13,
+   "count": 12,
    "sources": [
     {
      "name": "自由時報",
@@ -113,11 +113,6 @@
      "name": "中央社 CNA",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNjR6MnRSY3R4QThCMHo1N0hCVXpsWm5LSHhPUkFCOVZjOEZyU0Y1QklvTlZyZlcyQ2hvNHpfODh4bm1VSWoxWHRyWUxYbTlmY2lUcGZhZW50T0VFcnZF?oc=5",
      "title": "聘外籍看護家庭衛福部擬放寬長照給付項目及額度"
-    },
-    {
-     "name": "人間福報電子報",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83SUFmMWVucGlaSWpkUHE1bnptRWc2X3JmTkZBbVduUEZZWnZiNkxxeGxqV1VMc3pVbWpRVFp3RHFLNFFlRDVHN1E0MElkYmpKYUFjWDIyOHZVRTlfSkstODBfaFRYUHc?oc=5",
-     "title": "重症家庭可增聘 第二名外籍看護"
     },
     {
      "name": "報新聞 Mega News",
@@ -155,7 +150,7 @@
      "title": "移工爭加薪掀勞雇爭議 仲介籲衛福部每月至少補助5000元"
     }
    ],
-   "score": 130
+   "score": 120
   },
   {
    "title": "家事移工納勞基法？洪申翰：現階段有困難",
@@ -230,19 +225,24 @@
      "title": "AI巡防系統立功 桃園警攔查註銷車查獲失聯移工"
     }
    ],
-   "score": 50.3
+   "score": 50.2
   },
   {
    "title": "我國單車、紡織、電子業上榜美國「強迫勞動清單」 民團：須改善移工政策",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JTElFMFNHMkZaMlZKcHQzdGx5NVdwVS03V0o4UE50dmJ1NnZJNTBOM2UwYW84NzNNbWpDS1lJTHVESXdJSXhILXNSS1ZJRF9jWXhEdVcxbVlhUUVo?oc=5",
    "source": "太報 TaiSounds",
    "pubDate": "2026-12-25T03:29:28.000Z",
-   "count": 3,
+   "count": 4,
    "sources": [
     {
      "name": "太報 TaiSounds",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JTElFMFNHMkZaMlZKcHQzdGx5NVdwVS03V0o4UE50dmJ1NnZJNTBOM2UwYW84NzNNbWpDS1lJTHVESXdJSXhILXNSS1ZJRF9jWXhEdVcxbVlhUUVo?oc=5",
      "title": "我國單車、紡織、電子業上榜美國「強迫勞動清單」 民團：須改善移工政策"
+    },
+    {
+     "name": "波新聞",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QZkRMejk0TkNMaFNxTUZ2NFFKT0drbVU2eW5KTU1mR2lfYlBPSVFSaGFPNEQyamNXNjk3ZzlPWnM4RFpuSjZlaWVtMnBsS0FZenh6alVWY2VIaWEzLXY5OXcxRQ?oc=5",
+     "title": "美國勞工部更新童工或強迫勞動生產貨品清單 漁業署將持續深化漁業與外籍船員權益保障措施"
     },
     {
      "name": "LINE TODAY",
@@ -255,7 +255,7 @@
      "title": "美國勞工部更新童工或強迫勞動生產貨品清單 漁業署將持續深化漁業與外籍船員權益保障措施"
     }
    ],
-   "score": 30
+   "score": 40
   },
   {
    "title": "外籍移工懷孕誰負責？一對一照護家庭陷困境雇主怒問勞動部：移工權益有保障，台灣雇主誰來保障？",
@@ -300,7 +300,7 @@
      "title": "從「照護零空窗」到調薪爭論：北車抗議背後，移工與外籍看護爭議如何解？"
     }
    ],
-   "score": 21.3
+   "score": 21.2
   },
   {
    "title": "勞動部帶頭歧視外國人才？ 外專人才失業給付加發 僅限國內居留",
@@ -320,7 +320,7 @@
      "title": "勞動部帶頭歧視外國人才？ 外專人才失業給付加發 僅限國內居留"
     }
    ],
-   "score": 20.5
+   "score": 20.4
   },
   {
    "title": "12/25國際晚報｜印尼政黨點名台灣2起移工死亡案籲雇主負擔招募費、日本行政系統遭駭約30萬人個資恐外洩、南韓槓桿ETF虧83%",
