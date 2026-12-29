@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T04:17:57.918Z",
+ "updatedAt": "2026-12-29T13:54:06.356Z",
  "days": 3,
  "items": [
   {
@@ -10,12 +10,7 @@
    "count": 10,
    "sources": [
     {
-     "name": "vocus.cc",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZTkZ5dVIzTTNBNHdSdTUwcDBneXd2clVia3M0ZDRqXzVvTjlsUnQ5UVVPRV8tdFFoLUFVN0g4YzN2cS1uMzVGNWZERXY3aGxiZWxGLWs3QlA5a2Zlb1HSAWNBVV95cUxQMWJoQlhwdkJ0R1JKWGFZcFJKX2IyV2pTaVZiTkdhSkl4NVg1alhBMUdvX09waWViUTdZSDZ1eXhfbUctZXpIZUJfa05QQ2dGQmNwZ0pkbTMxS0V2OXBFN1I3Szg?oc=5",
-     "title": "台灣失聯移工少6,752人｜存量、新增如何看？移民署澄清與1955勞工權益指南"
-    },
-    {
-     "name": "UDN",
+     "name": "udn",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lVVR2OWdzOVZYaTllNV83NDRSTm5oTzZXN3VCM0VoUkRwOWZFSk5pZ00tdUIyWDdWUzNzOThlcEE3bl9XWUFTdW9xeFFRZWpq0gFWQVVfeXFMTXc5MFVoUWxiOFNjSDR0bmxYRzBzV0UyaTBOTERWbFpRRnRlWkpzTmN4TU1WZ0FBSHRZVjRNalBpRUhtNC1QRVhad2prOVZHaXpKYmROY0E?oc=5",
      "title": "失聯移工減少挨批攬功 移民署再強調「長期綜合成果」"
     },
@@ -28,6 +23,11 @@
      "name": "自由時報",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FM2JHY21CMFdLc2ZITFNNZzRFT0JmMnlJbzllS2hXdThZZlo1UXUzeTVkdXl3UUh2Y2J2bFhCM0huWGNvVjZOQXdMZmpjX0dNTnhmMjYyOVRLYjIzdmo2aDNVZFZRVlU30gFuQVVfeXFMTjlLOGJfVkRFOVVmZDRGdXdPOHY2TFpXYS1rTjFET2VCX3dhaTZxbmczaWY5Qk1Ga3ZwNHF3bDB5eWhGWF9kOTN5WXd4RTJmRWtTdmZ5c0JaVmxrMFFmdE1TZzQtV19mclRncjk4WGc?oc=5",
      "title": "失聯移工下降全靠越南政府重罰？ 移民署公布數據澄清"
+    },
+    {
+     "name": "vocus.cc",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZTkZ5dVIzTTNBNHdSdTUwcDBneXd2clVia3M0ZDRqXzVvTjlsUnQ5UVVPRV8tdFFoLUFVN0g4YzN2cS1uMzVGNWZERXY3aGxiZWxGLWs3QlA5a2Zlb1HSAWNBVV95cUxQMWJoQlhwdkJ0R1JKWGFZcFJKX2IyV2pTaVZiTkdhSkl4NVg1alhBMUdvX09waWViUTdZSDZ1eXhfbUctZXpIZUJfa05QQ2dGQmNwZ0pkbTMxS0V2OXBFN1I3Szg?oc=5",
+     "title": "台灣失聯移工少6,752人｜存量、新增如何看？移民署澄清與1955勞工權益指南"
     },
     {
      "name": "經濟日報",
@@ -60,7 +60,7 @@
      "title": "失聯移工減少挨批「攬功」 移民署再強調「長期綜合成果」"
     }
    ],
-   "score": 100.2
+   "score": 100
   },
   {
    "title": "移工拍片大談權益！畫面驚見老翁插鼻胃管倒地沒人管 網怒：打113報案",
@@ -105,37 +105,7 @@
      "title": "移工拍片大談權益！畫面驚見老翁插鼻胃管倒地沒人管 網怒：打113報案"
     }
    ],
-   "score": 70.2
-  },
-  {
-   "title": "民視異言堂-移工變貴 傳產變傳慘",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pRWZtN2JnLVVZeUpVOWpyUGUybW5GQWp6ai1BXzNaWVQ4MXRlYXI3QXhvRlE0Z040MDAwWHBUVWVEV1JSaDRYOUtVOUNKMkdlLU5EV21IZTdfTGRMZ01Pd190UHFmY1BOVS1sRTY4MF9uYUw4V2VB?oc=5",
-   "source": "美洲台灣日報",
-   "pubDate": "2026-12-27T18:29:29.000Z",
-   "count": 4,
-   "sources": [
-    {
-     "name": "美洲台灣日報",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pRWZtN2JnLVVZeUpVOWpyUGUybW5GQWp6ai1BXzNaWVQ4MXRlYXI3QXhvRlE0Z040MDAwWHBUVWVEV1JSaDRYOUtVOUNKMkdlLU5EV21IZTdfTGRMZ01Pd190UHFmY1BOVS1sRTY4MF9uYUw4V2VB?oc=5",
-     "title": "民視異言堂-移工變貴 傳產變傳慘"
-    },
-    {
-     "name": "民視新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QeWtHQjlKNVh0b2ZJeFBEQVVDSVVQVS1QanBMdUpIN2ljdjV5Rk8yRUM2aFc3emVqN2tqMU9RYkh5TUVRMHlxaXl2UXY0WXVoZ2EzLVdMYWplMnZ1WWx6eA?oc=5",
-     "title": "【民視異言堂｜移工要加薪勞雇共好？】外籍看護工上街爭加薪休假雇主憂照護空窗及經濟負擔如何實現勞雇共好"
-    },
-    {
-     "name": "TNL The News Lens 關鍵評論網",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LcHE4cGNMREJrUFdqdFpWekprOFB3S0I3dks5OVlwU0g5dF9QWHJkVVJGck5IRjNMLVJERUVfSGZ2dFpjSXBheXBfQUlLYkF0SWgwVQ?oc=5",
-     "title": "從「照護零空窗」到調薪爭論：北車抗議背後，移工與外籍看護爭議如何解？"
-    },
-    {
-     "name": "聚財網",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yS2MtVFRFMV9wNTBuSDVFZEp2MVQtVVQwcEFxbGF5bkxUMFd1OTNjX2U5Uk9CY1dHRU4wREhSNThweDVQa1JZR0pKWnU?oc=5",
-     "title": "從「照護零空窗」到調薪爭論：北車抗議背後，移工與外籍看護爭議如何解？"
-    }
-   ],
-   "score": 40
+   "score": 70
   },
   {
    "title": "傻眼！南韓慶州市公務員赴柬接送移工 竟被當成人口販子抓起來",
@@ -150,27 +120,27 @@
      "title": "傻眼！南韓慶州市公務員赴柬接送移工 竟被當成人口販子抓起來"
     },
     {
-     "name": "TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13eXRzdmxCNU4xa2VsNEFxaUJJOGNpaGtqQzhJRFpIdWdEQTU1SS1RaWFJWTFFRzVwZXNueU1vMVRIbHR3NUtEZlFoLVMwcG8?oc=5",
-     "title": "出公差卻進監獄！韓公務員赴柬埔寨接移工 涉人口販運遭拘留"
-    },
-    {
      "name": "報導者The Reporter",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmhEdWFQZUN0dzJ2UjFfQ3RTZ3NBdlRBcGMtVFNtaVFGdHhsWDIxUTJmVnRhdC00eURmN1drdkZVRnVHM3hESmQybDViMWlLamJqRmtJMXdmcGp5dm4zSlFuUzNMSzIzTURtTEdfQ28yV01UbWVXMXk0VTl4c3AybzFtUFNmeGs?oc=5",
      "title": "跨海運毒案法庭攻防新面向：首例台籍船長涉人口販運、迫外籍漁工搬毒"
+    },
+    {
+     "name": "TVBS新聞",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13eXRzdmxCNU4xa2VsNEFxaUJJOGNpaGtqQzhJRFpIdWdEQTU1SS1RaWFJWTFFRzVwZXNueU1vMVRIbHR3NUtEZlFoLVMwcG8?oc=5",
+     "title": "出公差卻進監獄！韓公務員赴柬埔寨接移工 涉人口販運遭拘留"
     }
    ],
-   "score": 30.6
+   "score": 30
   },
   {
    "title": "台東市區燒烤店大火 九旬阿嬤與外籍看護一度受困火場",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtYkRNc0g5SGcxVWtlcjhNV1dZNk5vUGxyVG1XLW96cmVFQkJFNXJsS0RvN2FjR1p3R2FWc2dodkhhY1Z0bDhtdTRsbDd1bEZO0gFWQVVfeXFMUExjZW43SlA0UHpDVnRhekl5YjZGOFZVeXhOeE9QLW1LdnhBTENBZWZaZ2hTZG0wVl8wR0Q5VFlEejN3aDNNNTEwcVJxUHFNSkNsbEotaGc?oc=5",
-   "source": "UDN",
+   "source": "udn",
    "pubDate": "2026-12-28T00:30:46.000Z",
    "count": 3,
    "sources": [
     {
-     "name": "UDN",
+     "name": "udn",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtYkRNc0g5SGcxVWtlcjhNV1dZNk5vUGxyVG1XLW96cmVFQkJFNXJsS0RvN2FjR1p3R2FWc2dodkhhY1Z0bDhtdTRsbDd1bEZO0gFWQVVfeXFMUExjZW43SlA0UHpDVnRhekl5YjZGOFZVeXhOeE9QLW1LdnhBTENBZWZaZ2hTZG0wVl8wR0Q5VFlEejN3aDNNNTEwcVJxUHFNSkNsbEotaGc?oc=5",
      "title": "台東市區燒烤店大火 九旬阿嬤與外籍看護一度受困火場"
     },
@@ -189,20 +159,20 @@
   },
   {
    "title": "非法容留2名印尼移工 清潔公司遭罰15萬元 無薪幫忙也違法",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94ckpLNFd2R2tUT25vSGs1c2l6VkcwN1pKbWpHY3BRQlNMWGdCNkNTVlBuRUlYSU1FeGRtWkRzMTJYRks3VlBRNkxFRWw2b0Iz0gFWQVVfeXFMUFhRRHpkeFh6b0tqelRVNVVYOHAtQnRQdzZMczVINV8wcGs0NnUzUEZKRXRSN29HWjdvTVhXcXM3UlBqX1VhQlRzNHhyVjE5OWo4Qkp5TlE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaVZhcHZTRDRJd1pGeWl6VWlNaTVNSlhSOGhJc1pDdHU2aGxpV3J5UndPS2c2Yl9odUlmNVI3d21jYUFlNURYbHRjNWtKUVFq0gFWQVVfeXFMTjFWaXM4NnY0ZjhUQlRKYWU2MUtMd083cGdJanV1VVV4d2lJSkhxc1pJZmdUMm53RmdTMHhUYmVXdTRIRGtCeEk1b3pwR2FQalVQdjNKaUE?oc=5",
    "source": "UDN",
-   "pubDate": "2026-12-27T14:49:00.000Z",
+   "pubDate": "2026-12-27T14:54:00.000Z",
    "count": 3,
    "sources": [
     {
      "name": "UDN",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94ckpLNFd2R2tUT25vSGs1c2l6VkcwN1pKbWpHY3BRQlNMWGdCNkNTVlBuRUlYSU1FeGRtWkRzMTJYRks3VlBRNkxFRWw2b0Iz0gFWQVVfeXFMUFhRRHpkeFh6b0tqelRVNVVYOHAtQnRQdzZMczVINV8wcGs0NnUzUEZKRXRSN29HWjdvTVhXcXM3UlBqX1VhQlRzNHhyVjE5OWo4Qkp5TlE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaVZhcHZTRDRJd1pGeWl6VWlNaTVNSlhSOGhJc1pDdHU2aGxpV3J5UndPS2c2Yl9odUlmNVI3d21jYUFlNURYbHRjNWtKUVFq0gFWQVVfeXFMTjFWaXM4NnY0ZjhUQlRKYWU2MUtMd083cGdJanV1VVV4d2lJSkhxc1pJZmdUMm53RmdTMHhUYmVXdTRIRGtCeEk1b3pwR2FQalVQdjNKaUE?oc=5",
      "title": "非法容留2名印尼移工 清潔公司遭罰15萬元 無薪幫忙也違法"
     },
     {
-     "name": "三立新聞",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSSEUzalVRelYzdldpeHUtZFJ5VUxjLXhjRlhTbEFIeXFOZGZXX2RCLTh0ZU9lSGVtaW45UWo0R2ViWXhaWWpNTw?oc=5",
-     "title": "「朋友幫忙」不算違規？2失聯移工清市場廁所業者挨罰15萬訴願遭駁"
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPVHJ1M2VyZVBsemZVOFJEa1E5ckNrbFNVYVNlM3RlUzhOdFhlYmpHbE5TTGRYOEt3X3ZSNGVjNWs2V3NKR1BSVmptUzhvUFRWc2NGNzB0UFBtcURJdjhvbjhPNWF6VXh5OEx5WjIxMHJ1RW8yZzljR1NNV3lhUmFTdjk0OEhWQ3lkR3V0Rm1QcW9yRHVVTjU3MFBHZ2JVMk5mV21mVzZRVlFmRmRwYzJoXzFwaDB1bDFJb3Y2ZUh4Nm9TalZTdVZyOVM4RmFRX3BaWm9kSUpWYXFZQ2Y3endBSHBydGl5aE4wN2xxQ01oRTZZU3lxekZHV2dmZlozNVF4cmVXWlBCYTZtbEpTQnprOHo0VEVjVnNVUXdvckw3c01XSkNzM1BqSFNra3BPSW4wM193a1lMN3FTQndDUHZEY3VlOC0yR2FNMnZYOVRvYkxsWjVDUjBkY29sSVV5blBwX2hNM1NJdVRGdzhuLTdxZnd2X2ZfLVVYRVFoV0xHR0g1UlJqb3F4d2tydFNrZW40TEFN?oc=5",
+     "title": "「朋友幫忙」不算違規？2失聯移工清市場廁所 業者挨罰15萬訴願遭駁"
     },
     {
      "name": "鏡週刊Mirror Media",
@@ -213,69 +183,104 @@
    "score": 30
   },
   {
-   "title": "越南移工剁同鄉2指 跨海勒贖",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IYXVaYV9xakhPdFJNeDBfa1pZSEMwaVczbXpjMmRCUEJxZWxlN2NMdU12bnhUZnVsX0RJMWlsanlfRzJ1UmduaGV4LUhGS2tQaWprb3F1QlR3c2haZjV6TncwODM4Umg2NmQ0?oc=5",
-   "source": "中時新聞網",
-   "pubDate": "2026-12-27T20:10:00.000Z",
+   "title": "6家企業暖心相挺！苗栗醫院舊宿舍修繕煥新生 改善外籍照護夥伴居住環境 移工親手烹調越南家鄉味致謝",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40NzFGamlKNm5mbG9WeEtjTFRXaFg2clVveFNrSTRPRlZmRU56RUx2Q0dkSnZVY0VRODBfUmJqMUZPa1hiRWJ2VVk5SENYcWtpZ1d4U3hsd3JvazN6bnBmcEZRdm5FODRx?oc=5",
+   "source": "元丰傳媒",
+   "pubDate": "2026-12-29T08:13:00.000Z",
    "count": 2,
    "sources": [
     {
-     "name": "中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xa0FDRG5vRDh0ODVkMHJLNl9Ydi1DaHdaekFlRlFTX2JJbk5hblJMMkZ3TzhDR0FIMTM1U21ZWEhhY2Rjc3Bub3kxa195d1NmUzRlM3NMUk5PbTVPRDctdjZVRHV6elFyeEU4cjZB?oc=5",
-     "title": "疑偷黃金動私刑！移工凶殘凌虐同鄉「剁2手指」勒贖2億"
+     "name": "元丰傳媒",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40NzFGamlKNm5mbG9WeEtjTFRXaFg2clVveFNrSTRPRlZmRU56RUx2Q0dkSnZVY0VRODBfUmJqMUZPa1hiRWJ2VVk5SENYcWtpZ1d4U3hsd3JvazN6bnBmcEZRdm5FODRx?oc=5",
+     "title": "6家企業暖心相挺！苗栗醫院舊宿舍修繕煥新生 改善外籍照護夥伴居住環境 移工親手烹調越南家鄉味致謝"
+    },
+    {
+     "name": "蕃新聞",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZWjBBSnJYUkRtb1BZek51UXVUZUFPMUprNzNKbGJvMkFZYVJFYzBhemlBdFd3RFk5VEdtejQtMWZ0TjA4ZWRNRHdtcDFuNXpwZ1E?oc=5",
+     "title": "苗栗醫院舊宿舍修繕煥新生 改善外籍照護夥伴居住環境 移工親手烹調越南家鄉味致謝"
+    }
+   ],
+   "score": 23.1
+  },
+  {
+   "title": "公會籲恢復移工入境懷孕、愛滋病檢查 台官方態度曝",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZmlya1BLN29sSVJoMEVzbkZka2lwY21WcWhSeWRsVDRSTGVacWphVUtrTlpqYmY2Xzg0OUxVWDJ0YVVCcnVpRzllMGhoSkpjWnNpUU1wdDMtSDl3dTE1SHJR?oc=5",
+   "source": "中國評論新聞",
+   "pubDate": "2026-12-29T07:40:41.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "中國評論新聞",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZmlya1BLN29sSVJoMEVzbkZka2lwY21WcWhSeWRsVDRSTGVacWphVUtrTlpqYmY2Xzg0OUxVWDJ0YVVCcnVpRzllMGhoSkpjWnNpUU1wdDMtSDl3dTE1SHJR?oc=5",
+     "title": "公會籲恢復移工入境懷孕、愛滋病檢查 台官方態度曝"
+    },
+    {
+     "name": "www.crntt.tw",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13T09NV3VubzdsZjhGY3VLZ0NCd0x6MkViM1V0OFYxRGoxcm90a2hNR1NJRkR2N3o4akZHWnR4QlpxeHQ4Ql9KQmlGek4yVE9uRnZkUlRpblk?oc=5",
+     "title": "公會籲恢復移工入境懷孕、愛滋病檢查 台官方態度曝"
+    }
+   ],
+   "score": 23
+  },
+  {
+   "title": "花蓮好人會館發放冬衣 預計幫助500名移工過寒冬",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iWWpEUFZqWXZMNFFZeWZUS0FrNkY5NFotdW9FQUQyYnNYck5QTkhUbEJLV3FqOEZIUzl5cUVoQ1NFVU5oU2ZMemdYU1Z3Y1E?oc=5",
+   "source": "公視新聞",
+   "pubDate": "2026-12-29T07:05:03.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "公視新聞",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iWWpEUFZqWXZMNFFZeWZUS0FrNkY5NFotdW9FQUQyYnNYck5QTkhUbEJLV3FqOEZIUzl5cUVoQ1NFVU5oU2ZMemdYU1Z3Y1E?oc=5",
+     "title": "花蓮好人會館發放冬衣 預計幫助500名移工過寒冬"
     },
     {
      "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzM3TTdFaGtEQVp4TDdfZHhXOHRLMHp1VTl0SDVVc2N2d2ZNWnVINkRxRmtQUFQzZzFaZU5vMkdINGoyY1R2cFFySDhzSlAyZDZfRENZQ1ZtZ2ZSLXdZbzk1VDVnWnhlQ01CelZKcHlzLTZBOGg4N1N1dzRES1p2bkZmckM2SGZHX1VMT2tJRkNpWFFHOURMRlYwZkx3dE9rMXVaRkhmQVdXdVFnRWwtVXh3c3VHclBESTlQMEJ2MTRleGhZVE9VOExOaEY4TGdqMjdpNk5PalFMcmJrSkxqaGZKd0gtdw?oc=5",
-     "title": "越南移工剁同鄉2指 跨海勒贖"
+     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNTDlFYXA1UUlxNHdNb0RxdDIzVWlrSXhBM2FHN2xYZm1ETy1ZdDQ3SUJZV1NxT2hHU0c3NE5kS2UtWmg4TlhweDU1Y2hMNjNsbUdLWWFaUHNsTThwY1U0MUhMczQydUcwb0MydDdPZE0xOGt2YVNkNmw4VWRFdkV1THRiUmpuYk8xNDQzMld2Tm9JcF9NcmRJSFBhUXBIWHlQTlY5TEJPMnNDTzUyTEd4SkNyNG9FMXlOQUNCWmxWNFF2YmJjVHc0a1VwOEpIY1NGclplZjkzTnZwUkhGbEo5UFNWNl9VZzJFMDJyZkR4MTlNcGxDWnUwV252U0ZlbWJabUVvSVFodWZVQTQ4UDRaaHBpaS1GSkwzaVgxeXZ5bm9ubVh2TmVRb3dDX2ZDZ1VYTkhDLUZfMnM2cXVHMFh4Y0c0WF9aRnBR?oc=5",
+     "title": "花蓮好人會館發放冬衣 預計幫助500名移工過寒冬"
     }
    ],
-   "score": 20
+   "score": 22.9
   },
   {
-   "title": "謠言終結站》檢舉1名逃逸移工可拿7萬獎金？ 非事實！",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oSjBBamhweUlvZmN1VW1Lc21aUlF2emp5UzFpdkZxTWUyZ19sZ2pLLTFsVjBGSl9EV05IQ3NlUTZ4bVg1TmJySkp2UV9XVE5fRVluTS1R?oc=5",
-   "source": "LINE TODAY",
-   "pubDate": "2026-12-28T21:39:25.000Z",
-   "count": 1,
+   "title": "誰炒作移工議題？ 律師揭「一條龍」認知作戰 吳思瑤：中國放火藍委幫腔",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15eDJOdFpoUVNCYW1JWTlRTFhEMVVMYlJjZDRqTVdJeE5LR203SlJNR25RZnJKZDlVdUpWZ0I0VDh2UFlhRmhzOUdENm1iQVJoWXFpV1drTHNHMkJHXzA4SnBmTEFGMHVjZEHSAW9BVV95cUxOTXJhTkZmV0gtMzdoTi1ma1dNelRLbEpvaFdSWVN4elZLOTVkNXhaRUJKbHdYRDdYRjNZLVVCdzRhY0g1MzhnYndiSDNudWVxMFFuSEhMcmhnYzVLWmk5bGtwcDBiaUMyd1lHYzdxM0k?oc=5",
+   "source": "自由時報",
+   "pubDate": "2026-12-29T06:53:58.000Z",
+   "count": 2,
    "sources": [
+    {
+     "name": "自由時報",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15eDJOdFpoUVNCYW1JWTlRTFhEMVVMYlJjZDRqTVdJeE5LR203SlJNR25RZnJKZDlVdUpWZ0I0VDh2UFlhRmhzOUdENm1iQVJoWXFpV1drTHNHMkJHXzA4SnBmTEFGMHVjZEHSAW9BVV95cUxOTXJhTkZmV0gtMzdoTi1ma1dNelRLbEpvaFdSWVN4elZLOTVkNXhaRUJKbHdYRDdYRjNZLVVCdzRhY0g1MzhnYndiSDNudWVxMFFuSEhMcmhnYzVLWmk5bGtwcDBiaUMyd1lHYzdxM0k?oc=5",
+     "title": "誰炒作移工議題？ 律師揭「一條龍」認知作戰 吳思瑤：中國放火藍委幫腔"
+    },
     {
      "name": "LINE TODAY",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oSjBBamhweUlvZmN1VW1Lc21aUlF2emp5UzFpdkZxTWUyZ19sZ2pLLTFsVjBGSl9EV05IQ3NlUTZ4bVg1TmJySkp2UV9XVE5fRVluTS1R?oc=5",
-     "title": "謠言終結站》檢舉1名逃逸移工可拿7萬獎金？ 非事實！"
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mSHhnVVpmc3NvdVB5Sm82V2RzZnRQdEUzcDc3VnBOZlRsaEE4TllGUkNuSXhHTU5PaXhrV25OaTYxQlEyNEtUdS0zTk9lcTFtQkszeE93?oc=5",
+     "title": "誰炒作移工議題？ 律師揭「一條龍」認知作戰 吳思瑤：中國放火藍委幫腔"
     }
    ],
-   "score": 12.9
+   "score": 22.8
   },
   {
-   "title": "鄭正鈐辦公室被搜索！昔二審判還1357萬、捲426移工案…新北檢這回查什麼？",
-   "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQLWRJeWtDVGdYeF9oU2xoZW5GSW9ERVk3VU9PRXZpVDRuUEpLdG9jc3BOMjRXWHQ3OWNwN0FRVk5uWWN2Qlp1TmVtRzZaeFFRM3VDeENGRGMzRUZWY1BjSV9xUjRxbDBuNDUwM1Zka0ZNbG8tNDEtMmc2RUdUOXFwUXhZakJRa1YycVUxbEFCOTNjTEhJZVRxd0F0N2NWQVpqRlFhdjBPY3dWbXJHNHA2aWRGQTBBSS1KcEphVzNKMEJocWdlUmpXaXRqa25hMkNfSXJaY3dBWUtwZkZuTUtTQ2o4RF8xQS16MjRlRnBVMjVMVFFURU1pZkRJaUpQUzgzY2ZVMFlhTlBCS3dzSTRzZU82YlVQZURSYlNvajg3emtXYjd5RG5TRTRXcHFlQUIyTFdWa2hCeHZhZEVoUGp2TG9GS1hsTUJuWFo5Nk9RcUMyei1DbkJVM1B2MDQwY29BU2xyS3dYQkFIZF96RlRuc284QmJRS01iNDRtaV9kdG16OVpuWERlendQalMxSXVjTzR2ald6bTJjbUE5emlWWEU1bnphbmVGT0RNQWxQMmZRdw?oc=5",
-   "source": "Yahoo新聞",
-   "pubDate": "2026-12-28T21:00:01.000Z",
-   "count": 1,
-   "sources": [
-    {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQLWRJeWtDVGdYeF9oU2xoZW5GSW9ERVk3VU9PRXZpVDRuUEpLdG9jc3BOMjRXWHQ3OWNwN0FRVk5uWWN2Qlp1TmVtRzZaeFFRM3VDeENGRGMzRUZWY1BjSV9xUjRxbDBuNDUwM1Zka0ZNbG8tNDEtMmc2RUdUOXFwUXhZakJRa1YycVUxbEFCOTNjTEhJZVRxd0F0N2NWQVpqRlFhdjBPY3dWbXJHNHA2aWRGQTBBSS1KcEphVzNKMEJocWdlUmpXaXRqa25hMkNfSXJaY3dBWUtwZkZuTUtTQ2o4RF8xQS16MjRlRnBVMjVMVFFURU1pZkRJaUpQUzgzY2ZVMFlhTlBCS3dzSTRzZU82YlVQZURSYlNvajg3emtXYjd5RG5TRTRXcHFlQUIyTFdWa2hCeHZhZEVoUGp2TG9GS1hsTUJuWFo5Nk9RcUMyei1DbkJVM1B2MDQwY29BU2xyS3dYQkFIZF96RlRuc284QmJRS01iNDRtaV9kdG16OVpuWERlendQalMxSXVjTzR2ald6bTJjbUE5emlWWEU1bnphbmVGT0RNQWxQMmZRdw?oc=5",
-     "title": "鄭正鈐辦公室被搜索！昔二審判還1357萬、捲426移工案…新北檢這回查什麼？"
-    }
-   ],
-   "score": 12.8
-  },
-  {
-   "title": "外籍人口破百萬，雇主還在靠猜？橋語把翻譯帶進原本的 LINE 群組",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uZWg1U01KODZHNHlEdF9CREVTaGdpWUlpUTF6Qnd1ZlBkSGlodjZ3c05OZWJRME1jUjBmT2VDQ0IwaW5CM0VV?oc=5",
+   "title": "泰國勞動部提醒：台灣新聘泰籍移工契約，元旦調薪前就要核對3萬900元",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qNEpNY1g1SmRsU2VsWjV0NWhfQ3YtTkJ5N1NLbWNmaklnVHlMSV9nMC1LSHZqbDJIa1FCMkJGSjBKNTdzck9J?oc=5",
    "source": "migrant.tw",
-   "pubDate": "2026-12-28T08:06:39.000Z",
-   "count": 1,
+   "pubDate": "2026-12-29T00:33:42.000Z",
+   "count": 2,
    "sources": [
     {
      "name": "migrant.tw",
-     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uZWg1U01KODZHNHlEdF9CREVTaGdpWUlpUTF6Qnd1ZlBkSGlodjZ3c05OZWJRME1jUjBmT2VDQ0IwaW5CM0VV?oc=5",
-     "title": "外籍人口破百萬，雇主還在靠猜？橋語把翻譯帶進原本的 LINE 群組"
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qNEpNY1g1SmRsU2VsWjV0NWhfQ3YtTkJ5N1NLbWNmaklnVHlMSV9nMC1LSHZqbDJIa1FCMkJGSjBKNTdzck9J?oc=5",
+     "title": "泰國勞動部提醒：台灣新聘泰籍移工契約，元旦調薪前就要核對3萬900元"
+    },
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPdXRFVl9uZ1FuaE5LSWhmZzd4WjJwd1NTVTJ2OE05ekZMYl9yU01jbGtOUVJTWUtYRkFVblROeHVKYXIyMmZ1cURoREI5dXk0eWctS0MwdG9hZ0hha2RxamhVdnltMTRCWUFSbGpxNGJXMFNJR21wRGhLNXE2UjRBZkgybmF4MTI3MERWZU9hN2loYXBzV3NFcDB5YTVsX05IMnk1aEd4cjNXTWtvSzVWYUo0TFZlTW9qMEhtc1FmT1BKWUxhaXQtaTI2cXZ5VEFyb19qdGRyaXNBdG8wdzg2YUgzd2t3VjAwbFNZeU0wYTFSMWNWQmIyeGZOUXlySzl6WmpyUUhHcFBCQVNnbHpKdUJPMUNsOUdSTVk2RlVZWmpqUUZuNFFoeGtxZGFkRWcwSFp0bUVCYkNISHFGOE1ZRFUwWDNRQlFmZ1V6bU95Z2pHSTNRdlZ6QkUxZ3QwRkE4cHpHWjhyM21vNDhsMkFtN0YxVm1KTExyM3RaUlljNlZmemVXVkVBWE1iWjdKRHZIWHoxTWFXNDhPdnVJUkVJQmtNNmVqZHBZbjFR?oc=5",
+     "title": "泰國勞動部提醒：台灣新聘泰籍移工契約，元旦調薪前就要核對3萬900元"
     }
    ],
-   "score": 10.6
+   "score": 21.8
   }
  ],
  "errors": []
