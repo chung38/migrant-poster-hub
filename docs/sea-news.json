@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T06:11:39.520Z",
+ "updatedAt": "2026-12-30T17:39:34.704Z",
  "mode": "headline",
  "countries": [
   {
@@ -8,30 +8,28 @@
    "flag": "🇻🇳",
    "source": "西貢解放日報（華文版）",
    "home": "https://cn.sggp.org.vn/",
+   "simplified": true,
    "items": [
     {
      "kind": "headline",
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%91%BC%E5%90%81%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E9%92%88%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E5%86%9B%E4%BA%8B%E8%A2%AD%E5%87%BB%E9%87%8D%E7%94%B3%E4%B8%8E%E5%8F%A4%E5%B7%B4%E4%BA%BA%E6%B0%91%E5%9B%A2%E7%BB%93-post148416.html",
-     "title": "越南呼籲立即停止針對古巴的軍事襲擊，重申與古巴人民團結",
+     "url": "https://cn.sggp.org.vn/share148270.html",
+     "title": "自2027年1月1日起，商品和服務增值稅稅率恢復至10%",
      "date": null,
-     "source": "西貢解放日報（華文版）",
-     "hot": true
+     "source": "西貢解放日報（華文版）"
     },
     {
      "kind": "headline",
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E9%83%A8%E9%95%BF%E9%BB%8E%E6%80%80%E5%BF%A0%E9%BB%8E%E6%98%8E%E5%85%B4%E6%80%BB%E7%90%86%E5%87%BA%E5%B8%AD%E6%B9%84%E6%BE%9C%E5%90%88%E4%BD%9C%E7%AC%AC%E4%BA%94%E6%AC%A1%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E8%AE%AE%E4%B9%8B%E8%A1%8C%E5%8F%96%E5%BE%97%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F-post148413.html",
-     "title": "越南外交部長黎懷忠：黎明興總理出席湄瀾合作第五次領導人會議之行取得圓滿成功",
+     "url": "https://cn.sggp.org.vn/%E6%98%A5%E8%8A%82%E6%9C%9F%E9%97%B4%E8%B6%8A%E5%8D%97%E9%93%81%E8%B7%AF%E4%B8%BA%E7%A9%BA%E9%A9%B6%E8%BD%A6%E5%8E%A2%E6%8E%A8%E5%87%BA%E6%9C%80%E9%AB%98%E8%BE%BE80%E7%9A%84%E9%99%8D%E4%BB%B7%E4%BC%98%E6%83%A0-post148434.html",
+     "title": "春節期間越南鐵路為“空駛車廂”推出最高達80%的降價優惠",
      "date": null,
-     "source": "西貢解放日報（華文版）",
-     "hot": true
+     "source": "西貢解放日報（華文版）"
     },
     {
      "kind": "headline",
-     "url": "https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E4%B8%BB%E6%8C%81%E6%9C%89%E5%85%B3%E6%8F%90%E9%AB%98%E7%BB%8F%E6%B5%8E%E7%94%9F%E4%BA%A7%E7%8E%87%E8%B4%A8%E9%87%8F%E5%92%8C%E7%AB%9E%E4%BA%89%E5%8A%9B%E7%9A%84%E4%BC%9A%E8%AE%AE-post148410.html",
-     "title": "黨中央總書記、國家主席蘇林主持有關提高經濟生產率、質量和競爭力的會議",
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%824%E5%AE%B6%E5%A4%A7%E5%9E%8B%E5%8C%BB%E9%99%A2%E7%AC%AC%E4%BA%8C%E7%AC%AC%E4%B8%89%E5%88%86%E9%99%A2%E5%8D%B3%E5%B0%86%E6%8A%95%E5%85%A5%E8%BF%90%E8%A1%8C-post148450.html",
+     "title": "胡志明市4家大型醫院第二、第三分院即將投入運行",
      "date": null,
-     "source": "西貢解放日報（華文版）",
-     "hot": true
+     "source": "西貢解放日報（華文版）"
     }
    ]
   },
@@ -44,24 +42,23 @@
    "items": [
     {
      "kind": "headline",
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210688.shtml",
-     "title": "美國空襲古巴 菲籲保持克制",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210734.shtml",
+     "title": "勞工部將檢查未支付13薪僱主",
+     "date": "2026-12-30",
      "source": "菲律賓商報"
     },
     {
      "kind": "headline",
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210687.shtml",
-     "title": "移工部：在古巴菲人安全",
-     "date": "2026-12-29",
-     "source": "菲律賓商報",
-     "migrant": true
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210738.shtml",
+     "title": "小馬科斯公開露面破中風傳言 出席黎剎紀念日呼籲守護自由",
+     "date": "2026-12-30",
+     "source": "菲律賓商報"
     },
     {
      "kind": "headline",
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210685.shtml",
-     "title": "蒙·吳：杜特地回國才談和解",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210737.shtml",
+     "title": "莎拉透露與父親團聚細節",
+     "date": "2026-12-30",
      "source": "菲律賓商報"
     }
    ]
@@ -75,13 +72,6 @@
    "items": [
     {
      "kind": "headline",
-     "url": "https://thaichinesenews.com/politics/42452/",
-     "title": "西哈薩：泰柬關係仍未正常",
-     "date": "2026-12-30",
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "kind": "headline",
      "url": "https://thaichinesenews.com/society/42466/",
      "title": "五座機場新年期間免費停車",
      "date": "2026-12-30",
@@ -89,8 +79,15 @@
     },
     {
      "kind": "headline",
-     "url": "https://thaichinesenews.com/finance/42451/",
-     "title": "券商看好MOSHI第四季表現",
+     "url": "https://thaichinesenews.com/finance/42497/",
+     "title": "網購進口稅明年起全額徵收",
+     "date": "2026-12-30",
+     "source": "TCN 泰國新聞"
+    },
+    {
+     "kind": "headline",
+     "url": "https://thaichinesenews.com/politics/42483/",
+     "title": "泰國不設羅興亞人永久定居點",
      "date": "2026-12-30",
      "source": "TCN 泰國新聞"
     }
@@ -105,23 +102,23 @@
    "items": [
     {
      "kind": "headline",
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/politics-1798552127",
-     "title": "政府正式成立遴選委員會 負責遴選KPU和Bawaslu候選成員",
+     "url": "https://shangbaoindonesia.com/read/2026/12/29/society-1798551821",
+     "title": "BPJS 健康保險將從明年1月起 在四個地區試行無需分級轉診制度",
      "date": "2026-12-29",
      "source": "印尼商報"
     },
     {
      "kind": "headline",
-     "url": "https://shangbaoindonesia.com/read/2026/12/28/hukum-1798453153",
-     "title": "印尼林區整治專責小組召開年終評估會議 正式敲定2027年整治優化戰略",
+     "url": "https://shangbaoindonesia.com/read/2026/12/28/metropolitan-1798466216",
+     "title": "雅加達公共交通整合票價 可減輕中產階級支出費用",
      "date": "2026-12-28",
      "source": "印尼商報"
     },
     {
      "kind": "headline",
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/society-1798551821",
-     "title": "BPJS 健康保險將從明年1月起 在四個地區試行無需分級轉診制度",
-     "date": "2026-12-29",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/economy-1798638850",
+     "title": "印尼—歐盟經貿協定1月1日起臨時適用 歐盟逾九成稅目首日對印尼商品實行零關稅",
+     "date": "2026-12-30",
      "source": "印尼商報"
     }
    ]

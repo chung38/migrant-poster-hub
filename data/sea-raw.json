@@ -1,92 +1,132 @@
 {
  "lists": {
   "vn": {
-   "at": "2026-12-30T06:11:39.520Z",
+   "at": "2026-12-30T17:39:34.704Z",
    "list": [
     {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%91%BC%E5%90%81%E7%AB%8B%E5%8D%B3%E5%81%9C%E6%AD%A2%E9%92%88%E5%AF%B9%E5%8F%A4%E5%B7%B4%E7%9A%84%E5%86%9B%E4%BA%8B%E8%A2%AD%E5%87%BB%E9%87%8D%E7%94%B3%E4%B8%8E%E5%8F%A4%E5%B7%B4%E4%BA%BA%E6%B0%91%E5%9B%A2%E7%BB%93-post148416.html",
-     "title": "越南呼籲立即停止針對古巴的軍事襲擊，重申與古巴人民團結",
+     "url": "https://cn.sggp.org.vn/share148270.html",
+     "title": "自2027年1月1日起，商品和服務增值稅稅率恢復至10%",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E6%98%A5%E8%8A%82%E6%9C%9F%E9%97%B4%E8%B6%8A%E5%8D%97%E9%93%81%E8%B7%AF%E4%B8%BA%E7%A9%BA%E9%A9%B6%E8%BD%A6%E5%8E%A2%E6%8E%A8%E5%87%BA%E6%9C%80%E9%AB%98%E8%BE%BE80%E7%9A%84%E9%99%8D%E4%BB%B7%E4%BC%98%E6%83%A0-post148434.html",
+     "title": "春節期間越南鐵路為“空駛車廂”推出最高達80%的降價優惠",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%824%E5%AE%B6%E5%A4%A7%E5%9E%8B%E5%8C%BB%E9%99%A2%E7%AC%AC%E4%BA%8C%E7%AC%AC%E4%B8%89%E5%88%86%E9%99%A2%E5%8D%B3%E5%B0%86%E6%8A%95%E5%85%A5%E8%BF%90%E8%A1%8C-post148450.html",
+     "title": "胡志明市4家大型醫院第二、第三分院即將投入運行",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/2027%E5%B9%B4%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E5%86%B7%E7%A9%BA%E6%B0%94%E6%9D%A5%E8%A2%AD-%E8%B6%8A%E5%8D%97%E5%8C%97%E9%83%A8%E5%A4%A9%E6%B0%94%E8%BD%AC%E5%86%B7-post148453.html",
+     "title": "2027年元旦假期冷空氣來襲 越南北部天氣轉冷",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%8F%8A%E5%8D%97%E9%83%A8%E8%BF%8E%E6%9D%A535%E8%87%B336%E6%91%84%E6%B0%8F%E5%BA%A6%E9%AB%98%E6%B8%A9%E5%A4%A9%E6%B0%94-post148415.html",
+     "title": "元旦假期胡志明市及南部迎來35至36攝氏度高溫天氣",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E6%89%93%E9%80%9A%E5%85%A8%E6%B8%A0%E9%81%93%E8%B4%AD%E7%89%A9%E7%BD%91%E7%BB%9C-%E7%A7%AF%E6%9E%81%E8%BF%8E%E6%8E%A5%E6%98%A5%E8%8A%82%E6%B6%88%E8%B4%B9%E7%83%AD%E6%BD%AE-post148379.html",
+     "title": "胡志明市打通全渠道購物網絡 積極迎接春節消費熱潮",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E6%8E%A8%E5%87%BA%E5%A4%9A%E4%B8%AA%E6%96%87%E5%8C%96%E6%B4%BB%E5%8A%A8%E8%BF%8E%E6%8E%A52027%E6%96%B0%E5%B9%B4-post148446.html",
+     "title": "胡志明市推出多個文化活動迎接2027新年",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E7%A8%8E%E5%8A%A1%E4%B8%8E%E5%87%BA%E5%85%A5%E5%A2%83%E6%95%B0%E6%8D%AE%E5%AE%9E%E7%8E%B0%E4%BA%92%E8%81%94%E4%BA%92%E9%80%9A%E9%80%BE25%E4%B8%87%E4%BE%8B%E6%9A%82%E7%BC%93%E5%87%BA%E5%A2%83%E6%8E%AA%E6%96%BD%E8%8E%B7%E8%A7%A3%E9%99%A4-post148438.html",
+     "title": "稅務與出入境數據實現互聯互通：逾25萬例暫緩出境措施獲解除",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E6%8D%B7%E8%88%AA%E7%A9%BA%E8%8D%A3%E8%86%BA2026%E5%B9%B4%E5%85%A8%E7%90%83%E5%A2%9E%E9%95%BF%E6%9C%80%E5%BF%AB%E7%9A%84%E8%88%AA%E7%A9%BA%E5%85%AC%E5%8F%B8%E5%93%81%E7%89%8C-post147750.html",
+     "title": "越捷航空榮膺“2026年全球增長最快的航空公司品牌”",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%B8%82%E7%BA%A7%E4%B8%AD%E6%96%87%E6%BC%94%E8%AE%B2%E6%AF%94%E8%B5%9B%E5%90%B8%E5%BC%95%E9%80%BE50%E6%89%80%E5%AD%A6%E6%A0%A1%E5%8F%82%E4%B8%8E-post148306.html",
+     "title": "市級中文演講比賽吸引逾50所學校參與",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%B0%86%E6%BF%A0%E5%BA%84%E5%8C%BA%E5%9F%9F%E5%8C%BB%E7%96%97%E4%B8%AD%E5%BF%83%E5%B9%B6%E5%85%A5%E5%AE%88%E5%BE%B7%E5%8C%BA%E5%9F%9F%E5%85%A8%E7%A7%91%E5%8C%BB%E9%99%A2-post148333.html",
+     "title": "將濠莊區域醫療中心併入守德區域全科醫院",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%8A%A0%E5%BC%BA%E5%B9%B4%E5%BA%95%E4%BC%A0%E6%9F%93%E7%97%85%E9%98%B2%E6%8E%A7-post148312.html",
+     "title": "加強年底傳染病防控",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E6%8A%95%E8%B5%84%E9%80%BE14%E4%B8%87%E4%BA%BF%E5%85%83%E6%94%B9%E9%80%A0%E5%B2%98%E6%B8%AF%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA-post148394.html",
+     "title": "投資逾1.4萬億元改造峴港國際機場",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%9B%BD%E9%99%85%E6%B8%B8%E5%AE%A2%E5%8A%A9%E5%8A%9B%E8%B6%8A%E5%8D%97%E6%96%B0%E5%B9%B4%E6%97%85%E6%B8%B8%E6%97%BA%E5%AD%A3-post148385.html",
+     "title": "國際遊客助力越南新年旅遊旺季",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E9%99%88%E7%95%99%E5%85%89%E5%AE%9E%E7%8E%B0%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%A2%9E%E9%95%BF%E8%AE%A9%E4%BA%BA%E6%B0%91%E7%94%9F%E6%B4%BB%E6%9B%B4%E7%BE%8E%E5%A5%BD-post148432.html",
+     "title": "胡志明市委書記陳留光：實現可持續增長，讓人民生活更美好",
      "date": null,
      "cat": "",
      "hot": true,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E9%83%A8%E9%95%BF%E9%BB%8E%E6%80%80%E5%BF%A0%E9%BB%8E%E6%98%8E%E5%85%B4%E6%80%BB%E7%90%86%E5%87%BA%E5%B8%AD%E6%B9%84%E6%BE%9C%E5%90%88%E4%BD%9C%E7%AC%AC%E4%BA%94%E6%AC%A1%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E8%AE%AE%E4%B9%8B%E8%A1%8C%E5%8F%96%E5%BE%97%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F-post148413.html",
-     "title": "越南外交部長黎懷忠：黎明興總理出席湄瀾合作第五次領導人會議之行取得圓滿成功",
+     "url": "https://cn.sggp.org.vn/share148432.html",
+     "title": "胡志明市委書記陳留光：實現可持續增長，讓人民生活更美好",
      "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E5%85%9A%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E4%B8%BB%E6%8C%81%E6%9C%89%E5%85%B3%E6%8F%90%E9%AB%98%E7%BB%8F%E6%B5%8E%E7%94%9F%E4%BA%A7%E7%8E%87%E8%B4%A8%E9%87%8F%E5%92%8C%E7%AB%9E%E4%BA%89%E5%8A%9B%E7%9A%84%E4%BC%9A%E8%AE%AE-post148410.html",
-     "title": "黨中央總書記、國家主席蘇林主持有關提高經濟生產率、質量和競爭力的會議",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%A1%91%E9%80%A0%E7%99%BE%E5%B9%B4%E6%84%BF%E6%99%AF%E5%A4%9A%E6%9E%81%E5%A4%9A%E4%B8%AD%E5%BF%83%E8%B6%85%E5%A4%A7%E5%9F%8E%E5%B8%82-post148382.html",
-     "title": "胡志明市塑造百年願景多極多中心超大城市",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%9B%BD%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%99%88%E9%9D%92%E6%95%8F%E4%B8%A5%E6%98%8E%E7%BA%AA%E5%BE%8B%E8%A7%84%E7%9F%A9%E4%BB%A5%E5%B1%A5%E8%81%8C%E8%B4%A8%E9%87%8F%E4%BD%9C%E4%B8%BA%E8%AF%84%E4%BB%B7%E6%A0%87%E5%87%86-post148411.html",
-     "title": "越南國會主席陳青敏：嚴明紀律規矩，以履職質量作為評價標準",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/share148388.html",
-     "title": "黨中央總書記、國家主席蘇林：檢查、監督工作要更加主動，助力推動發展",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/share148369.html",
-     "title": "黨中央總書記、國家主席蘇林出席黨檢查、監督和紀律工作全國總結會議",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/share148350.html",
-     "title": "蘇林總書記、國家主席：堅守目標、不斷適應，建設國家自主戰略",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E4%BC%9A%E8%A7%81%E4%B8%AD%E5%9B%BD%E4%B8%A4%E5%A4%A7%E9%9B%86%E5%9B%A2%E9%A2%86%E5%AF%BC%E4%BA%BA-post148338.html",
-     "title": "越南政府總理黎明興會見中國兩大集團領導人",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/share148331.html",
-     "title": "越南政府總理黎明興：提升合作聯動水平，共同創造價值、共享湄瀾合作發展成果",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%9C%A8%E6%BE%9C%E6%B9%84%E5%90%88%E4%BD%9C%E7%AC%AC%E4%BA%94%E6%AC%A1%E9%A2%86%E5%AF%BC%E4%BA%BA%E4%BC%9A%E8%AE%AE%E5%85%A8%E4%BD%93%E4%BC%9A%E8%AE%AE%E4%B8%8A%E5%8F%91%E8%A1%A8%E8%AE%B2%E8%AF%9D-post148322.html",
-     "title": "越南政府總理黎明興在瀾湄合作第五次領導人會議全體會議上發表講話",
-     "date": "2027-01-01",
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
@@ -94,31 +134,7 @@
     {
      "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E6%8C%89%E5%85%AD%E6%98%8E%E7%A1%AE%E5%8E%9F%E5%88%99%E5%88%9B%E6%96%B0%E9%A2%86%E5%AF%BC%E6%96%B9%E5%BC%8F-post148319.html",
      "title": "胡志明市按“六明確”原則創新領導方式",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/share148290.html",
-     "title": "越南黨中央總書記、國家主席蘇林：偵查安全工作要助力營造發展空間、建設有序守紀的社會",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E6%94%BF%E5%BA%9C%E6%80%BB%E7%90%86%E9%BB%8E%E6%98%8E%E5%85%B4%E5%8F%91%E6%8C%A5%E5%85%83%E9%A6%96%E5%A4%96%E4%BA%A4%E7%9A%84%E6%88%98%E7%95%A5%E5%BC%95%E9%A2%86%E4%BD%9C%E7%94%A8-post148270.html",
-     "title": "越南政府總理黎明興：發揮元首外交的戰略引領作用",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/share148270.html",
-     "title": "自2027年1月1日起，商品和服務增值稅稅率恢復至10%",
-     "date": "2027-01-01",
+     "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
@@ -132,8 +148,40 @@
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E5%8D%8E%E9%97%BE%E5%8F%A4%E9%83%BD%E9%AD%85%E5%8A%9B%E5%90%B8%E5%BC%95%E6%B3%95%E5%9B%BD%E6%B8%B8%E5%AE%A2-post148426.html",
-     "title": "越南華閭古都魅力吸引法國遊客",
+     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E7%BB%8F%E6%B5%8E%E5%88%9B%E9%80%A0%E7%B3%BB%E5%88%97%E7%BA%AA%E5%BD%95-%E5%8A%A9%E5%8A%9B%E5%A2%9E%E9%95%BF%E5%86%B2%E7%BA%BF%E8%BE%BE%E6%A0%87-post148442.html",
+     "title": "越南經濟創造系列紀錄 助力增長衝線達標",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E6%96%B0%E9%97%BB%E5%AA%92%E4%BD%93%E5%9C%A8%E4%B8%BB%E6%B5%81%E6%9D%83%E5%A8%81%E4%BF%A1%E6%81%AF%E4%BC%A0%E6%92%AD%E4%B8%AD%E7%BB%A7%E7%BB%AD%E5%8F%91%E6%8C%A5%E4%B8%BB%E5%8A%9B%E4%BD%9C%E7%94%A8-post148449.html",
+     "title": "新聞媒體在主流權威信息傳播中繼續發揮主力作用",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E4%B8%80%E4%B8%AA%E6%9C%885%E5%AE%B6%E9%93%B6%E8%A1%8C%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%8D%B0%E5%BA%A6%E5%BC%BA%E5%88%B6%E8%A6%81%E6%B1%82%E5%90%84%E9%93%B6%E8%A1%8C%E6%A8%A1%E6%8B%9F20%E5%A4%9A%E7%A7%8D%E6%94%BB%E5%87%BB%E5%92%8C%E6%AC%BA%E8%AF%88%E5%9C%BA%E6%99%AF-post148452.html",
+     "title": "一個月5家銀行遭網絡攻擊，印度強制要求各銀行模擬20多種攻擊和欺詐場景",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%80%BE70%E5%B7%B4%E5%A3%AB%E4%BD%BF%E7%94%A8%E6%B8%85%E6%B4%81%E8%83%BD%E6%BA%90-post148448.html",
+     "title": "胡志明市逾70%巴士使用清潔能源",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%9C%B0%E9%93%812027%E5%B9%B4%E5%85%83%E6%97%A6%E5%85%8D%E8%B4%B9%E4%B9%98%E8%BD%A6-post148441.html",
+     "title": "胡志明市地鐵2027年元旦免費乘車",
      "date": null,
      "cat": "",
      "hot": false,
@@ -142,54 +190,6 @@
     {
      "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E6%8A%95%E8%B5%84%E9%80%BE1%E4%B8%876000%E4%BA%BF%E5%85%83%E5%8D%87%E7%BA%A7%E6%94%B9%E9%80%A04%E4%B8%AA%E5%9E%83%E5%9C%BE%E4%B8%AD%E8%BD%AC%E7%AB%99-post148425.html",
      "title": "胡志明市投資逾1萬6000億元升級改造4個垃圾中轉站",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E6%8F%90%E5%8D%87%E6%9C%A5%E9%A5%BC%E4%BC%A0%E7%BB%9F%E5%88%B6%E4%BD%9C%E6%8A%80%E8%89%BA%E5%9B%BD%E5%AE%B6%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%E4%BB%B7%E5%80%BC-post148424.html",
-     "title": "提升朥餅傳統制作技藝國家非物質文化遺產價值",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%90%A5%E6%95%913%E5%90%8D%E5%9C%A8%E6%9E%97%E5%90%8C%E7%9C%81%E6%B5%B7%E5%9F%9F%E9%81%87%E9%99%A9%E8%88%B9%E5%91%98-post148423.html",
-     "title": "營救3名在林同省海域遇險船員",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/2026%E5%B9%B4%E8%B6%8A%E5%8D%97%E9%87%91%E6%98%9F%E5%A5%96%E5%8D%81%E5%BC%BA%E4%BC%81%E4%B8%9A%E5%90%8D%E5%8D%95%E5%87%BA%E7%82%89-post148422.html",
-     "title": "2026年“越南金星獎”十強企業名單出爐",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E9%80%BE300%E5%B7%A5%E4%BC%9A%E4%BC%9A%E5%91%98%E5%9C%A8%E9%BB%8E%E6%B0%8F%E8%8E%B2%E5%85%AC%E5%9B%AD%E7%82%B9%E7%83%9B%E7%BC%85%E6%80%80%E8%8B%B1%E7%83%88-post148421.html",
-     "title": "逾300工會會員在黎氏蓮公園點燭緬懷英烈",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E4%B8%BA%E7%A9%B7%E4%BA%BA%E7%AD%B9%E6%AC%BE%E6%AC%A2%E5%BA%A6%E6%98%A5%E8%8A%82-post148419.html",
-     "title": "為窮人籌款歡度春節",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E4%BA%BA%E5%A7%94%E4%BC%9A%E4%B8%BB%E5%B8%AD%E9%BB%8E%E5%9B%BD%E5%B3%B0%E7%BC%96%E5%88%B6%E5%88%86%E9%85%8D%E8%A6%81%E8%B4%B4%E8%BF%91%E5%AE%9E%E9%99%85%E4%B8%8D%E6%90%9E%E4%B8%80%E5%88%80%E5%88%87-post148405.html",
-     "title": "胡志明市人委會主席黎國峰：編制分配要貼近實際，不搞一刀切",
      "date": null,
      "cat": "",
      "hot": false,
@@ -212,32 +212,32 @@
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E6%89%93%E9%80%9A%E5%85%A8%E6%B8%A0%E9%81%93%E8%B4%AD%E7%89%A9%E7%BD%91%E7%BB%9C-%E7%A7%AF%E6%9E%81%E8%BF%8E%E6%8E%A5%E6%98%A5%E8%8A%82%E6%B6%88%E8%B4%B9%E7%83%AD%E6%BD%AE-post148379.html",
-     "title": "胡志明市打通全渠道購物網絡 積極迎接春節消費熱潮",
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E9%87%8D%E8%A7%86%E5%8F%91%E5%B1%95%E7%BB%BF%E5%8C%96%E7%8E%AF%E5%A2%83%E5%92%8C%E7%8E%AF%E4%BF%9D-post148444.html",
+     "title": "胡志明市重視發展綠化環境和環保",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E7%8E%AF%E5%B8%82%E4%B8%89%E8%B7%AF17%E5%85%AC%E9%87%8C%E4%B8%BB%E7%BA%BF%E9%80%9A%E8%BD%A6-%E7%BC%93%E8%A7%A3%E5%B8%82%E5%8C%BA%E4%BA%A4%E9%80%9A%E6%8B%A5%E5%A0%B5-post148371.html",
-     "title": "胡志明市環市三路17公里主線通車 緩解市區交通擁堵",
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E6%8D%A3%E6%AF%81%E5%88%B6%E5%94%AE54%E5%90%A8%E5%81%87%E7%89%9B%E8%82%89%E7%AA%9D%E7%82%B9-post148443.html",
+     "title": "胡志明市搗毀製售54噸假牛肉窩點",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%8D%8E%E4%BA%BA%E4%BD%9B%E6%95%99%E6%89%A7%E5%A7%94%E4%B8%BE%E8%A1%8C%E6%96%B0%E4%B8%80%E5%B1%8A%E4%BB%BB%E6%9C%9F%E5%B0%B1%E8%81%8C%E4%BB%AA%E5%BC%8F-post148364.html",
-     "title": "胡志明市華人佛教執委舉行新一屆任期就職儀式",
+     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E8%80%81%E5%8A%A0%E5%BC%BA%E5%AE%A3%E4%BC%A0%E5%8D%8F%E4%BD%9C-%E8%BF%8E%E6%8E%A52027%E5%B9%B4%E5%9B%A2%E7%BB%93%E5%8F%8B%E5%A5%BD%E5%B9%B4-post148436.html",
+     "title": "越老加強宣傳協作 迎接2027年團結友好年",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E5%8C%97%E9%83%A8%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E8%B7%8C%E7%A0%B410%E6%91%84%E6%B0%8F%E5%BA%A6-%E5%8D%97%E9%83%A8%E5%A4%A9%E6%B0%94%E8%BD%AC%E4%B8%BA%E5%B9%B2%E7%83%AD-post148366.html",
-     "title": "北部多地氣溫跌破10攝氏度 南部天氣轉為乾熱",
+     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E9%A6%96%E6%AC%A1%E6%8E%A8%E5%87%BA%E4%BC%81%E4%B8%9A%E5%87%AD%E5%80%9F%E4%B8%93%E5%88%A9%E8%8E%B7%E5%BE%97%E8%B4%B7%E6%AC%BE%E7%9A%84%E8%9E%8D%E8%B5%84%E6%A8%A1%E5%BC%8F-post148433.html",
+     "title": "越南首次推出企業憑藉專利獲得貸款的融資模式",
      "date": null,
      "cat": "",
      "hot": false,
@@ -246,27 +246,75 @@
    ]
   },
   "vn2": {
-   "at": "2026-12-30T06:11:39.520Z",
+   "at": "2026-12-30T17:39:34.704Z",
    "list": [
     {
-     "url": "https://zh.vietnamplus.vn/article-post272607.vnp",
-     "title": "越南與美國簽署聯合聲明 宣佈結束對等貿易協定談判",
+     "url": "https://zh.vietnamplus.vn/article-post273288.vnp",
+     "title": "稅務與出入境數據實現互聯互通：逾25萬例暫緩出境措施獲解除",
      "date": null,
      "cat": "",
-     "hot": true,
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273295.vnp",
+     "title": "2027年元旦假期冷空氣來襲 越南北部天氣轉冷",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273170.vnp",
+     "title": "河內將舉辦多項特色文化藝術活動 迎接2027新年",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273252.vnp",
+     "title": "胡志明市向消費者供應價值逾10萬億越盾的春節平價商品",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273275.vnp",
+     "title": "春節期間越南鐵路為“空駛車廂”推出最高達80%的降價優惠",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273218.vnp",
+     "title": "國際遊客助力越南新年旅遊旺季",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273214.vnp",
+     "title": "2027年春節越航增開200班航班 恢復胡志明市—奠邊航線",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273264.vnp",
+     "title": "山羅省完成邊境鄉學校建設項目",
+     "date": null,
+     "cat": "",
+     "hot": false,
      "source": "越通社（華文）"
     },
     {
      "url": "https://zh.vietnamplus.vn/article-post272896.vnp",
      "title": "河內近7.6萬億越盾人工智能技術綜合體動工建設",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post272415.vnp",
-     "title": "越南2026年國際防務展首次公開展示多款新型武器裝備",
      "date": null,
      "cat": "",
      "hot": true,
@@ -305,14 +353,6 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273185.vnp",
-     "title": "越南政府總理黎明興與中國國務院總理李強舉行會談",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "越通社（華文）"
-    },
-    {
      "url": "https://zh.vietnamplus.vn/article-post273052.vnp",
      "title": "得樂省再現嘉萊族成人禮",
      "date": null,
@@ -321,104 +361,32 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273237.vnp",
-     "title": "戴德梁行：越南到2030年數據中心容量有望增長近2.7倍",
+     "url": "https://zh.vietnamplus.vn/article-post273281.vnp",
+     "title": "越南首次推出企業憑藉專利獲得貸款的融資模式",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273258.vnp",
-     "title": "澳大利亞承諾在2027 APEC年與越南開展高層交往合作",
+     "url": "https://zh.vietnamplus.vn/article-post273284.vnp",
+     "title": "峴港GRDP增長11.29% 吸引外資超11億美元",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273256.vnp",
-     "title": "越南呼籲立即停止針對古巴的軍事襲擊，重申與古巴人民團結",
+     "url": "https://zh.vietnamplus.vn/article-post273305.vnp",
+     "title": "書記處常務書記陳錦秀：力爭2027年經濟增長超過10%",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273265.vnp",
-     "title": "2026年“越南金星獎”十強企業名單出爐",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273218.vnp",
-     "title": "國際遊客助力越南新年旅遊旺季",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273249.vnp",
-     "title": "政府常務副總理范家足：保護誠信經營的企業 為經濟增長注入動力",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273263.vnp",
-     "title": "為越南出口注入新動力",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273260.vnp",
-     "title": "越南經濟創造系列紀錄 助力增長衝線達標",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273272.vnp",
-     "title": "提升綠豆榴槤餅傳統制作技藝國家非物質文化遺產價值",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273269.vnp",
-     "title": "越南華閭古都魅力吸引法國遊客",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273264.vnp",
-     "title": "山羅省完成邊境鄉學校建設項目",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273270.vnp",
-     "title": "諒山省口岸經濟進出口額逾1320億美元，增長40%",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273268.vnp",
-     "title": "推動農業實現突破性發展",
+     "url": "https://zh.vietnamplus.vn/article-post273301.vnp",
+     "title": "菲律賓重申高度重視對越關係",
      "date": null,
      "cat": "",
      "hot": false,
@@ -441,14 +409,6 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273266.vnp",
-     "title": "越南始終與古巴人民團結、並肩同行",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
      "url": "https://zh.vietnamplus.vn/article-post273043.vnp",
      "title": "一週要聞: 越南各地喜迎2026年聖誕",
      "date": null,
@@ -465,25 +425,65 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273267.vnp",
-     "title": "推介山區特色產品 促進宣光省經濟發展",
+     "url": "https://zh.vietnamplus.vn/article-post273294.vnp",
+     "title": "澳大利亞駐越南大使吉莉安·伯德：澳方承諾全力支持越南舉辦2027APEC年會議",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273259.vnp",
-     "title": "越南與朝鮮推動合作朝著務實方向邁進",
+     "url": "https://zh.vietnamplus.vn/article-post273293.vnp",
+     "title": "越共中央檢查委員會對同奈省和南方糧食總公司兩名前幹部作出黨紀處分",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273257.vnp",
-     "title": "☀️ 越通社早安咖啡（2026.12.30）",
+     "url": "https://zh.vietnamplus.vn/article-post273287.vnp",
+     "title": "☕️ 越通社新聞下午茶（2026.12.30）",
      "date": "2026-12-30",
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273286.vnp",
+     "title": "越老加強宣傳協作 迎接2027年團結友好年",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273119.vnp",
+     "title": "河內將在還劍湖步行街舉辦2027年跨年倒計時活動",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273117.vnp",
+     "title": "河內2027年節假日期間公交和地鐵將免費開放",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273276.vnp",
+     "title": "優秀黨支部書記：在基層點燃民心之燈的人",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273268.vnp",
+     "title": "推動農業實現突破性發展",
+     "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
@@ -491,85 +491,68 @@
    ]
   },
   "ph": {
-   "at": "2026-12-30T06:11:39.520Z",
+   "at": "2026-12-30T17:39:34.704Z",
    "list": [
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210688.shtml",
-     "title": "美國空襲古巴 菲籲保持克制",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210734.shtml",
+     "title": "勞工部將檢查未支付13薪僱主",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210687.shtml",
-     "title": "移工部：在古巴菲人安全",
-     "date": "2026-12-29",
-     "cat": "fgyw",
-     "hot": false,
-     "source": "菲律賓商報",
-     "migrant": true
-    },
-    {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210686.shtml",
-     "title": "議員譴責美國空襲古巴 挑戰小馬科斯總統表態",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210738.shtml",
+     "title": "小馬科斯公開露面破中風傳言 出席黎剎紀念日呼籲守護自由",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210685.shtml",
-     "title": "蒙·吳：杜特地回國才談和解",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210737.shtml",
+     "title": "莎拉透露與父親團聚細節",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210684.shtml",
-     "title": "勞工部介入制止亞航裁員 全力避免12月31日罷工",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210736.shtml",
+     "title": "聖嬰現象已影響逾百萬人 146個地區進入災難狀態",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210683.shtml",
-     "title": "冒菲籍經營五金店 移民局拘一中國人",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210735.shtml",
+     "title": "伊斯沓拉就廉政法庭 駁回保釋申請提上訴",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210681.shtml",
-     "title": "中國智庫指菲漁民收集情報 菲海警發言人塔列拉斥造謠",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210733.shtml",
+     "title": "小馬稱已兌現競選承諾 2027年仍然有更多工作",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210680.shtml",
-     "title": "89%菲人懷抱希望迎接新年",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210732.shtml",
+     "title": "黎利馬斥「間諜漁民」指控 稱真正內鬼就在菲律濱內部",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210678.shtml",
-     "title": "土改部長：小馬「比牛還壯」",
-     "date": "2026-12-29",
-     "cat": "fgyw",
-     "hot": false,
-     "source": "菲律賓商報"
-    },
-    {
-     "url": "https://www.shangbao.com.ph/fgyw/2026/12-29/210677.shtml",
-     "title": "香港命案牽出郭華萍商業關係 公司創辦人涉克拉克電詐園區",
-     "date": "2026-12-29",
+     "url": "https://www.shangbao.com.ph/fgyw/2026/12-30/210730.shtml",
+     "title": "逾300萬家庭未尋求治療 26.7萬戶稱面臨經濟困難",
+     "date": "2026-12-30",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
@@ -577,40 +560,8 @@
    ]
   },
   "th": {
-   "at": "2026-12-30T06:11:39.520Z",
+   "at": "2026-12-30T17:39:34.704Z",
    "list": [
-    {
-     "url": "https://thaichinesenews.com/politics/42452/",
-     "title": "西哈薩：泰柬關係仍未正常",
-     "date": "2026-12-30",
-     "cat": "politics",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "url": "https://thaichinesenews.com/politics/42424/",
-     "title": "阿努庭主持今年末次內閣會議",
-     "date": "2026-12-29",
-     "cat": "politics",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "url": "https://thaichinesenews.com/politics/42374/",
-     "title": "最高法受理串通選舉案 25名參議員停職",
-     "date": "2026-12-29",
-     "cat": "politics",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "url": "https://thaichinesenews.com/politics/42454/",
-     "title": "萬諾：南部邊境和談成功近在眼前",
-     "date": "2026-12-30",
-     "cat": "politics",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
     {
      "url": "https://thaichinesenews.com/society/42466/",
      "title": "五座機場新年期間免費停車",
@@ -628,9 +579,41 @@
      "source": "TCN 泰國新聞"
     },
     {
-     "url": "https://thaichinesenews.com/society/42389/",
-     "title": "金山寺開放金塔黃金馬賽克供奉",
-     "date": "2026-12-29",
+     "url": "https://thaichinesenews.com/society/42484/",
+     "title": "鼓勵還貸 儲蓄銀行新年推降息",
+     "date": "2026-12-30",
+     "cat": "society",
+     "hot": false,
+     "source": "TCN 泰國新聞"
+    },
+    {
+     "url": "https://thaichinesenews.com/finance/42497/",
+     "title": "網購進口稅明年起全額徵收",
+     "date": "2026-12-30",
+     "cat": "finance",
+     "hot": false,
+     "source": "TCN 泰國新聞"
+    },
+    {
+     "url": "https://thaichinesenews.com/society/42498/",
+     "title": "民眾消費砍旅遊不砍咖啡",
+     "date": "2026-12-30",
+     "cat": "society",
+     "hot": false,
+     "source": "TCN 泰國新聞"
+    },
+    {
+     "url": "https://thaichinesenews.com/society/42503/",
+     "title": "曼谷明年新設600個共用單車站",
+     "date": "2026-12-30",
+     "cat": "society",
+     "hot": false,
+     "source": "TCN 泰國新聞"
+    },
+    {
+     "url": "https://thaichinesenews.com/society/42482/",
+     "title": "伊森年度人物民調：阿努庭居政治人物榜首",
+     "date": "2026-12-30",
      "cat": "society",
      "hot": false,
      "source": "TCN 泰國新聞"
@@ -660,99 +643,34 @@
      "source": "TCN 泰國新聞"
     },
     {
-     "url": "https://thaichinesenews.com/society/42469/",
-     "title": "237萬外籍勞工工作許可續期2029",
-     "date": "2026-12-30",
-     "cat": "society",
-     "hot": false,
-     "source": "TCN 泰國新聞",
-     "migrant": true
-    },
-    {
-     "url": "https://thaichinesenews.com/society/42450/",
-     "title": "日本短期商務簽證免簽延長一年",
-     "date": "2026-12-30",
-     "cat": "society",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "url": "https://thaichinesenews.com/finance/42451/",
-     "title": "券商看好MOSHI第四季表現",
+     "url": "https://thaichinesenews.com/finance/42481/",
+     "title": "BAM聯手Krungthai設資管公司",
      "date": "2026-12-30",
      "cat": "finance",
      "hot": false,
      "source": "TCN 泰國新聞"
     },
     {
-     "url": "https://thaichinesenews.com/finance/42387/",
-     "title": "EXIM BANK：2027出口看增10%",
-     "date": "2026-12-29",
+     "url": "https://thaichinesenews.com/finance/42485/",
+     "title": "零食市場規模年增2%",
+     "date": "2026-12-30",
      "cat": "finance",
      "hot": false,
      "source": "TCN 泰國新聞"
     },
     {
-     "url": "https://thaichinesenews.com/finance/42446/",
-     "title": "曼谷房市低迷 2026年新項目下降68.5%",
-     "date": "2026-12-29",
-     "cat": "finance",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "url": "https://thaichinesenews.com/finance/42441/",
-     "title": "大馬遊客湧入合艾 估帶動10億銖消費",
-     "date": "2026-12-29",
-     "cat": "finance",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "url": "https://thaichinesenews.com/finance/42438/",
-     "title": "數位化服務 商業部新法明年生效",
-     "date": "2026-12-29",
-     "cat": "finance",
+     "url": "https://thaichinesenews.com/politics/42483/",
+     "title": "泰國不設羅興亞人永久定居點",
+     "date": "2026-12-30",
+     "cat": "politics",
      "hot": false,
      "source": "TCN 泰國新聞"
     }
    ]
   },
   "id": {
-   "at": "2026-12-30T06:11:39.520Z",
+   "at": "2026-12-30T17:39:34.704Z",
    "list": [
-    {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/politics-1798552127",
-     "title": "政府正式成立遴選委員會 負責遴選KPU和Bawaslu候選成員",
-     "date": "2026-12-29",
-     "cat": "politics",
-     "hot": false,
-     "source": "印尼商報"
-    },
-    {
-     "url": "https://shangbaoindonesia.com/read/2026/12/28/politics-1798466914",
-     "title": "西爪哇省長宣佈 多項戰略性基礎設施項目取得進展",
-     "date": "2026-12-28",
-     "cat": "politics",
-     "hot": false,
-     "source": "印尼商報"
-    },
-    {
-     "url": "https://shangbaoindonesia.com/read/2026/12/28/politics-1798464706",
-     "title": "副總統阿姆蘭計劃 在巴布亞建設10座西米加工廠",
-     "date": "2026-12-28",
-     "cat": "politics",
-     "hot": false,
-     "source": "印尼商報"
-    },
-    {
-     "url": "https://shangbaoindonesia.com/read/2026/12/28/hukum-1798453153",
-     "title": "印尼林區整治專責小組召開年終評估會議 正式敲定2027年整治優化戰略",
-     "date": "2026-12-28",
-     "cat": "hukum",
-     "hot": false,
-     "source": "印尼商報"
-    },
     {
      "url": "https://shangbaoindonesia.com/read/2026/12/29/society-1798551821",
      "title": "BPJS 健康保險將從明年1月起 在四個地區試行無需分級轉診制度",
@@ -778,50 +696,50 @@
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/28/society-1798465904",
-     "title": "塞梅魯火山再次噴發 噴發高度達1公里",
+     "url": "https://shangbaoindonesia.com/read/2026/12/28/metropolitan-1798466216",
+     "title": "雅加達公共交通整合票價 可減輕中產階級支出費用",
      "date": "2026-12-28",
-     "cat": "society",
+     "cat": "metropolitan",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/30/economy-1798593841",
-     "title": "今日Antam金價再度下跌 1克價格241萬4000盾",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/economy-1798638850",
+     "title": "印尼—歐盟經貿協定1月1日起臨時適用 歐盟逾九成稅目首日對印尼商品實行零關稅",
      "date": "2026-12-30",
      "cat": "economy",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/economy-1798553187",
-     "title": "特定礦企向政府繳款 未達資源總收益的60%須補足差額",
-     "date": "2026-12-29",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/economy-1798638024",
+     "title": "印尼1月5日起 對進口聚乙烯篷布加徵保障措施稅",
+     "date": "2026-12-30",
      "cat": "economy",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/economy-1798553080",
-     "title": "印尼中等收入群體房貸補貼 擬覆蓋收入不固定者",
-     "date": "2026-12-29",
-     "cat": "economy",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/financial-1798619145",
+     "title": "印尼政府與央行加強政策協作 穩定盾幣匯率並維護民眾購買力",
+     "date": "2026-12-30",
+     "cat": "financial",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/economy-1798552991",
-     "title": "國油公佈蘇拉威西海域 兩項三維地震勘探時間表",
-     "date": "2026-12-29",
-     "cat": "economy",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/society-1798640980",
+     "title": "鄉村與貧困地區發展部部署數萬名 鄉村助理擔任社會保障代理人",
+     "date": "2026-12-30",
+     "cat": "society",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/economy-1798552910",
-     "title": "達南塔拉監事會原則上 同意2027年度工作計劃和預算",
-     "date": "2026-12-29",
-     "cat": "economy",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/metropolitan-1798640160",
+     "title": "雅加達大都會警局 部署3357名安保人員確保跨年夜安全",
+     "date": "2026-12-30",
+     "cat": "metropolitan",
      "hot": false,
      "source": "印尼商報"
     },
@@ -834,26 +752,42 @@
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/28/metropolitan-1798466216",
-     "title": "雅加達公共交通整合票價 可減輕中產階級支出費用",
+     "url": "https://shangbaoindonesia.com/read/2026/12/28/hukum-1798453153",
+     "title": "印尼林區整治專責小組召開年終評估會議 正式敲定2027年整治優化戰略",
      "date": "2026-12-28",
-     "cat": "metropolitan",
+     "cat": "hukum",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/30/financial-1798604649",
-     "title": "盾幣週三早盤跌至18476盾",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/economy-1798641074",
+     "title": "KKP向阿加姆縣353名養魚戶 提供6,558,900尾魚苗",
      "date": "2026-12-30",
-     "cat": "financial",
+     "cat": "economy",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/30/financial-1798604465",
-     "title": "IHSG週三早盤下跌0.10%，報5115.28點",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/economy-1798638098",
+     "title": "印尼1月1日起 在全國整治貨車超限超載",
      "date": "2026-12-30",
-     "cat": "financial",
+     "cat": "economy",
+     "hot": false,
+     "source": "印尼商報"
+    },
+    {
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/economy-1798637825",
+     "title": "印尼零售協會稱 現代零售門店平價食糖貨源有限",
+     "date": "2026-12-30",
+     "cat": "economy",
+     "hot": false,
+     "source": "印尼商報"
+    },
+    {
+     "url": "https://shangbaoindonesia.com/read/2026/12/28/politics-1798466914",
+     "title": "西爪哇省長宣佈 多項戰略性基礎設施項目取得進展",
+     "date": "2026-12-28",
+     "cat": "politics",
      "hot": false,
      "source": "印尼商報"
     },
@@ -890,25 +824,33 @@
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/financial-1798550706",
-     "title": "為了應對新興技術風險 OJK加強金融業網絡安全防範",
-     "date": "2026-12-29",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/financial-1798630456",
+     "title": "印尼股指週三收漲",
+     "date": "2026-12-30",
      "cat": "financial",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/financial-1798550653",
-     "title": "政府沒收資產可轉為國企資本金",
-     "date": "2026-12-29",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/financial-1798624954",
+     "title": "印尼資本市場誠信改革計劃完成率86% 正式部署2027年四大改革深化方向",
+     "date": "2026-12-30",
      "cat": "financial",
      "hot": false,
      "source": "印尼商報"
     },
     {
-     "url": "https://shangbaoindonesia.com/read/2026/12/29/financial-1798550591",
-     "title": "企業基本面將成為2027年股市投資關鍵",
-     "date": "2026-12-29",
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/financial-1798624089",
+     "title": "企業年末外匯需求增加 盾幣週二收跌至18489盾",
+     "date": "2026-12-30",
+     "cat": "financial",
+     "hot": false,
+     "source": "印尼商報"
+    },
+    {
+     "url": "https://shangbaoindonesia.com/read/2026/12/30/financial-1798623448",
+     "title": "冰淇淋行業競爭 促使Aice開發產品並擴大分銷渠道",
+     "date": "2026-12-30",
      "cat": "financial",
      "hot": false,
      "source": "印尼商報"
