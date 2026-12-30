@@ -1,67 +1,60 @@
 {
- "startedAt": "2026-12-30T02:47:13.776Z",
- "finishedAt": "2026-12-30T02:47:54.076Z",
+ "startedAt": "2026-12-30T15:40:22.394Z",
+ "finishedAt": "2026-12-30T15:41:24.213Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
    "ok": true,
-   "newItems": [
-    "LINE@移點通-【遭遇家庭暴力，家防中心能幫什麼忙？】-多國語言版－中文版",
-    "LINE@移點通-【遭遇家庭暴力，家防中心能幫什麼忙？】-多國語言版－印尼文版",
-    "LINE@移點通-【遭遇家庭暴力，家防中心能幫什麼忙？】-多國語言版－泰文版",
-    "LINE@移點通-【遭遇家庭暴力，家防中心能幫什麼忙？】-多國語言版－英文版",
-    "LINE@移點通-【遭遇家庭暴力，家防中心能幫什麼忙？】-多國語言版－越南文版",
-    "LINE@移點通-【遭遇家庭暴力，家防中心能幫什麼忙？】-多國語言版"
-   ],
+   "newItems": [],
    "errors": [],
    "listedDetails": 15,
-   "fetchedDetails": 1,
-   "newCount": 6
+   "fetchedDetails": 0,
+   "newCount": 0
   },
   {
    "id": "motc-168-vi",
    "name": "168交通安全入口網－越南文文宣",
    "agency": "交通部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 12,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
    "id": "motc-168-id",
    "name": "168交通安全入口網－印尼文文宣",
    "agency": "交通部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 12,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
    "id": "motc-168-th",
    "name": "168交通安全入口網－泰文文宣",
    "agency": "交通部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 12,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
    "id": "motc-168-en",
    "name": "168交通安全入口網－英文文宣",
    "agency": "交通部",
-   "ok": true,
+   "ok": false,
    "newItems": [],
-   "errors": [],
-   "listedDetails": 12,
-   "fetchedDetails": 0,
+   "errors": [
+    "列表頁讀取失敗：fetch failed (ETIMEDOUT)"
+   ],
    "newCount": 0
   },
   {
@@ -93,7 +86,7 @@
    "ok": true,
    "newItems": [],
    "errors": [],
-   "listedDetails": 0,
+   "listedDetails": 325,
    "fetchedDetails": 0,
    "newCount": 0
   }
