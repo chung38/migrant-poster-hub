@@ -219,6 +219,11 @@ const RULES = {
     return errs;
   },
 
+  'titles-zh.json'(j) {
+    if (!isObj(j.titles)) return ['titles 不是物件'];
+    return Object.entries(j.titles).filter(([k, v]) => typeof v !== 'string' || !v.trim()).map(([k]) => `「${k}」的中文標題是空的或不是文字`);
+  },
+
   'categories.json'(j) {
     const errs = [];
     if (!isArr(j.categories) || !j.categories.length) return ['categories 不是陣列或是空的'];

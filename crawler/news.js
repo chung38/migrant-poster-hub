@@ -9,6 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { fetch } from 'undici';
+import { newsSkipReason } from './news-filter.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'docs', 'news.json');
@@ -105,7 +106,7 @@ async function fetchQuery(q) {
 }
 
 const RELEVANT = /移工|外籍|外勞|看護工|外國人|跨國勞動|勞動部|移民署|印尼籍|越南籍|越籍|泰籍|菲籍|菲律賓籍/;
-const BAD_SOURCES = /^(Facebook|YouTube|Instagram|X|Threads|PTT)$/i;
+// 不收的媒體、政治口水、同類產品廣告：規則在 crawler/news-filter.js
 
 async function main() {
   const all = [];
@@ -129,7 +130,7 @@ async function main() {
   const fresh = all
     .map((x) => ({ ...x, title: coreTitle(x.title, x.source) }))
     .filter((x) => x.title && x.link && (FROM_RAW || new Date(x.pubDate).getTime() >= since))
-    .filter((x) => RELEVANT.test(x.title) && !BAD_SOURCES.test(x.source))
+    .filter((x) => RELEVANT.test(x.title) && !newsSkipReason(x))
     .filter((x) => !seenLink.has(x.link) && seenLink.add(x.link));
   buildIdf(fresh.map((x) => grams(x.title)));
 

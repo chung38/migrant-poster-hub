@@ -1,0 +1,20 @@
+{
+  "_說明": "只有外文標題的文宣（目前是交通部 168 交通安全入口網的越、印、泰、英文版），網站卡片改用這裡的中文標題。左邊是英文標題（要和網站上的一模一樣），右邊是要顯示的中文。沒列在這裡的維持原文標題；新文宣出現英文標題時，照格式加一行即可，下一次每日排程就會生效。",
+  "titles": {
+    "Riding while distracted could earn you a ticket": "騎車分心，小心吃罰單",
+    "Attention, motorcycle riders Carrying an extra passenger is dangerous and against the law": "機車騎士注意：超載載人危險又違法",
+    "Riding a bicycle under the influence is still drunk driving": "酒後騎腳踏車也算酒駕",
+    "Who goes first at this intersection?": "這個路口誰先走？",
+    "Valid License Required for Safe Riding": "有駕照才能安全騎車",
+    "Do You Ride a Mini Electric Two-wheel Vehicle?": "你騎微型電動二輪車嗎？",
+    "Hook turn": "機車兩段式左轉",
+    "Keep your distance to stay safe on the road": "保持安全距離，行車才安全",
+    "Want to get home safely? Don't run a red light": "想平安回家？不要闖紅燈",
+    "Say NO to Drunk Driving": "拒絕酒駕",
+    "Stop at intersections, let pedestrians pass first": "路口停車，讓行人先走",
+    "Beware of blind spots, stay clear of large vehicles": "小心視線死角，遠離大型車",
+    "Do NOT cross double yellow lines": "不可跨越雙黃線",
+    "Only cross the road at crosswalks!": "過馬路請走斑馬線",
+    "Mini Electric Two-Wheeler: Ready to Ride with 3 Easy Steps!": "微型電動二輪車：三步驟合法上路"
+  }
+}

@@ -6,6 +6,8 @@
 //   2. 只取當地新聞：排除娛樂、體育、國際、中國新聞等分類，以及訃告、社團活動
 //   3. 不重複：同一事件的多篇報導（例如領導人出訪系列）只留一則；各國之間也不重複；同一分類最多 2 則
 //   4. 簡體一律轉繁體（opencc-js）；標題提到移工的會標「移工」
+//   6. 雇主和移工用得到的（移工、匯款、簽證、物價、節慶、天災…）排最前面；外交、高層會議、軍事、個股財經不放
+//      （規則在 crawler/news-filter.js）。某國當天都是這類新聞時，那一國就不放頭條
 //   5. 遵守各網站 robots.txt；某站抓不到時沿用上次結果，主要報紙不足時用同國第二家補
 //
 // 用法：node crawler/sea-news.js            一般執行
@@ -17,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { fetch, Agent } from 'undici';
 import * as OpenCC from 'opencc-js';
+import { seaScore } from './news-filter.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'docs', 'sea-news.json');
@@ -32,20 +35,21 @@ const UA = 'Mozilla/5.0 (compatible; MigrantPosterHub/1.0; +https://chung38.gith
 
 // ---------- 各國媒體設定（要增減媒體改這裡；group 相同的是同一國的備用報紙） ----------
 const SOURCES = [
-  { id: 'vn', country: '越南', flag: '🇻🇳', name: '西貢解放日報（華文版）', home: 'https://cn.sggp.org.vn/',
+  // simplified：網站本身是簡體字（標題已轉繁體，點進去才是簡體），網頁上會註明
+  { id: 'vn', country: '越南', flag: '🇻🇳', name: '西貢解放日報（華文版）', home: 'https://cn.sggp.org.vn/', simplified: true,
     pages: ['https://cn.sggp.org.vn/'] },
-  { id: 'vn2', group: 'vn', country: '越南', flag: '🇻🇳', name: '越通社（華文）', home: 'https://zh.vietnamplus.vn/',
+  { id: 'vn2', group: 'vn', country: '越南', flag: '🇻🇳', name: '越通社（華文）', home: 'https://zh.vietnamplus.vn/', simplified: true,
     pages: ['https://zh.vietnamplus.vn/'] },
   { id: 'ph', country: '菲律賓', flag: '🇵🇭', name: '菲律賓商報', home: 'https://www.shangbao.com.ph/',
     pages: ['https://www.shangbao.com.ph/m/more/fgyw.html'] },   // 菲國要聞
   { id: 'th', country: '泰國', flag: '🇹🇭', name: 'TCN 泰國新聞', home: 'https://thaichinesenews.com/',
     pages: ['https://thaichinesenews.com/'],
-    prefer: ['politics', 'society', 'finance'],   // 分類優先順序（網址裡的分類）
+    prefer: ['society', 'finance', 'politics'],   // 分類優先順序（網址裡的分類）
     article: /^https?:\/\/thaichinesenews\.com\/[a-z_]+\/\d+\/?$/,
     wordpress: 'https://thaichinesenews.com' },
   { id: 'id', country: '印尼', flag: '🇮🇩', name: '印尼商報', home: 'https://shangbaoindonesia.com/',
     pages: ['https://shangbaoindonesia.com/'],
-    prefer: ['politics', 'hukum', 'society', 'kesra', 'economy', 'metropolitan'],
+    prefer: ['society', 'kesra', 'metropolitan', 'hukum', 'economy', 'politics'],
     useHot: false,   // 首頁的排行區塊是個股財經快訊，不當頭條
     article: /^https?:\/\/(?:www\.)?shangbaoindonesia\.com\/read\/\d{4}\/\d{2}\/\d{2}\/[a-z0-9-]+-\d+/ },
 ];
@@ -178,6 +182,7 @@ function headSkip(title, cat, date) {
   if (SKIP_TITLE.test(title)) return '非新聞';
   if (cat && SKIP_CATEGORY.test(cat)) return '非當地';
   if (date && ageDays(date) > HEAD_DAYS) return '過舊';
+  if (!seaScore(title)) return '政治財經';
   return '';
 }
 
@@ -204,8 +209,8 @@ async function crawlSource(src) {
   // 排序：設定的分類優先順序 → 熱門區塊 → 頁面順序（＝網站編輯排的頭條）
   const useHot = src.useHot !== false;
   const pref = (x) => { const i = (src.prefer || []).findIndex((c) => x.cat.startsWith(c)); return i < 0 ? 99 : i; };
-  const ok = cands.filter((x) => !x.why).map((x) => ({ ...x, hot: useHot && x.hot }))
-    .sort((a, b) => (pref(a) - pref(b)) || (b.hot - a.hot) || (a.order - b.order));
+  const ok = cands.filter((x) => !x.why).map((x) => ({ ...x, hot: useHot && x.hot, score: seaScore(x.title) }))
+    .sort((a, b) => (b.score - a.score) || (pref(a) - pref(b)) || (b.hot - a.hot) || (a.order - b.order));
   if (DEBUG) {
     await fs.mkdir(DEBUG_DIR, { recursive: true });
     await fs.writeFile(path.join(DEBUG_DIR, `sea-${src.id}.json`), JSON.stringify({ log, cands: cands.slice(0, 80).map((x) => `${x.hot ? '🔥' : '  '} ${x.why || 'OK'} ${x.date || '-'} [${x.cat}] ${x.title}`) }, null, 1));
@@ -238,7 +243,7 @@ async function main() {
     catch (e) { res = { list: [], log: [`✘ ${e.message}`], total: 0 }; }
     // 這次沒抓到時沿用上次的（避免網站暫時連不上就空白）
     if (res.list.length) raw.lists[src.id] = { at: new Date(now).toISOString(), list: res.list.slice(0, 30) };
-    const list = raw.lists[src.id]?.list || [];
+    const list = (raw.lists[src.id]?.list || []).filter((x) => seaScore(x.title) > 0);
     const gid = src.group || src.id;
     if (!groups.has(gid)) groups.set(gid, { primary: src, lists: [] });
     groups.get(gid).lists.push(list);
@@ -254,6 +259,8 @@ async function main() {
     for (const list of g.lists) items = [...items, ...pick(list, PER_COUNTRY - items.length, [...taken, ...items])];
     taken.push(...items);
     result.countries.push({ id: gid, country: src.country, flag: src.flag, source: src.name, home: src.home,
+      simplified: src.simplified || undefined,
+      note: items.length ? undefined : '今天沒有和移工、生活相關的頭條',
       items: items.map(({ url, title, date, source, hot, migrant }) => ({ kind: 'headline', url, title, date, source, hot: hot || undefined, migrant })) });
     console.log(`${src.flag} ${src.country} 精選：`);
     for (const x of items) console.log(`    ${x.hot ? '🔥' : '◇'} ${x.date || '----'} ${x.title}【${x.source}】`);

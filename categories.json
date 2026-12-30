@@ -11,22 +11,22 @@
     {
       "name": "交通安全",
       "icon": "🛵",
-      "keywords": ["交通", "道安", "騎乘", "機車", "酒駕", "安全帽", "微型電動二輪車", "電動自行車", "電動輔助自行車", "駕照", "行人", "號誌", "路口", "超載", "禮讓",
+      "keywords": ["交通", "道安", "騎乘", "機車", "酒駕", "安全帽", "微型電動二輪車", "電動自行車", "電動輔助自行車", "駕照", "行人", "號誌", "路口", "超載", "禮讓", "安全帶", "國道", "二次事故", "考照", "電動車", "喝酒", "搭車",
         "giao thông", "xe máy", "mũ bảo hiểm", "bằng lái", "lái xe", "ngã tư", "xe đạp điện",
         "lalu lintas", "sepeda motor", "helm", "pengendara", "persimpangan", "sepeda listrik",
         "จราจร", "รถจักรยานยนต์", "หมวกกันน็อค", "ใบขับขี่", "ทางแยก",
-        "traffic", "road safety", "helmet", "driving", "scooter", "intersection", "pedestrian"]
+        "traffic", "road safety", "helmet", "driving", "scooter", "intersection", "pedestrian", "seat belt", "freeway", "drunk"]
     },
     {
       "name": "防詐騙",
       "icon": "🛡️",
-      "keywords": ["詐騙", "防詐", "反詐", "假仲介", "假投資", "假交友", "人頭帳戶", "165",
+      "keywords": ["詐騙", "防詐", "反詐", "假仲介", "假投資", "假交友", "人頭帳戶", "車手", "165",
         "lừa đảo", "giả mạo", "penipuan", "penipu", "palsu", "ฉ้อโกง", "หลอกลวง", "มิจฉาชีพ", "scam", "fraud"]
     },
     {
       "name": "勞動權益",
       "icon": "⚖️",
-      "keywords": ["1955", "權益", "申訴", "薪資", "工資", "加班", "勞動契約", "轉換雇主", "仲介費", "勞資爭議", "勞保", "勞基法", "休假", "扣押證件", "聘僱",
+      "keywords": ["1955", "權益", "申訴", "薪資", "工資", "加班", "勞動契約", "轉換雇主", "仲介費", "勞資爭議", "勞保", "勞基法", "休假", "扣押證件", "聘僱", "工時", "休息時間", "安心就業",
         "quyền lợi", "khiếu nại", "tiền lương", "hợp đồng lao động", "chuyển chủ",
         "hak pekerja", "hak-hak", "gaji", "pengaduan", "kontrak kerja", "ganti majikan",
         "สิทธิ", "ค่าจ้าง", "ร้องเรียน", "สัญญาจ้าง", "เปลี่ยนนายจ้าง",
@@ -42,7 +42,7 @@
     {
       "name": "衛生防疫",
       "icon": "🩺",
-      "keywords": ["防疫", "傳染病", "疫苗", "結核", "肺結核", "登革熱", "麻疹", "流感", "愛滋", "梅毒", "健檢", "健康檢查", "健保", "1922", "腸病毒", "猴痘", "新冠",
+      "keywords": ["防疫", "傳染病", "疫苗", "結核", "肺結核", "登革熱", "麻疹", "流感", "愛滋", "梅毒", "健檢", "健康檢查", "健康常識", "健康", "健保", "1922", "腸病毒", "猴痘", "新冠",
         "dịch bệnh", "vắc xin", "vacxin", "bệnh lao", "sốt xuất huyết", "sởi", "khám sức khỏe", "bảo hiểm y tế",
         "penyakit menular", "vaksin", "tbc", "tuberkulosis", "demam berdarah", "campak", "pemeriksaan kesehatan", "kesehatan",
         "โรคติดต่อ", "วัคซีน", "วัณโรค", "ไข้เลือดออก", "หัด", "ตรวจสุขภาพ",
@@ -66,7 +66,7 @@
     {
       "name": "居留與合法工作",
       "icon": "🪪",
-      "keywords": ["居留", "逾期", "失聯", "非法工作", "非法打工", "自行到案", "入出境", "居留證", "移民署", "逃逸", "非法雇用", "非法媒介",
+      "keywords": ["居留", "逾期", "失聯", "非法工作", "非法打工", "自行到案", "入出境", "居留證", "移民署", "逃逸", "非法雇用", "非法媒介", "入國", "入境",
         "lao động bất hợp pháp", "bỏ trốn", "cư trú", "thẻ cư trú", "quá hạn", "tự thú",
         "ilegal", "kabur", "izin tinggal", "overstay", "menyerahkan diri", "หลบหนี", "ผิดกฎหมาย", "อยู่เกินกำหนด", "ใบถิ่นที่อยู่",
         "residence", "illegal work", "runaway", "arc"]
@@ -95,11 +95,17 @@
         "ช่วยเหลือทางกฎหมาย", "ศาล", "legal aid", "court", "labor incident act"]
     },
     {
+      "name": "聘僱須知",
+      "icon": "📋",
+      "keywords": ["雇主", "聘雇", "直聘", "續聘", "期滿", "仲介", "許可外工作", "侵入性醫療", "漁撈", "旅宿服務", "技術人力", "看護移工", "評聘", "名額", "僑外生", "照顧服務",
+        "employer", "employers", "hiring", "overseas compatriots", "international graduates", "home care workers"]
+    },
+    {
       "name": "生活適應",
       "icon": "🏠",
-      "keywords": ["生活", "中文學習", "華語", "文化", "宗教", "節慶", "休閒", "垃圾分類", "宿舍", "租屋", "匯款", "銀行", "手機門號", "電子書",
+      "keywords": ["生活", "中文學習", "華語", "文化", "宗教", "節慶", "休閒", "垃圾分類", "宿舍", "租屋", "匯款", "銀行", "手機門號", "電子書", "噪音", "資源回收", "垃圾", "野生動物", "狩獵", "獵捕", "戲水", "野外", "誤食", "動物保護", "森林",
         "cuộc sống", "học tiếng trung", "ký túc xá", "chuyển tiền", "kehidupan", "belajar bahasa mandarin", "asrama", "kiriman uang",
-        "ชีวิต", "หอพัก", "โอนเงิน", "daily life", "dormitory", "remittance", "culture"]
+        "ชีวิต", "หอพัก", "โอนเงิน", "daily life", "dormitory", "remittance", "culture", "waste sorting", "recycling", "noise", "wildlife", "hunting"]
     }
   ]
 }

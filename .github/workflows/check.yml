@@ -9,7 +9,10 @@ on:
       - docs/info.json
       - sources.json
       - categories.json
+      - titles-zh.json
       - crawler/check-data.js
+      - crawler/news-filter.js
+      - crawler/news-filter.test.js
   workflow_dispatch: {}
 
 permissions:
@@ -25,4 +28,6 @@ jobs:
         with:
           node-version: 20
       - name: 檢查格式
-        run: node crawler/check-data.js docs/guides.json docs/info.json sources.json categories.json
+        run: node crawler/check-data.js docs/guides.json docs/info.json sources.json categories.json titles-zh.json
+      - name: 檢查新聞篩選規則
+        run: node crawler/news-filter.test.js

@@ -95,6 +95,9 @@ const settings = {
   ...(cfg.settings || {}),
 };
 const categoriesJson = await readJson(CATEGORIES_FILE, null);
+// 只有外文標題的文宣（例如交通部 168 的越／印／泰／英文版）：網站卡片用這裡的中文標題。人工維護，key 是英文標題
+const TITLES_ZH_FILE = path.join(ROOT, 'titles-zh.json');
+const titlesZh = (await readJson(TITLES_ZH_FILE, { titles: {} })).titles || {};
 const cats = compileCategories(categoriesJson);
 
 const catalog = await readJson(CATALOG_FILE, { items: [] });
@@ -391,7 +394,8 @@ async function crawlSource(src, report, budget) {
       }
     }
   }
-  report.listedDetails = details.size;
+  // 彰化縣這類用 API 的來源，上面已經把 API 列到的筆數加進去；這裡是「再加上」列表頁的內頁數，不能直接蓋掉
+  report.listedDetails = (report.listedDetails || 0) + details.size;
 
   let fetched = 0;
   for (const [url, text] of details) {
@@ -643,10 +647,12 @@ function assignGroups(items) {
     clusters.forEach((c, i) => {
       if (c.members.size < 2) return;
       const lead = c.members.get('zh') || c.members.get('en') || c.anchor;
+      // 沒有中文版時，用 titles-zh.json 裡的中文標題（沒有就維持原文）
+      const zhTitle = c.members.has('zh') ? '' : titlesZh[clean(lead[0].title)] || '';
       for (const unit of c.members.values()) {
         unit.forEach((m, k) => {
           m.group = `s:${shortId(`${key}|${lead[0].id}`)}`;
-          m.groupTitle = lead[0].title;
+          m.groupTitle = zhTitle || lead[0].title;
           m.version = (LANG_VERSION[m.langs?.[0]] || '') + (unit.length > 1 ? `（第 ${k + 1} 張）` : '');
         });
       }
@@ -698,6 +704,11 @@ async function main() {
         report.ok = false;
         report.errors.unshift(`列表頁讀取失敗：${e.message}`);
       }
+      // 列表上一筆都沒抓到：多半是來源網站改版或擋爬蟲，不能當成「成功」，網頁上會顯示 ⚠
+      if (report.ok && !report.listedDetails && !report.newItems.length) {
+        report.warn = true;
+        report.errors.unshift('列表上一筆都沒抓到，來源網站可能改版或暫時連不上，請檢查');
+      }
       console.log(`  新增 ${report.newItems.length} 筆${report.errors.length ? `，${report.errors.length} 個問題` : ''}`);
       for (const t of report.newItems) console.log(`   + ${t}`);
       for (const e of report.errors.slice(0, 5)) console.log(`   ! ${e}`);
@@ -706,6 +717,8 @@ async function main() {
   }
   if (DRY) return console.log('\n(--dry 模式，沒有寫入任何檔案)');
 
+  // 每次都用最新的 categories.json 重新分類全部文宣（改了關鍵字，下一次排程就生效，不用另外跑 --reclassify）
+  if (!RECLASSIFY && !MIGRATE) await reclassifyAll();
   await fillPhash(catalog.items);
   assignGroups(catalog.items);
   catalog.items.sort((a, b) => (b.date || b.addedAt).localeCompare(a.date || a.addedAt));
