@@ -1,7 +1,14 @@
 {
- "checkedAt": "2026-12-31T17:28:48.911Z",
+ "checkedAt": "2026-12-31T22:49:41.804Z",
  "days": 60,
  "items": [
+  {
+   "topic": "最低工資",
+   "title": "【元旦新制】勞動部元旦新制20項上路一次看 最低工資調至30900元！",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BSk1Va21wcDAtZjk2SHRyckpoUmk5enhoYU9JbVAxRHBjWXp0SllUOThwVzc3VzU2S1FiakxoLVdqYU9DZVV6ekVLbw?oc=5",
+   "source": "三立新聞",
+   "pubDate": "2026-12-31T19:11:33.000Z"
+  },
   {
    "topic": "最低工資",
    "title": "新竹最低工資116年1月1日起調升 月薪30,900元時薪205元",
@@ -99,13 +106,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rZ3RfRmhqX2NVYXk5OTdOQng2Unh5cjdseURIa1E5Zmllak9MakktN3piVnc0N0dUVW5ZLWwzeEo3Z2hrcFBLVFZ6SjMzZFdG?oc=5",
    "source": "風傳媒",
    "pubDate": "2026-12-24T06:22:00.000Z"
-  },
-  {
-   "topic": "最低工資",
-   "title": "⚠️調漲最低工資誰受益？真相在這裡‼️",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xYUlLVkk2RmhqTm9xSzZkTGh6ZHFwSU52dExDODNSTG5SRE82dmxZc0prS3p2ZHhqNHc4SWxqTXVFbU8ydHc0SmNaQThUNzVnX29lOXJ5NkxtUQ?oc=5",
-   "source": "民主進步黨",
-   "pubDate": "2026-12-23T08:37:55.000Z"
   }
  ],
  "errors": []
