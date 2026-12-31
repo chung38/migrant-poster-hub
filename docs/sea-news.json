@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T06:10:43.996Z",
+ "updatedAt": "2026-12-31T17:52:22.878Z",
  "mode": "headline",
  "countries": [
   {
@@ -12,15 +12,8 @@
    "items": [
     {
      "kind": "headline",
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%87%86%E5%A4%87%E8%BF%8E%E6%8E%A5%E6%96%B0%E5%B9%B4%E6%96%87%E8%89%BA%E6%BC%94%E5%87%BA%E5%8F%8A%E7%83%9F%E8%8A%B1%E8%A1%A8%E6%BC%94-post148476.html",
-     "title": "胡志明市準備迎接新年文藝演出及煙花表演",
-     "date": null,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "kind": "headline",
-     "url": "https://cn.sggp.org.vn/%E7%BE%8E%E5%9B%BD%E5%BA%93%E5%AD%98%E5%A2%9E%E5%8A%A0-%E5%9B%BD%E9%99%85%E6%B2%B9%E4%BB%B7%E4%B8%8B%E8%B7%8C3-post148467.html",
-     "title": "美國庫存增加 國際油價下跌3%",
+     "url": "https://cn.sggp.org.vn/%E5%8A%A0%E5%BC%BA%E8%81%94%E7%B3%BB%E5%8D%8F%E4%BD%9C-%E7%BB%B4%E6%8A%A4%E5%9C%A8%E9%9F%A9%E8%B6%8A%E5%8D%97%E5%8A%B3%E5%8A%A8%E8%80%85%E5%90%88%E6%B3%95%E6%9D%83%E7%9B%8A-post148500.html",
+     "title": "加強聯繫協作 維護在韓越南勞動者合法權益",
      "date": null,
      "source": "西貢解放日報（華文版）"
     },
@@ -28,6 +21,13 @@
      "kind": "headline",
      "url": "https://cn.sggp.org.vn/12%E6%9C%8831%E6%97%A5%E6%B1%87%E7%8E%87vietcombankbidv%E5%90%8C%E6%AD%A5%E4%B8%8B%E8%B0%83%E7%BE%8E%E5%85%83%E6%B1%87%E7%8E%87-post148469.html",
      "title": "12月31日匯率：Vietcombank、BIDV同步下調美元匯率",
+     "date": null,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "kind": "headline",
+     "url": "https://cn.sggp.org.vn/%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%8F%8A%E5%8D%97%E9%83%A8%E8%BF%8E%E6%9D%A535%E8%87%B336%E6%91%84%E6%B0%8F%E5%BA%A6%E9%AB%98%E6%B8%A9%E5%A4%A9%E6%B0%94-post148415.html",
+     "title": "元旦假期胡志明市及南部迎來35至36攝氏度高溫天氣",
      "date": null,
      "source": "西貢解放日報（華文版）"
     }
@@ -72,15 +72,8 @@
    "items": [
     {
      "kind": "headline",
-     "url": "https://thaichinesenews.com/society/42466/",
-     "title": "五座機場新年期間免費停車",
-     "date": "2026-12-30",
-     "source": "TCN 泰國新聞"
-    },
-    {
-     "kind": "headline",
-     "url": "https://thaichinesenews.com/finance/42524/",
-     "title": "穩電價 電力局佈局智能電網",
+     "url": "https://thaichinesenews.com/society/42551/",
+     "title": "曼谷城市柱神廟通宵開放迎新年",
      "date": "2026-12-31",
      "source": "TCN 泰國新聞"
     },
@@ -88,6 +81,13 @@
      "kind": "headline",
      "url": "https://thaichinesenews.com/politics/42523/",
      "title": "蘇帕吉笑納媒體新綽號",
+     "date": "2026-12-31",
+     "source": "TCN 泰國新聞"
+    },
+    {
+     "kind": "headline",
+     "url": "https://thaichinesenews.com/home_storyboard/42552/",
+     "title": "跨年夜賣酒時間全解讀",
      "date": "2026-12-31",
      "source": "TCN 泰國新聞"
     }
