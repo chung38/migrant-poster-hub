@@ -1,23 +1,28 @@
 {
- "updatedAt": "2027-01-01T17:40:59.525Z",
+ "updatedAt": "2027-01-01T22:52:29.276Z",
  "days": 3,
  "items": [
   {
-   "title": "薪水輸日本、南韓！越南移工卻更愛來台灣 關鍵原因揭曉",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmZnA3SzcxSnU4SmtsdzJhUTJhbWZLV2VpVHZ6bmcxN05CODdDR3dZckVhYzBDVmRabGJVNG9kalJ6VGZvYnFyZ9IBTEFVX3lxTE9EWHR0R3A5d2tPbjZldjV0S3JVR2NKb095OUhIU0dsYmF3NmZHaV9fWUcyclBKbWlLYS1wODQ4MU9DNHZyYkRwMFBZa2c?oc=5",
-   "source": "三立新聞",
+   "title": "贏過日韓成首選！越南移工愛來台原因曝 1隱憂惹關注",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14bjJDRDhmalo1SnVPc2dWTW1TYUJ5alVZV1l5cWw3V0FyRGZudEkxc0wxRG40cEdrUjdZYWJDcmhjUjFiS1o5aU9Vd1ZoeGRsc2xITw?oc=5",
+   "source": "東森新聞",
    "pubDate": "2027-01-01T12:29:57.000Z",
    "count": 12,
    "sources": [
+    {
+     "name": "東森新聞",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14bjJDRDhmalo1SnVPc2dWTW1TYUJ5alVZV1l5cWw3V0FyRGZudEkxc0wxRG40cEdrUjdZYWJDcmhjUjFiS1o5aU9Vd1ZoeGRsc2xITw?oc=5",
+     "title": "贏過日韓成首選！越南移工愛來台原因曝 1隱憂惹關注"
+    },
     {
      "name": "三立新聞",
      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmZnA3SzcxSnU4SmtsdzJhUTJhbWZLV2VpVHZ6bmcxN05CODdDR3dZckVhYzBDVmRabGJVNG9kalJ6VGZvYnFyZ9IBTEFVX3lxTE9EWHR0R3A5d2tPbjZldjV0S3JVR2NKb095OUhIU0dsYmF3NmZHaV9fWUcyclBKbWlLYS1wODQ4MU9DNHZyYkRwMFBZa2c?oc=5",
      "title": "薪水輸日本、南韓！越南移工卻更愛來台灣 關鍵原因揭曉"
     },
     {
-     "name": "東森新聞",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14bjJDRDhmalo1SnVPc2dWTW1TYUJ5alVZV1l5cWw3V0FyRGZudEkxc0wxRG40cEdrUjdZYWJDcmhjUjFiS1o5aU9Vd1ZoeGRsc2xITw?oc=5",
-     "title": "贏過日韓成首選！越南移工愛來台原因曝 1隱憂惹關注"
+     "name": "TVBS新聞",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OeE9IVWdnNi1Tc25PMzlGVHJFa3JlSXRERUdrMkxDSVRnZDBhRkFxa2EtZnVVZDZDcl9obXcwckE2ZG4wNHo4a2hNX0JTa3M?oc=5",
+     "title": "薪水輸日韓！越南移工為何最愛來台灣？越媒揭關鍵原因"
     },
     {
      "name": "鏡週刊Mirror Media",
@@ -25,9 +30,24 @@
      "title": "越南移工海外工作首選「台灣」登第一！年收逾6.4萬人 2大關鍵贏過日韓"
     },
     {
-     "name": "TVBS新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OeE9IVWdnNi1Tc25PMzlGVHJFa3JlSXRERUdrMkxDSVRnZDBhRkFxa2EtZnVVZDZDcl9obXcwckE2ZG4wNHo4a2hNX0JTa3M?oc=5",
-     "title": "薪水輸日韓！越南移工為何最愛來台灣？越媒揭關鍵原因"
+     "name": "NOWnews今日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BQ0tIQkdtS3p2VzRES3ZXblFXeS1qNUhlZlE5TkdhRnhqWlQtaDI4MUZpVXJNM1hFWUxwcFIwRjBFX09nZjQxLWpGU0Q?oc=5",
+     "title": "越南移工最愛去哪工作？台灣逾6.4萬 超越日韓奪下第一"
+    },
+    {
+     "name": "自由財經",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Eb0ZhbUY2Q2VMa0tpZUFtck85blJ5S2hqMlkzMEU1OFF4ZldQR2lKdkNqdVpsdEV4YzdtVjhvU2dPeTU4NlFPWHBCRGszaDY1WTFrM1VZSkplRXo5WGNv0gFkQVVfeXFMUFVTcjNuSGQ5S0p0Y0pMQkcwcDRLcnpHdmd1akk4SVliWURaSk8yU3RUcktFODhyODk1QlQwUjFhSHpuX0FYZXQ3aDAybU5zb1FYZ2JfaHhvUE8xcDJBdkptNXh1bg?oc=5",
+     "title": "月薪輸日韓卻更搶手！越南移工愛來台灣 關鍵原因曝光了"
+    },
+    {
+     "name": "TEEPR 亮新聞",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSEc4dGhhM2dMZDdLUXdkZWhQTEFlOENwQTVtbjhVSXVra3FlRlZOREpoUXY1RW1tSmxyUWN6OFVQLUtHNHBqc1NGR01JWUdFNV9iX0FXaWpxVU1WT3NvU0xNN19JRnU0VjJoSXIxMTJ3bUxPc293SzVHaEVyYVlKN0Rn?oc=5",
+     "title": "薪水低輸日韓卻願意來！越南移工愛來台灣「關鍵原因」曝"
+    },
+    {
+     "name": "鏡報",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DM1A2bmR4YUNwekNtTm5GRVI0VE91V1Y4VkRkaTlabFJqQlRpbTdlLVZRY3dTa3kyMkx5dzlGSnQtMG8tcUVxV1ZlaWFGUjZIWGUw?oc=5",
+     "title": "越南移工海外工作首選「台灣」登第一！年收逾6.4萬人 2大關鍵贏過日韓"
     },
     {
      "name": "Yahoo新聞",
@@ -40,29 +60,9 @@
      "title": "越南移工來台居冠！薪水輸日、韓卻愛台灣真實原因曝光- 生活"
     },
     {
-     "name": "NOWnews今日新聞",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BQ0tIQkdtS3p2VzRES3ZXblFXeS1qNUhlZlE5TkdhRnhqWlQtaDI4MUZpVXJNM1hFWUxwcFIwRjBFX09nZjQxLWpGU0Q?oc=5",
-     "title": "越南移工最愛去哪工作？台灣逾6.4萬 超越日韓奪下第一"
-    },
-    {
-     "name": "TEEPR 亮新聞",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSEc4dGhhM2dMZDdLUXdkZWhQTEFlOENwQTVtbjhVSXVra3FlRlZOREpoUXY1RW1tSmxyUWN6OFVQLUtHNHBqc1NGR01JWUdFNV9iX0FXaWpxVU1WT3NvU0xNN19JRnU0VjJoSXIxMTJ3bUxPc293SzVHaEVyYVlKN0Rn?oc=5",
-     "title": "薪水低輸日韓卻願意來！越南移工愛來台灣「關鍵原因」曝"
-    },
-    {
      "name": "ETtoday新聞雲",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PdlZGQ1pIdlEybXFURlJLZkJmZkFxa2ItRVZSYWFKeXBKNUpGT01xSjRqTkZmNERpbW1RYU5CZUVKeVZpRHlyZE8zVHdZZk1DQ0tOVFhxbTZrMUVxTUHSAUtBVV95cUxOcF92VDJRaFFNNVJENXFSNHN1YW51ZnFveHRNb1Vqdm9BZHRGVE5rQV9MNXBoRFhNYllJYVpaTEtTaWR3WHB1eGt5X1k?oc=5",
      "title": "「越南移工」愛來台灣！薪水輸日、韓卻不去 原因曝光"
-    },
-    {
-     "name": "自由財經",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Eb0ZhbUY2Q2VMa0tpZUFtck85blJ5S2hqMlkzMEU1OFF4ZldQR2lKdkNqdVpsdEV4YzdtVjhvU2dPeTU4NlFPWHBCRGszaDY1WTFrM1VZSkplRXo5WGNv0gFkQVVfeXFMUFVTcjNuSGQ5S0p0Y0pMQkcwcDRLcnpHdmd1akk4SVliWURaSk8yU3RUcktFODhyODk1QlQwUjFhSHpuX0FYZXQ3aDAybU5zb1FYZ2JfaHhvUE8xcDJBdkptNXh1bg?oc=5",
-     "title": "月薪輸日韓卻更搶手！越南移工愛來台灣 關鍵原因曝光了"
-    },
-    {
-     "name": "鏡報",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DM1A2bmR4YUNwekNtTm5GRVI0VE91V1Y4VkRkaTlabFJqQlRpbTdlLVZRY3dTa3kyMkx5dzlGSnQtMG8tcUVxV1ZlaWFGUjZIWGUw?oc=5",
-     "title": "越南移工海外工作首選「台灣」登第一！年收逾6.4萬人 2大關鍵贏過日韓"
     },
     {
      "name": "LINE TODAY",
@@ -70,7 +70,7 @@
      "title": "月薪輸日韓相差最高25%！越南移工「最愛來台灣」原因曝光 越媒：非技術勞工達96.3％"
     }
    ],
-   "score": 123.1
+   "score": 122.3
   },
   {
    "title": "洪申翰同框沈伯洋破「移工部」謠言 預算逾3200億優先顧本國勞工",
@@ -100,11 +100,6 @@
      "title": "沈伯洋直播邀洪申翰談移工 范雲：10萬人觀看助攻破解假消息"
     },
     {
-     "name": "民視新聞網",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSkJIQ1RjZjdkY1k2clN4QnkwSTlXaGNQS3paZG4yQV9zTi01UTlNNS1nZ1Fnb3BkVmxBZldud0kxM0RaVDNhUnFfZkJoMVFiSTRnWU9sa0FJaVVLNUhrTzI1eHNrN1U?oc=5",
-     "title": "洪申翰提外籍看護改善方案 沈伯洋：把信任建立｜#頭家來開講"
-    },
-    {
      "name": "壹電視",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQakl4WEhGRVc0YnRGd2x4U2J5cGJEUDF3Vmhya05BMVpIUTdnUVB0UERhUEEtakR0MXZxSHlGUEZDMEVJcHJqOFhrTnZYaERCRFAyYkRFaldVMVVBRGJLWllXZEtxd0VSdi1TVGRKdU5NMTFSTTNTTlltX3d5bFh6eQ?oc=5",
      "title": "「洋流」不只拚聲量！ 沈直播解鎖新功能 洪申翰破「移工部」謠言"
@@ -118,9 +113,34 @@
      "name": "LINE TODAY",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMGRJZUh3R0VBRVUxZTFLZ29qX2hqVkk3dzFQSzFDblU3UDdCQWNPNWtIeExDUXpFbE9RZzZabXNjVXJmYjkwZGMwcU10YjNrZlVfTnl3?oc=5",
      "title": "洪申翰同框沈伯洋破「移工部」謠言 預算逾3200億優先顧本國勞工"
+    },
+    {
+     "name": "民視新聞網",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSkJIQ1RjZjdkY1k2clN4QnkwSTlXaGNQS3paZG4yQV9zTi01UTlNNS1nZ1Fnb3BkVmxBZldud0kxM0RaVDNhUnFfZkJoMVFiSTRnWU9sa0FJaVVLNUhrTzI1eHNrN1U?oc=5",
+     "title": "洪申翰提外籍看護改善方案 沈伯洋：把信任建立｜#頭家來開講"
     }
    ],
    "score": 80
+  },
+  {
+   "title": "最低工資補貼納移工 經部挨批大手筆",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wVG04WjlIejh4ZFhONEhDTl9XTl9RdmFISUpUVE1DWlRGM2xLQ1RjeXROZy12bHJIWWlVUG8tdU5TdEczc1piSTFoVC1oUGpxMDNrbmxTcF9ZalBScl9yY0o0RjZGQXJMWDhv?oc=5",
+   "source": "中時新聞網",
+   "pubDate": "2027-01-01T20:10:00.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wVG04WjlIejh4ZFhONEhDTl9XTl9RdmFISUpUVE1DWlRGM2xLQ1RjeXROZy12bHJIWWlVUG8tdU5TdEczc1piSTFoVC1oUGpxMDNrbmxTcF9ZalBScl9yY0o0RjZGQXJMWDhv?oc=5",
+     "title": "最低工資補貼納移工 經部挨批大手筆"
+    },
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOHl4Sjh6ejREU0h6OVZZTUdsM19kOTlzSFpZMWxCOGlCc3JRbXhSb2tIcEppZVRMbjN2dHdWMjNSTGs0aHhoTXpJRmR1MGsxOHFaMmVpYTVFSlZfclNkOHp6YVo5NEFaNGRTLVZxSWhyeE1lLUJqV2pyck5pMFlaYUVEWnYxcDRhT2piTHdLUGc0Mzdad0pua0c1QTFFUFR4VTFqbHIyYmJod2dxcHJ0NDExVmVFYTVpS3RRcEhWSl9IWkk0bXVJQlZsaWlWNUdGTXFnR2gyeU1yMDdLNTdZcnozLUlKbFFlTEh6b0hRQ2F3Y2JqaHdTR3c4cVhOZW9NMFU5NXNhckY2X05SNi16LUpIZ0U?oc=5",
+     "title": "最低工資補貼納移工 經部挨批大手筆"
+    }
+   ],
+   "score": 23.5
   },
   {
    "title": "外籍生開公車拿33萬補助，台灣勞工有嗎？客運司機荒懶人包：獎金誰能領、出車禍誰賠？",
@@ -140,7 +160,7 @@
      "title": "外籍生當公車司機可領33萬元？桃園計畫本國勞工早已納入，補助更高"
     }
    ],
-   "score": 22.3
+   "score": 21.5
   },
   {
    "title": "搶救5天 台南新營移工宿舍火警39歲傷者成功脫離呼吸器",
@@ -238,26 +258,6 @@
      "name": "Yahoo",
      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPZlhXNWJRRDRfWlJwWmxrc00wZWtRRlllM3JrZ1lxTWg3eHZXSlRFcU50cklwZ29uX2laZUlET25DOGY1ZHotNkNtdllPMm1pRnJxbmRRVTkwVGpXTWxWQ0hsOUFmVExlYmNvZDZUa0xEZTIyMXJaWEtEejNFX3lGNldSZHQzUmhKMy1HaVEzZVliVVhzWmtqMWNfWjB2Tk45aktlOTFJYUd5YXkyWE9oZnMzT0hYNUxLdlIyMlBBTDRJZjAtdmJOTWVjMjZVMFp4dTRPUmZHVklRNEhUek9Oc2VlczZ3bnl6eVBKYlFtVFRQTE80NEZZelgxRmkyeXJQR1ZJQVc0cDJVb2dkR2U5QXFKWEtUQm9RY29PMzBLa3hQNzZLcms1M2E5NTZVaWFKSG1CeUl6aXhuYmR1SUNGTmRXOEJGRGNTUUhqTHhMdG10bkRfT0lvOEdlWHQtdw?oc=5",
      "title": "涉開假中介公司騙內地居民申請外勞簽證 4男子被捕"
-    }
-   ],
-   "score": 20
-  },
-  {
-   "title": "職安卡新制2027年7月上路！南投加開越南籍專班 降低取證門檻",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FUUFNLVlndWFzYklZbXJza2tlZVRqLXZGYVF5YVdXNTh5cDFjS25kQXhUSmR0THRPNTZwM25GS0RKblAwZ3cyR2lB?oc=5",
-   "source": "17news民生好報",
-   "pubDate": "2026-12-30T09:12:30.000Z",
-   "count": 2,
-   "sources": [
-    {
-     "name": "17news民生好報",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FUUFNLVlndWFzYklZbXJza2tlZVRqLXZGYVF5YVdXNTh5cDFjS25kQXhUSmR0THRPNTZwM25GS0RKblAwZ3cyR2lB?oc=5",
-     "title": "職安卡新制2027年7月上路！南投加開越南籍專班 降低取證門檻"
-    },
-    {
-     "name": "蕃新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yc2ZDamxFOEtGeHlLMGlHYjg5ak9sOHBSb3B2UkduWllHdDhPRXNjRmhWOE52MXJRdlFuQVYyMjdpa2xSRnBoNjQxdUY5YTRBRWc?oc=5",
-     "title": "南投職安卡訓練上半年開14場 越南籍專班同步規劃"
     }
    ],
    "score": 20

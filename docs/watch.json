@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-01T17:41:04.461Z",
+ "checkedAt": "2027-01-01T22:52:34.106Z",
  "days": 60,
  "items": [
   {
@@ -74,13 +74,6 @@
   },
   {
    "topic": "最低工資",
-   "title": "foodpanda 因應 2027年最低工資調漲 外送基本報酬升至47.1元",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYzlpTHdTX3ZwQ2IxRDlxVm9kelpHRGRGMTRnZDBVV1lwU1Rjcm1ibnR2UWRSYy14aXhEMHhidURfeWwyN2dsSTRybk5XSmJCbzF5S1ZNZF94ejFmV0VtM1QzekFUMENjaEl1V0VhanlsWmVlQXpVelpYUk4yWnpyb2s5RGx2YzA?oc=5",
-   "source": "PChome Online 新聞",
-   "pubDate": "2026-12-24T15:41:47.000Z"
-  },
-  {
-   "topic": "最低工資",
    "title": "最低工資調漲外送員加薪 foodpanda、Uber Eats調升每單基本報酬",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BWHRhSTJvbl9DV3pGcEd2MUQtRmdhYjUxZ2l6ZWw5aElXSml1YWt4enRIUE5iOTI1eUdkbjB5clNLeU9uQVlwNTltTU1aSWwwY2Vka09B?oc=5",
    "source": "LINE TODAY",
@@ -102,13 +95,18 @@
   },
   {
    "topic": "最低工資",
-   "title": "響應明年最低工資調漲 foodpanda「這時間」起調整基本報酬至47.1元",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWXZXWWhIWVpzbFJtR0NoQy1JbzFsaDB2N2hycWNTVU5FdnYzMDlxZTBEbGxMcW1RWXBFUXRHcm12YjNHQzF1a0tDdlJOZGR4UXN4NF8wVnBfTHJNSXdPV0JVLXhkUQ?oc=5",
-   "source": "民視財經網",
-   "pubDate": "2026-12-24T07:06:37.000Z"
+   "title": "圖解》2027元旦新制懶人包！最低工資漲至3萬900元、勞保費調漲，薪資、健保、育兒、 放假新規一次看",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54VGFWbElqRTFHRW9GWGNiczhEQlZJRzlQX2RxZWduOHltbXdrSWt4anduVFlpN3BMMGxINlNGY3ZsTkdwNU9ocGZCd2tyeWpE?oc=5",
+   "source": "風傳媒",
+   "pubDate": "2026-12-24T06:25:00.000Z"
+  },
+  {
+   "topic": "最低工資",
+   "title": "⚠️調漲最低工資誰受益？真相在這裡‼️",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xYUlLVkk2RmhqTm9xSzZkTGh6ZHFwSU52dExDODNSTG5SRE82dmxZc0prS3p2ZHhqNHc4SWxqTXVFbU8ydHc0SmNaQThUNzVnX29lOXJ5NkxtUQ?oc=5",
+   "source": "民主進步黨",
+   "pubDate": "2026-12-23T08:37:55.000Z"
   }
  ],
- "errors": [
-  "家事移工薪資：HTTP 429"
- ]
+ "errors": []
 }
