@@ -1,6 +1,334 @@
 {
  "items": [
   {
+   "id": "e2f14902183d",
+   "title": "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－中文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb381cacdca0181cc20cf1e0195",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb381cacdca0181cc20cf0f0190.pdf",
+   "ext": "jpg",
+   "size": 355060,
+   "sha256": "512437314651f196e2fd843e25bc54066cd6ee5cb81fe0d43fdb1bab19c454dd",
+   "thumb": "thumbs/e2f14902183d.webp",
+   "phash": "1000100110111011111010001111100011101000111011000101100001001101111001010100110111101000110011011000010100000011011011001001100001101010010110001111101000000101011000001001101010110010001110001111001100011100000100100001100001110100000110001101000010110000",
+   "date": "2027-01-01",
+   "langs": [
+    "multi"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-外籍家庭看護工補充訓練-多國語版本 內容： 圖片： 中文版 印尼文版 泰文版 英文版 越南文版",
+   "addedAt": "2027-01-01T02:51:50.790Z"
+  },
+  {
+   "id": "4c6c1eda7ab6",
+   "title": "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－印尼文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb381cacdca0181cc20cf1e0195",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb381cacdca0181cc20cf0f0192.pdf",
+   "ext": "jpg",
+   "size": 489608,
+   "sha256": "546703be43e14f65fd44ec7bad2c0e3c169a77ccea797c25e97617bec68269df",
+   "thumb": "thumbs/4c6c1eda7ab6.webp",
+   "phash": "0000010110010110011110010101000101110010101000001000101010101110100010110101001010001100100010101001001100010100100101100100010010000101010000010101010101000001110000101000100001000101001100101001001000110100110110101001110000010110100110001111011000110100",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "id"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-外籍家庭看護工補充訓練-多國語版本 內容： 圖片： 中文版 印尼文版 泰文版 英文版 越南文版",
+   "addedAt": "2027-01-01T02:51:52.055Z"
+  },
+  {
+   "id": "80cf4e86dd5f",
+   "title": "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－泰文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb381cacdca0181cc20cf1e0195",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb381cacdca0181cc20cf1e0194.pdf",
+   "ext": "jpg",
+   "size": 432541,
+   "sha256": "d6ac3de66ccdf8606be4707c8ffa47ff982d4d4ac18ff1cfba2e521c7d07a5db",
+   "thumb": "thumbs/80cf4e86dd5f.webp",
+   "phash": "0000111010010011110001101010100001110011011000111111001010000000110001010010110011110101001010001110010110101000110110000101001000001000101001011100000110010001010010011111000000100101011001001001101100111100110110101011000000010110101100001011011000000110",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "th"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-外籍家庭看護工補充訓練-多國語版本 內容： 圖片： 中文版 印尼文版 泰文版 英文版 越南文版",
+   "addedAt": "2027-01-01T02:51:53.244Z"
+  },
+  {
+   "id": "9e6f127f4427",
+   "title": "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－英文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb381cacdca0181cc20cf1e0195",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb381cacdca0181cc20cf0f0191.pdf",
+   "ext": "jpg",
+   "size": 442739,
+   "sha256": "97443e4f283da856a941e0449c94e52903be4484487bb6d89cef8ac13a31b3e6",
+   "thumb": "thumbs/9e6f127f4427.webp",
+   "phash": "1000010111010111011010010010000111101100001010001101001110001000101000101001000010110010010000001010001010011100100101010011000000011000001000111010010100010110011010100001000101101001011100001001001100110100110110101001110000010110100110001111011000110100",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "en"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-外籍家庭看護工補充訓練-多國語版本 內容： 圖片： 中文版 印尼文版 泰文版 英文版 越南文版",
+   "addedAt": "2027-01-01T02:51:54.443Z"
+  },
+  {
+   "id": "4a299bb42134",
+   "title": "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－越南文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb381cacdca0181cc20cf1e0195",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb381cacdca0181cc20cf1e0193.pdf",
+   "ext": "jpg",
+   "size": 463589,
+   "sha256": "072380c2c658ded50a7d8d11a719ecf7282501fa77882e2e0ae8bf243f1f3118",
+   "thumb": "thumbs/4a299bb42134.webp",
+   "phash": "0000000110010010000110001000000111011010111000000111110100010001011110011011001010000100001011101010010001000110100100101000010010110100000101101011011001000001111010101100000111000001011100001001001000110100110110101011110000010110101110001011011000110100",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "vi"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-外籍家庭看護工補充訓練-多國語版本 內容： 圖片： 中文版 印尼文版 泰文版 英文版 越南文版",
+   "addedAt": "2027-01-01T02:51:55.647Z"
+  },
+  {
+   "id": "446b7082e420",
+   "title": "LINE@移點通-【2027新年快樂！】-多國語言版－中文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a2bb945c01a2c9e4db6b3bf1",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a2bb945c01a2c9e4dae23beb.pdf",
+   "ext": "jpg",
+   "size": 1044848,
+   "sha256": "8d6410f15b6b7dcbacc781f1cd28db33326baba3edd3e520f011b33c96baec50",
+   "thumb": "thumbs/446b7082e420.webp",
+   "phash": "0101110100000101001001010100100101101011010010001110010101111000111101010111110101000101011110010110001100101001011010110100100101000101101111001000000110111000011000110011101111101101101100111100110011001001110011001000000110001000110100000011000010111011",
+   "date": "2027-01-01",
+   "langs": [
+    "multi"
+   ],
+   "primaryCategory": "勞動權益",
+   "categories": [
+    "勞動權益",
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-【2027新年快樂！】-多國語言版 內容： ▍2027新年快樂願遠赴臺灣努力工作的您新的一年心之所向皆能抵達，腳下所行皆有收穫！1955移工專線祝您新年快樂 英文版▍Happy New Year 2027To everyone from overseas who wo",
+   "addedAt": "2027-01-01T02:51:58.166Z"
+  },
+  {
+   "id": "97d779cecbf9",
+   "title": "LINE@移點通-【2027新年快樂！】-多國語言版－印尼文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a2bb945c01a2c9e4db6b3bf1",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a2bb945c01a2c9e4db383bed.pdf",
+   "ext": "jpg",
+   "size": 1102742,
+   "sha256": "55b6081976007ea87c9bda8747299eb7ecd4f93195fd17e67f3482ec34ba999e",
+   "thumb": "thumbs/97d779cecbf9.webp",
+   "phash": "0101100100000011000110100100010100110110010101010110010101011000111001010101110111000101010100010100101011001001010001010110110101010100010101101000101011011110010010101100001111101101001100111100110011001001110011001000000100001000110100000011000110111011",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "id"
+   ],
+   "primaryCategory": "勞動權益",
+   "categories": [
+    "勞動權益",
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-【2027新年快樂！】-多國語言版 內容： ▍2027新年快樂願遠赴臺灣努力工作的您新的一年心之所向皆能抵達，腳下所行皆有收穫！1955移工專線祝您新年快樂 英文版▍Happy New Year 2027To everyone from overseas who wo",
+   "addedAt": "2027-01-01T02:51:59.707Z"
+  },
+  {
+   "id": "5ffa092416e8",
+   "title": "LINE@移點通-【2027新年快樂！】-多國語言版－泰文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a2bb945c01a2c9e4db6b3bf1",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a2bb945c01a2c9e4db553bee.pdf",
+   "ext": "jpg",
+   "size": 1020447,
+   "sha256": "21fcade97d5da871b50f2b1b6e5beb47ff35b27dd910406ed849075239d28d3d",
+   "thumb": "thumbs/5ffa092416e8.webp",
+   "phash": "0101100001000010110000011011010101000001001111000110010101011100110001010101110111000101000110010111001101110001011000101011100101001110010111001010100101100000011000001111001111101100101100111100110010001001110011001000000110001000110100000011000110111011",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "th"
+   ],
+   "primaryCategory": "勞動權益",
+   "categories": [
+    "勞動權益",
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-【2027新年快樂！】-多國語言版 內容： ▍2027新年快樂願遠赴臺灣努力工作的您新的一年心之所向皆能抵達，腳下所行皆有收穫！1955移工專線祝您新年快樂 英文版▍Happy New Year 2027To everyone from overseas who wo",
+   "addedAt": "2027-01-01T02:52:02.364Z"
+  },
+  {
+   "id": "086fe43d0aea",
+   "title": "LINE@移點通-【2027新年快樂！】-多國語言版－英文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a2bb945c01a2c9e4db6b3bf1",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a2bb945c01a2c9e4db243bec.pdf",
+   "ext": "jpg",
+   "size": 1033882,
+   "sha256": "c29fd66c392970edb3067e847bb053665e0ea24d46b8e6fe54b4f5a5878f9093",
+   "thumb": "thumbs/086fe43d0aea.webp",
+   "phash": "0101100100000011100110101101010100001110111001100110010101011001110001010101110111000101010110010110101010101001011000011001100101000100110111110001011000110111010100110010001111101101010100111100110010001001110011001000000110001000110100000011000010111011",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "en"
+   ],
+   "primaryCategory": "勞動權益",
+   "categories": [
+    "勞動權益",
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-【2027新年快樂！】-多國語言版 內容： ▍2027新年快樂願遠赴臺灣努力工作的您新的一年心之所向皆能抵達，腳下所行皆有收穫！1955移工專線祝您新年快樂 英文版▍Happy New Year 2027To everyone from overseas who wo",
+   "addedAt": "2027-01-01T02:52:03.895Z"
+  },
+  {
+   "id": "33c9dad96cf5",
+   "title": "LINE@移點通-【2027新年快樂！】-多國語言版－越南文版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a2bb945c01a2c9e4db6b3bf1",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a2bb945c01a2c9e4db5b3bef.pdf",
+   "ext": "jpg",
+   "size": 1095365,
+   "sha256": "b0fcee1fec3316080fb4e4a63b3fd7775314622447c9b061ed882b7a879755a5",
+   "thumb": "thumbs/33c9dad96cf5.webp",
+   "phash": "0101110100000001000100101001010100110010100010010100010101011100111001010101110111000101010110010110101010011001010100101011010100000100110110101001100110001110010100011100001111101100001100111100110010001001110011001000000110001000110100000111000010111011",
+   "date": "2027-01-01",
+   "langs": [
+    "multi",
+    "vi"
+   ],
+   "primaryCategory": "勞動權益",
+   "categories": [
+    "勞動權益",
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-【2027新年快樂！】-多國語言版 內容： ▍2027新年快樂願遠赴臺灣努力工作的您新的一年心之所向皆能抵達，腳下所行皆有收穫！1955移工專線祝您新年快樂 英文版▍Happy New Year 2027To everyone from overseas who wo",
+   "addedAt": "2027-01-01T02:52:05.443Z"
+  },
+  {
+   "id": "018960f24eb5",
+   "title": "LINE@移點通-【2027新年快樂！】-多國語言版－雇主版",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a2bb945c01a2c9e4db6b3bf1",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a2bb945c01a2c9e4db653bf0.pdf",
+   "ext": "jpg",
+   "size": 908878,
+   "sha256": "9ec6ce4c85041889b1ac513784355989d8f224d6ef1f3ae475a85be0700dbb05",
+   "thumb": "thumbs/018960f24eb5.webp",
+   "phash": "0101100001000111001101010000100101100101001010001110100101011000111001010111110101010101011110010111010100110001010101101011010101010111000101001101011101011100011101000001001111101100101100111100110010001001110011001000000100001100111100000100110100111011",
+   "date": "2027-01-01",
+   "langs": [
+    "multi"
+   ],
+   "primaryCategory": "聘僱須知",
+   "categories": [
+    "聘僱須知",
+    "勞動權益",
+    "生活適應"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-【2027新年快樂！】-多國語言版 內容： ▍2027新年快樂願遠赴臺灣努力工作的您新的一年心之所向皆能抵達，腳下所行皆有收穫！1955移工專線祝您新年快樂 英文版▍Happy New Year 2027To everyone from overseas who wo",
+   "addedAt": "2027-01-01T02:52:06.794Z"
+  },
+  {
+   "id": "1e96d568ea84",
+   "title": "LINE@移點通-【2027新年快樂！】-多國語言版－【2027新年快樂！】－節慶",
+   "agency": "勞動部",
+   "sources": [
+    "wda-file"
+   ],
+   "sourceName": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
+   "sourcePage": "https://fw.wda.gov.tw/wda-employer/home/file/2c95efb3a2bb945c01a2c9e4db6b3bf1",
+   "fileUrl": "https://fw.wda.gov.tw/wda-employer/home/download-file/2c95efb3a2bb945c01a2c9e5e5113bfb.pdf",
+   "ext": "pdf",
+   "size": 2402273,
+   "sha256": "b39d58f267925e814605600ae8152bcea5c114ec7a0b3c179fb06f0503ac15f1",
+   "thumb": "thumbs/1e96d568ea84.webp",
+   "phash": "0101110100000101001001010000100101101011010010001110010101111000111101010111110101000101011110010110001100101001011010110100100101000101101111001100000110111000011000110011101111101101001100111100110011001001110011001000000100001000110100000011000110111011",
+   "date": "2027-01-01",
+   "langs": [
+    "multi"
+   ],
+   "primaryCategory": "生活適應",
+   "categories": [
+    "生活適應",
+    "勞動權益"
+   ],
+   "snippet": "::: 宣導專區 影音 宣導品 廣播 電子書 發佈日期：2027/01/01更新日期：2027/01/01 標題：LINE@移點通-【2027新年快樂！】-多國語言版 內容： ▍2027新年快樂願遠赴臺灣努力工作的您新的一年心之所向皆能抵達，腳下所行皆有收穫！1955移工專線祝您新年快樂 英文版▍Happy New Year 2027To everyone from overseas who wo",
+   "addedAt": "2027-01-01T02:52:11.563Z"
+  },
+  {
    "id": "0efbfc2665c6",
    "title": "LINE@移點通-【遭遇家庭暴力，家防中心能幫什麼忙？】-多國語言版－中文版",
    "agency": "勞動部",
@@ -18586,7 +18914,7 @@
    "version": "印尼語版（Indonesia）"
   }
  ],
- "updatedAt": "2026-12-31T02:50:20.548Z",
+ "updatedAt": "2027-01-01T02:53:50.522Z",
  "repo": "chung38/migrant-poster-hub",
  "branch": "main",
  "categories": [
