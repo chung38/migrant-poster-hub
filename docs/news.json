@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T02:53:57.967Z",
+ "updatedAt": "2027-01-01T08:52:51.952Z",
  "days": 3,
  "items": [
   {
@@ -7,17 +7,17 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JaVNhMWpydkJYbmhEV3JPRHpnNXdBQ29rVnMyamtscHRuMW5aeGM5VWphVjc5SFRqX0IwV1BMZUkxWG9CS0FDTEItam5RVHE0Wm9DeVBERTR2Vld5eFlZ?oc=5",
    "source": "中央社 CNA",
    "pubDate": "2026-12-30T08:43:23.000Z",
-   "count": 14,
+   "count": 12,
    "sources": [
-    {
-     "name": "PeoPo 公民新聞",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zUllOYnNrRHZ6UHV1d05UVmJYcnVENWNmb1c4dUNjT1JtQlRxbWdFd1k2UG42OEw3d1FYN2JXYkJpYk41UWpFVg?oc=5",
-     "title": "家庭看護移工失聯擬免等一個月勞動部將修法取消空窗期/ Family Caregiver Vacancy Period to Be Abolished; Labor Ministry to Propose Amendment"
-    },
     {
      "name": "中央社 CNA",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JaVNhMWpydkJYbmhEV3JPRHpnNXdBQ29rVnMyamtscHRuMW5aeGM5VWphVjc5SFRqX0IwV1BMZUkxWG9CS0FDTEItam5RVHE0Wm9DeVBERTR2Vld5eFlZ?oc=5",
      "title": "沈伯洋直播談移工洪申翰：擬修法取消家庭聘僱空窗期"
+    },
+    {
+     "name": "vocus",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DV1FlajBwc2d4MlhtV2RJMnppWHNLZjk1azJXcVlBUEFRam9kMGpMdFhfNjhEaFRRS2JnX1l0Y1ZjOFhfVEdJQktpSnR2b1pvZTMxckFWS1d4SkZyclHSAWNBVV95cUxOS0lZN0U5dVdKelZKNUwycnBVTWpnYUlmYzlxaUhhMVlQNDhJbl8xRnNDNXFyaktURDlXZWduc1ZKT3FhUlRDRG9YZFpXeHZUUWl2aUtNWmZObFd6VFlHSUdEb28?oc=5",
+     "title": "照顧不能等一個月：家庭聘僱移工失聯空窗期擬取消，制度該補的不只是時間——深度專欄"
     },
     {
      "name": "Yahoo新聞",
@@ -28,6 +28,11 @@
      "name": "放言Fount Media",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mU3M2NzVEMHlIa2sxV0FxUGJRR3BPLUxlRnd1Rm4zV0M1dHpzQThkNG9wM2N2dUxfaWFBWUI2R1VDQWdVTWN2ZWFMRGh2dmIxUmc?oc=5",
      "title": "「把這一個月拿掉，讓家庭雇主不用再承受！」洪申翰在沈伯洋直播親自說明：修法取消移工失聯、遞補的1個月法定空窗期，還要擴大補助培訓看護、引入喘息資源"
+    },
+    {
+     "name": "鏡週刊Mirror Media",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5feFJvYzQtRVpVVW9xRTZZRkVIZVgzY0N5OEJma3VWVUY3ellWZFVkckZmWEQwcnFyRWpVbWRfNmNfZXB2RDNRNk5lZnZQQUVrSjdLNklJNVdYWkxpWERINy1raFRUQQ?oc=5",
+     "title": "洪申翰同框沈伯洋破「移工部」謠言 預算逾3200億優先顧本國勞工"
     },
     {
      "name": "自由時報",
@@ -55,16 +60,6 @@
      "title": "台灣家庭看護移工失聯空窗期1個月 洪申翰預告修法直接砍掉"
     },
     {
-     "name": "The Taiwan Times",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVDhZUnI1ZXhKTHlRMHVkQmlTTy1rUFMxQ2V1eEdmZFJKYl84VnNhb3VCbDFwWm4zSW92UWM2a1FHcUV4V3NXTldDbHFHVUFRYnQtWHdhT1RuU1FuYm5IRkdCM3FqOElacm1JN3ZEUkFEUG9nWFZZOEFUQ3UtVk8zYnVyZ1lqeFdSakk4?oc=5",
-     "title": "勞動部擬修法取消移工失聯一個月空窗期 助家庭照顧者無縫接軌減輕負擔"
-    },
-    {
-     "name": "vocus",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DV1FlajBwc2d4MlhtV2RJMnppWHNLZjk1azJXcVlBUEFRam9kMGpMdFhfNjhEaFRRS2JnX1l0Y1ZjOFhfVEdJQktpSnR2b1pvZTMxckFWS1d4SkZyclHSAWNBVV95cUxOS0lZN0U5dVdKelZKNUwycnBVTWpnYUlmYzlxaUhhMVlQNDhJbl8xRnNDNXFyaktURDlXZWduc1ZKT3FhUlRDRG9YZFpXeHZUUWl2aUtNWmZObFd6VFlHSUdEb28?oc=5",
-     "title": "照顧不能等一個月：家庭聘僱移工失聯空窗期擬取消，制度該補的不只是時間——深度專欄"
-    },
-    {
      "name": "LINE TODAY",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMGRJZUh3R0VBRVUxZTFLZ29qX2hqVkk3dzFQSzFDblU3UDdCQWNPNWtIeExDUXpFbE9RZzZabXNjVXJmYjkwZGMwcU10YjNrZlVfTnl3?oc=5",
      "title": "洪申翰同框沈伯洋破「移工部」謠言 預算逾3200億優先顧本國勞工"
@@ -73,22 +68,52 @@
      "name": "經濟日報",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqNWFaazIwdDZsQlRjUmN3N1N6SUs0SDBHSjBPdXhnTjBSZHpRN3ZiazFUTWt4SHBMUE4zcjY3d0V4Vl91UHE0NDVLaERUekZOTTUwc2RxYkxJd9IBX0FVX3lxTE8zMDdQRlA3cnFjbGlTc0V0U010NWlZUFhRenMzZ1R0amJuSzRTTTRQbmhTVjYzcThUY2s2Y0xldDY1Ry1SNjhCa212UG5XVnlMWFVCMm16ZERGQjA1Ti1z?oc=5",
      "title": "沈伯洋直播談移工 洪申翰：擬修法取消家庭聘僱空窗期"
-    },
-    {
-     "name": "鏡週刊Mirror Media",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5feFJvYzQtRVpVVW9xRTZZRkVIZVgzY0N5OEJma3VWVUY3ellWZFVkckZmWEQwcnFyRWpVbWRfNmNfZXB2RDNRNk5lZnZQQUVrSjdLNklJNVdYWkxpWERINy1raFRUQQ?oc=5",
-     "title": "洪申翰同框沈伯洋破「移工部」謠言 預算逾3200億優先顧本國勞工"
     }
    ],
-   "score": 140
+   "score": 120
   },
   {
-   "title": "月薪輸日韓卻更搶手！越南移工愛來台灣 關鍵原因曝光了",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Eb0ZhbUY2Q2VMa0tpZUFtck85blJ5S2hqMlkzMEU1OFF4ZldQR2lKdkNqdVpsdEV4YzdtVjhvU2dPeTU4NlFPWHBCRGszaDY1WTFrM1VZSkplRXo5WGNv0gFkQVVfeXFMUFVTcjNuSGQ5S0p0Y0pMQkcwcDRLcnpHdmd1akk4SVliWURaSk8yU3RUcktFODhyODk1QlQwUjFhSHpuX0FYZXQ3aDAybU5zb1FYZ2JfaHhvUE8xcDJBdkptNXh1bg?oc=5",
-   "source": "自由財經",
-   "pubDate": "2027-01-01T01:47:33.000Z",
-   "count": 4,
+   "title": "薪水輸日韓！越南移工為何最愛來台灣？越媒揭關鍵原因",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OeE9IVWdnNi1Tc25PMzlGVHJFa3JlSXRERUdrMkxDSVRnZDBhRkFxa2EtZnVVZDZDcl9obXcwckE2ZG4wNHo4a2hNX0JTa3M?oc=5",
+   "source": "TVBS新聞",
+   "pubDate": "2027-01-01T08:44:00.000Z",
+   "count": 9,
    "sources": [
+    {
+     "name": "TVBS新聞",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OeE9IVWdnNi1Tc25PMzlGVHJFa3JlSXRERUdrMkxDSVRnZDBhRkFxa2EtZnVVZDZDcl9obXcwckE2ZG4wNHo4a2hNX0JTa3M?oc=5",
+     "title": "薪水輸日韓！越南移工為何最愛來台灣？越媒揭關鍵原因"
+    },
+    {
+     "name": "三立新聞",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmZnA3SzcxSnU4SmtsdzJhUTJhbWZLV2VpVHZ6bmcxN05CODdDR3dZckVhYzBDVmRabGJVNG9kalJ6VGZvYnFyZ9IBTEFVX3lxTE9EWHR0R3A5d2tPbjZldjV0S3JVR2NKb095OUhIU0dsYmF3NmZHaV9fWUcyclBKbWlLYS1wODQ4MU9DNHZyYkRwMFBZa2c?oc=5",
+     "title": "薪水輸日本、南韓！越南移工卻更愛來台灣 關鍵原因揭曉"
+    },
+    {
+     "name": "NOWnews今日新聞",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BQ0tIQkdtS3p2VzRES3ZXblFXeS1qNUhlZlE5TkdhRnhqWlQtaDI4MUZpVXJNM1hFWUxwcFIwRjBFX09nZjQxLWpGU0Q?oc=5",
+     "title": "越南移工最愛去哪工作？台灣逾6.4萬 超越日韓奪下第一"
+    },
+    {
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNenFEQl9XUTU4V01ONmN3X2IydHVnRDJ1QXZMc0FtVGhvNk1RbWE0Vk9EaVB4MkxzS3d4ajhyQ18zTm02SWdPLS1zbk9TNExZUDlxS2VWem1CT3pURHB0eGczbDRqMkRiYmV3ajRoa0U3M0ptSERmZGNfYTVGU3VnakVHLS1jYjFKVkxVeGVQMzZTT0lPTXVNMlgyOUFrYUltcFN2UTd0eWZtczgwYUFKQi1PTnZGS1BQZzdHcWJlNmU0SWdFaFhEcnU2ZTZrTGJLWVdCVzhOUWFjd0tCVWdXdW5fcWhOeEVtQzBJUGoxYlhaVE92WnNtWkstUWJTbnJDeXNaVkdlbElYYVRCUWhpcDRGN084MUF0anBUOTJyTm43MlhVSHlaLS1qeE9aS1NZbE9WclJlcnRJZjJDNHdybVBkU2pGb2pnOWNXOXlDNldTZlgwSUtBUHQxdjBTME1UMk5Xd2V5a3E2Zw?oc=5",
+     "title": "月薪不到4萬元輸日韓 台灣為何成越南移工最大就業市場？"
+    },
+    {
+     "name": "中時新聞網",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81TGZTLUpRWDBFdUNlRWZ3MXViaVdaSzlTTlNFU0Rjd2xxTFdEMExfNjdpX2RObHQwM3ptVlNYSFE0WUVVYjNibGZFOTRjM0tSZE5leU5UR0V1aWlzLW85SndxazVQMGU1bElScnR3?oc=5",
+     "title": "越南移工來台居冠！薪水輸日、韓卻愛台灣真實原因曝光- 生活"
+    },
+    {
+     "name": "ETtoday新聞雲",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PdlZGQ1pIdlEybXFURlJLZkJmZkFxa2ItRVZSYWFKeXBKNUpGT01xSjRqTkZmNERpbW1RYU5CZUVKeVZpRHlyZE8zVHdZZk1DQ0tOVFhxbTZrMUVxTUHSAUtBVV95cUxOcF92VDJRaFFNNVJENXFSNHN1YW51ZnFveHRNb1Vqdm9BZHRGVE5rQV9MNXBoRFhNYllJYVpaTEtTaWR3WHB1eGt5X1k?oc=5",
+     "title": "「越南移工」愛來台灣！薪水輸日、韓卻不去 原因曝光"
+    },
+    {
+     "name": "鏡報",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DM1A2bmR4YUNwekNtTm5GRVI0VE91V1Y4VkRkaTlabFJqQlRpbTdlLVZRY3dTa3kyMkx5dzlGSnQtMG8tcUVxV1ZlaWFGUjZIWGUw?oc=5",
+     "title": "越南移工海外工作首選「台灣」登第一！年收逾6.4萬人 2大關鍵贏過日韓"
+    },
     {
      "name": "自由財經",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Eb0ZhbUY2Q2VMa0tpZUFtck85blJ5S2hqMlkzMEU1OFF4ZldQR2lKdkNqdVpsdEV4YzdtVjhvU2dPeTU4NlFPWHBCRGszaDY1WTFrM1VZSkplRXo5WGNv0gFkQVVfeXFMUFVTcjNuSGQ5S0p0Y0pMQkcwcDRLcnpHdmd1akk4SVliWURaSk8yU3RUcktFODhyODk1QlQwUjFhSHpuX0FYZXQ3aDAybU5zb1FYZ2JfaHhvUE8xcDJBdkptNXh1bg?oc=5",
@@ -98,44 +123,9 @@
      "name": "鏡週刊Mirror Media",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JbnlteUtwWVdXb3ZWdGhZMDZydEgwLTlwV1JlZDZseXFwa3hlQkJlLXo2MVE4ZG5OQnU4VUxDcE1jLVNUb01OazZXUGQ2cE9YQ2FIWEtiSGd6QlE?oc=5",
      "title": "月薪輸日韓相差最高25%！越南移工「最愛來台灣」原因曝光 越媒：非技術勞工達96.3％"
-    },
-    {
-     "name": "ETtoday新聞雲",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PdlZGQ1pIdlEybXFURlJLZkJmZkFxa2ItRVZSYWFKeXBKNUpGT01xSjRqTkZmNERpbW1RYU5CZUVKeVZpRHlyZE8zVHdZZk1DQ0tOVFhxbTZrMUVxTUHSAUtBVV95cUxOcF92VDJRaFFNNVJENXFSNHN1YW51ZnFveHRNb1Vqdm9BZHRGVE5rQV9MNXBoRFhNYllJYVpaTEtTaWR3WHB1eGt5X1k?oc=5",
-     "title": "「越南移工」愛來台灣！薪水輸日、韓卻不去 原因曝光"
-    },
-    {
-     "name": "中時新聞網",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81TGZTLUpRWDBFdUNlRWZ3MXViaVdaSzlTTlNFU0Rjd2xxTFdEMExfNjdpX2RObHQwM3ptVlNYSFE0WUVVYjNibGZFOTRjM0tSZE5leU5UR0V1aWlzLW85SndxazVQMGU1bElScnR3?oc=5",
-     "title": "越南移工來台居冠！薪水輸日、韓卻愛台灣真實原因曝光- 生活"
     }
    ],
-   "score": 43.8
-  },
-  {
-   "title": "花蓮好人會館送冬衣傳愛心 助移工溫暖過冬",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBXZXJ0ZlhDakJNX1dWOTNfZWJRTThrbjFuNFZEWk9GQ1pOYlBkOTFXeXdiZHNFRUVMM0dDeFRGQTctZ0dUa0E?oc=5",
-   "source": "原住民族文化事業基金會",
-   "pubDate": "2026-12-31T11:47:00.000Z",
-   "count": 3,
-   "sources": [
-    {
-     "name": "原住民族文化事業基金會",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBXZXJ0ZlhDakJNX1dWOTNfZWJRTThrbjFuNFZEWk9GQ1pOYlBkOTFXeXdiZHNFRUVMM0dDeFRGQTctZ0dUa0E?oc=5",
-     "title": "花蓮好人會館送冬衣傳愛心 助移工溫暖過冬"
-    },
-    {
-     "name": "公視新聞",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iWWpEUFZqWXZMNFFZeWZUS0FrNkY5NFotdW9FQUQyYnNYck5QTkhUbEJLV3FqOEZIUzl5cUVoQ1NFVU5oU2ZMemdYU1Z3Y1E?oc=5",
-     "title": "花蓮好人會館發放冬衣 預計幫助500名移工過寒冬"
-    },
-    {
-     "name": "Yahoo新聞",
-     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNTDlFYXA1UUlxNHdNb0RxdDIzVWlrSXhBM2FHN2xYZm1ETy1ZdDQ3SUJZV1NxT2hHU0c3NE5kS2UtWmg4TlhweDU1Y2hMNjNsbUdLWWFaUHNsTThwY1U0MUhMczQydUcwb0MydDdPZE0xOGt2YVNkNmw4VWRFdkV1THRiUmpuYk8xNDQzMld2Tm9JcF9NcmRJSFBhUXBIWHlQTlY5TEJPMnNDTzUyTEd4SkNyNG9FMXlOQUNCWmxWNFF2YmJjVHc0a1VwOEpIY1NGclplZjkzTnZwUkhGbEo5UFNWNl9VZzJFMDJyZkR4MTlNcGxDWnUwV252U0ZlbWJabUVvSVFodWZVQTQ4UDRaaHBpaS1GSkwzaVgxeXZ5bm9ubVh2TmVRb3dDX2ZDZ1VYTkhDLUZfMnM2cXVHMFh4Y0c0WF9aRnBR?oc=5",
-     "title": "花蓮好人會館發放冬衣 預計幫助500名移工過寒冬"
-    }
-   ],
-   "score": 31.5
+   "score": 94
   },
   {
    "title": "搶救5天 台南新營移工宿舍火警39歲傷者成功脫離呼吸器",
@@ -160,32 +150,27 @@
      "title": "新營宿舍火警後續｜17名移工已安置，台南啟動居住安全專案"
     }
    ],
-   "score": 31.2
+   "score": 30.2
   },
   {
-   "title": "台南市深化移工與境外生支持網獲「健康城市獎」",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZVnFHTHJjV0xwWDEtaHhOM3BmOEtJUUFjSkFKeFhtSkx0SS1IdmRNc2hDN0N2SHdza1lUdFh4LXJ0RWNSekx1bw?oc=5",
-   "source": "台灣民眾電子報",
-   "pubDate": "2026-12-31T06:25:01.000Z",
-   "count": 3,
+   "title": "外籍生開公車拿33萬補助，台灣勞工有嗎？客運司機荒懶人包：獎金誰能領、出車禍誰賠？",
+   "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQR0VmRWRJcHZIR01QbFRTRV9WSkFNSkxCSElmVmp4RFFQZFNlcWtlSlk2ZU95bkp3bFVObUFReW1COHJRSHBwd2FESmxiQm0wMVJMdFpHa09yS0NCWVpFcHI4R2Y2R2RtQVRCemZtNzd1VzBDV0stM0l5MFVwdHBYckR0TFFtUjhGT0FWZFU0UmRZRS03NzNTYTFmRmhTQlpMT0pvRURvZlVERUMtWEN6Z2pTSzdCNzBfYXRBa3Q5ek84aGthUVRaN1YyTXZ2YjZ6SkRuS1JDX1BQTTlRVGYtNi1DczNDU3I5c0hVUF9RX3RQLXBVOVMxVzVFM3dHZk5sYWV4UGg1M0FwTm9WYWxrUHZ0SjF0LWJwWms1cUdGU3MzbE1VZ3F3YVN1SFFaNnVhQzZrYTZoN3dMejFGdEVHang1a1R0dzRKMUI3dVN2dEhEZlhjMGR0YWdLMVJ0MlN0cHh5cFRMTFg4YTZiQlJCWEt0c2d2djF4aGhPaHktd0NETW92X3VOalY0azJiekpfYlEtR2VBN0J3NldFVDVibGQwMFhvb2hCSXZ0ZlRQcTJYRXpyQnpyY1B2YlRTWS0ydGU0Zy1GUEd6bzBETkZkbDVwV2ZwT1pIajFNQW0xSnFaYVBnZU9nRkc1M1VrZFZySjdV?oc=5",
+   "source": "Yahoo新聞",
+   "pubDate": "2027-01-01T07:41:57.000Z",
+   "count": 2,
    "sources": [
     {
-     "name": "台灣民眾電子報",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZVnFHTHJjV0xwWDEtaHhOM3BmOEtJUUFjSkFKeFhtSkx0SS1IdmRNc2hDN0N2SHdza1lUdFh4LXJ0RWNSekx1bw?oc=5",
-     "title": "台南市深化移工與境外生支持網獲「健康城市獎」"
+     "name": "Yahoo新聞",
+     "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQR0VmRWRJcHZIR01QbFRTRV9WSkFNSkxCSElmVmp4RFFQZFNlcWtlSlk2ZU95bkp3bFVObUFReW1COHJRSHBwd2FESmxiQm0wMVJMdFpHa09yS0NCWVpFcHI4R2Y2R2RtQVRCemZtNzd1VzBDV0stM0l5MFVwdHBYckR0TFFtUjhGT0FWZFU0UmRZRS03NzNTYTFmRmhTQlpMT0pvRURvZlVERUMtWEN6Z2pTSzdCNzBfYXRBa3Q5ek84aGthUVRaN1YyTXZ2YjZ6SkRuS1JDX1BQTTlRVGYtNi1DczNDU3I5c0hVUF9RX3RQLXBVOVMxVzVFM3dHZk5sYWV4UGg1M0FwTm9WYWxrUHZ0SjF0LWJwWms1cUdGU3MzbE1VZ3F3YVN1SFFaNnVhQzZrYTZoN3dMejFGdEVHang1a1R0dzRKMUI3dVN2dEhEZlhjMGR0YWdLMVJ0MlN0cHh5cFRMTFg4YTZiQlJCWEt0c2d2djF4aGhPaHktd0NETW92X3VOalY0azJiekpfYlEtR2VBN0J3NldFVDVibGQwMFhvb2hCSXZ0ZlRQcTJYRXpyQnpyY1B2YlRTWS0ydGU0Zy1GUEd6bzBETkZkbDVwV2ZwT1pIajFNQW0xSnFaYVBnZU9nRkc1M1VrZFZySjdV?oc=5",
+     "title": "外籍生開公車拿33萬補助，台灣勞工有嗎？客運司機荒懶人包：獎金誰能領、出車禍誰賠？"
     },
     {
-     "name": "中華新聞雲／中華日報",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OTmE1RjQwMncyREd1SW1jSEhWcG1fS095NE9rZHZEd2VVSlMxdUxYc3V2bGl1UGwtUk5uVkxvQkVHTXdkUlRYaXAxd1NUc2YxX3c?oc=5",
-     "title": "南市勞工局跨域守護移工與境外生 榮獲健康平等獎肯定"
-    },
-    {
-     "name": "LINE TODAY",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zUHZCMDRvYXhpRkdzU29NR2dLU3ZqTU9EMDBNV0hlNzRxdGY3Z3doS3h0OUNTbE9wdzRxSktIRlg5djkwMmZBLUxLUWlIQk9ZeWtrdFJR?oc=5",
-     "title": "南市勞工局跨域守護移工與境外生 榮獲健康平等獎肯定"
+     "name": "台灣事實查核中心",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWjBJS3RXenVDLWg0UmpQMHZrRlV5QUJSU2xELWRmQ1FTYlItZm5nT1J5ZUF3T1VzVk1XQ1FyZkxocmJSNUVkU2JNcWFIS2tNQURxVUpMX3BmZWhZbmFEcnN1NlAtVnQwb19CN3F2amtyMzhha3pTbWQ1WVFUT0JqNVhYZlJHQ1g0Ml90a251UQ?oc=5",
+     "title": "外籍生當公車司機可領33萬元？桃園計畫本國勞工早已納入，補助更高"
     }
    ],
-   "score": 30.6
+   "score": 23.8
   },
   {
    "title": "日本宮崎縣要監視外籍居民生活？新知事拋構想 網批赤裸裸的歧視",
@@ -205,7 +190,27 @@
      "title": "日本宮崎新知事擬設「外國人生活監視員」 挨批赤裸裸歧視"
     }
    ],
-   "score": 20.6
+   "score": 20
+  },
+  {
+   "title": "台南市深化移工與境外生支持網獲「健康城市獎」",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZVnFHTHJjV0xwWDEtaHhOM3BmOEtJUUFjSkFKeFhtSkx0SS1IdmRNc2hDN0N2SHdza1lUdFh4LXJ0RWNSekx1bw?oc=5",
+   "source": "台灣民眾電子報",
+   "pubDate": "2026-12-31T06:06:25.000Z",
+   "count": 2,
+   "sources": [
+    {
+     "name": "台灣民眾電子報",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZVnFHTHJjV0xwWDEtaHhOM3BmOEtJUUFjSkFKeFhtSkx0SS1IdmRNc2hDN0N2SHdza1lUdFh4LXJ0RWNSekx1bw?oc=5",
+     "title": "台南市深化移工與境外生支持網獲「健康城市獎」"
+    },
+    {
+     "name": "中華新聞雲／中華日報",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OTmE1RjQwMncyREd1SW1jSEhWcG1fS095NE9rZHZEd2VVSlMxdUxYc3V2bGl1UGwtUk5uVkxvQkVHTXdkUlRYaXAxd1NUc2YxX3c?oc=5",
+     "title": "南市勞工局跨域守護移工與境外生 榮獲健康平等獎肯定"
+    }
+   ],
+   "score": 20
   },
   {
    "title": "移工收容案15人遭起訴，法院發現不同聲請書竟寫著同一名具保人",
@@ -268,24 +273,19 @@
    "score": 20
   },
   {
-   "title": "6家企業暖心相挺！苗栗醫院舊宿舍修繕煥新生 改善外籍照護夥伴居住環境 移工親手烹調越南家鄉味致謝",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hWk1TOGxtV1lNZ1Q5bjNqbEdTME5yNFNzQzNfZ3dhSC1pVGNVZVlFSExzNGpHemliSjJZWFBzTElaRnJ2MTJuSGVKQ2dLcFh1UEgxMUFFckxOZG5qZThSQnpCNVJidUVadXpTS1FB?oc=5",
-   "source": "元丰傳媒",
-   "pubDate": "2026-12-29T16:46:38.000Z",
-   "count": 2,
+   "title": "跨年酒未退！移工騎車「打左燈向右偏」一吹0.31下場GG",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lNGFnNjFWSE5STDVUaXhPdllpMzRaN2JtTDlDMlAzM0xWd1BkbTFfZlEtM2hkT29tdVllaE81VTduUjc2VVRxdmJ2NWc?oc=5",
+   "source": "桃園電子報",
+   "pubDate": "2027-01-01T06:52:29.000Z",
+   "count": 1,
    "sources": [
     {
-     "name": "元丰傳媒",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hWk1TOGxtV1lNZ1Q5bjNqbEdTME5yNFNzQzNfZ3dhSC1pVGNVZVlFSExzNGpHemliSjJZWFBzTElaRnJ2MTJuSGVKQ2dLcFh1UEgxMUFFckxOZG5qZThSQnpCNVJidUVadXpTS1FB?oc=5",
-     "title": "6家企業暖心相挺！苗栗醫院舊宿舍修繕煥新生 改善外籍照護夥伴居住環境 移工親手烹調越南家鄉味致謝"
-    },
-    {
-     "name": "蕃新聞",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZWjBBSnJYUkRtb1BZek51UXVUZUFPMUprNzNKbGJvMkFZYVJFYzBhemlBdFd3RFk5VEdtejQtMWZ0TjA4ZWRNRHdtcDFuNXpwZ1E?oc=5",
-     "title": "苗栗醫院舊宿舍修繕煥新生 改善外籍照護夥伴居住環境 移工親手烹調越南家鄉味致謝"
+     "name": "桃園電子報",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lNGFnNjFWSE5STDVUaXhPdllpMzRaN2JtTDlDMlAzM0xWd1BkbTFfZlEtM2hkT29tdVllaE81VTduUjc2VVRxdmJ2NWc?oc=5",
+     "title": "跨年酒未退！移工騎車「打左燈向右偏」一吹0.31下場GG"
     }
    ],
-   "score": 20
+   "score": 13.7
   }
  ],
  "errors": []
