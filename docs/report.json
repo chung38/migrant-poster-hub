@@ -1,30 +1,20 @@
 {
- "startedAt": "2027-01-01T02:51:45.047Z",
- "finishedAt": "2027-01-01T02:53:50.527Z",
+ "startedAt": "2027-01-02T02:44:22.636Z",
+ "finishedAt": "2027-01-02T02:44:49.015Z",
  "sources": [
   {
    "id": "wda-file",
    "name": "勞動力發展署 跨國勞動力權益維護資訊網－宣導品",
    "agency": "勞動部",
    "ok": true,
-   "newItems": [
-    "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－中文版",
-    "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－印尼文版",
-    "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－泰文版",
-    "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－英文版",
-    "LINE@移點通-外籍家庭看護工補充訓練-多國語版本－越南文版",
-    "LINE@移點通-【2027新年快樂！】-多國語言版－中文版",
-    "LINE@移點通-【2027新年快樂！】-多國語言版－印尼文版",
-    "LINE@移點通-【2027新年快樂！】-多國語言版－泰文版",
-    "LINE@移點通-【2027新年快樂！】-多國語言版－英文版",
-    "LINE@移點通-【2027新年快樂！】-多國語言版－越南文版",
-    "LINE@移點通-【2027新年快樂！】-多國語言版－雇主版",
-    "LINE@移點通-【2027新年快樂！】-多國語言版－【2027新年快樂！】－節慶"
+   "newItems": [],
+   "errors": [
+    "列表上一筆都沒抓到，來源網站可能改版或暫時連不上，請檢查"
    ],
-   "errors": [],
-   "listedDetails": 15,
-   "fetchedDetails": 2,
-   "newCount": 12
+   "listedDetails": 0,
+   "fetchedDetails": 0,
+   "warn": true,
+   "newCount": 0
   },
   {
    "id": "motc-168-vi",
@@ -85,11 +75,11 @@
    "id": "fda-promo",
    "name": "食品藥物管理署 文宣品下載（只收多國語／反毒）",
    "agency": "衛福部",
-   "ok": false,
+   "ok": true,
    "newItems": [],
-   "errors": [
-    "列表頁讀取失敗：fetch failed (UND_ERR_SOCKET)"
-   ],
+   "errors": [],
+   "listedDetails": 10,
+   "fetchedDetails": 0,
    "newCount": 0
   },
   {
