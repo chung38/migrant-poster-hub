@@ -1,7 +1,14 @@
 {
- "checkedAt": "2027-01-02T02:45:01.489Z",
+ "checkedAt": "2027-01-02T08:24:56.960Z",
  "days": 60,
  "items": [
+  {
+   "topic": "最低工資",
+   "title": "2027最低工資今天調升！月薪30,900元、時薪205元，元旦後如何核對自己的薪水？",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxWjNJSVFpZEVqcU15d21BQzc0Vmlaa1pjWlNTUHJVb1A4c2FWa1NKdjlzelhacjJNc0kwdnZLZ1g3WElyX2dnREluWmJTalJVYk1yUllfWjdtaU1qdXfSAWNBVV95cUxOSnprcDEzaW1jY3VRenc4VmFObTJlOEJsV2VnMlJONlRQNWJxelV4ckx5amF6a0EtTFlTUEdkWGxqYTlPSGM1cDBIanRNWGlrTlhWZ0ZRRk5mYWtwZm1NTmtQTms?oc=5",
+   "source": "vocus",
+   "pubDate": "2027-01-01T12:00:25.000Z"
+  },
   {
    "topic": "最低工資",
    "title": "【元旦新制】勞動部元旦新制20項上路一次看 最低工資調至30900元！",
@@ -81,13 +88,6 @@
   },
   {
    "topic": "最低工資",
-   "title": "最低工資調漲外送員加薪 foodpanda、Uber Eats調升每單基本報酬",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BWHRhSTJvbl9DV3pGcEd2MUQtRmdhYjUxZ2l6ZWw5aElXSml1YWt4enRIUE5iOTI1eUdkbjB5clNLeU9uQVlwNTltTU1aSWwwY2Vka09B?oc=5",
-   "source": "LINE TODAY",
-   "pubDate": "2026-12-24T09:53:12.000Z"
-  },
-  {
-   "topic": "最低工資",
    "title": "圖解》2027上班族薪水有變！最低工資漲1400元、勞健保費也調整，6 種月薪實領多少一次看",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rZ3RfRmhqX2NVYXk5OTdOQng2Unh5cjdseURIa1E5Zmllak9MakktN3piVnc0N0dUVW5ZLWwzeEo3Z2hrcFBLVFZ6SjMzZFdG?oc=5",
    "source": "風傳媒",
@@ -102,10 +102,10 @@
   },
   {
    "topic": "最低工資",
-   "title": "圖解》2027元旦新制懶人包！最低工資漲至3萬900元、勞保費調漲，薪資、健保、育兒、 放假新規一次看",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54VGFWbElqRTFHRW9GWGNiczhEQlZJRzlQX2RxZWduOHltbXdrSWt4anduVFlpN3BMMGxINlNGY3ZsTkdwNU9ocGZCd2tyeWpE?oc=5",
-   "source": "風傳媒",
-   "pubDate": "2026-12-24T06:25:00.000Z"
+   "title": "最低工資調漲外送員加薪foodpanda、Uber Eats調升每單基本報酬",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BWHRhSTJvbl9DV3pGcEd2MUQtRmdhYjUxZ2l6ZWw5aElXSml1YWt4enRIUE5iOTI1eUdkbjB5clNLeU9uQVlwNTltTU1aSWwwY2Vka09B?oc=5",
+   "source": "LINE TODAY",
+   "pubDate": "2026-12-24T08:00:00.000Z"
   }
  ],
  "errors": []
