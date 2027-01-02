@@ -1,67 +1,27 @@
 {
  "lists": {
   "vn": {
-   "at": "2027-01-02T06:00:06.789Z",
+   "at": "2027-01-02T16:53:50.034Z",
    "list": [
+    {
+     "url": "https://cn.sggp.org.vn/%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F-%E5%A4%A7%E5%8B%92%E6%B8%B8%E5%AE%A2%E7%BB%9C%E7%BB%8E%E4%B8%8D%E7%BB%9D-post148591.html",
+     "title": "元旦假期 大勒遊客絡繹不絕",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/1%E6%9C%882%E6%97%A5%E8%B6%8A%E5%8D%97%E5%85%A8%E5%9B%BD%E5%8F%91%E7%94%9F51%E8%B5%B7%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E9%80%A0%E6%88%9026%E4%BA%BA%E6%AD%BB%E4%BA%A1-post148593.html",
+     "title": "月2日，越南全國發生51起交通事故，造成26人死亡",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
     {
      "url": "https://cn.sggp.org.vn/%E5%A2%9E%E5%80%BC%E7%A8%8E%E6%81%A2%E5%A4%8D%E8%87%B310%E5%8A%AA%E5%8A%9B%E7%A8%B3%E5%AE%9A%E6%98%A5%E8%8A%82%E5%89%8D%E7%89%A9%E4%BB%B7-post148563.html",
      "title": "增值稅恢復至10%：努力穩定春節前物價",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%9B%9E%E5%BA%94%E7%BE%8E%E5%9B%BD%E5%AF%B9%E8%BF%9B%E5%8F%A3%E4%B9%98%E7%94%A8%E8%BD%A6%E5%8F%8A%E6%B1%BD%E8%BD%A6%E9%9B%B6%E9%83%A8%E4%BB%B6%E5%8A%A0%E5%BE%8135%E5%85%B3%E7%A8%8E-post148564.html",
-     "title": "加拿大回應美國對進口乘用車及汽車零部件加徵35%關稅",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/2027%E5%B9%B4%E4%B8%81%E6%9C%AA%E6%98%A5%E8%8A%82%E9%98%AE%E6%83%A0%E8%8A%B1%E8%A1%97%E5%B1%95%E7%8E%B0%E5%9F%8E%E5%B8%82%E5%8F%91%E5%B1%95%E6%96%B0%E8%B2%8C-post148537.html",
-     "title": "2027年丁未春節阮惠花街：展現城市發展新貌",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E8%87%AA2027%E5%B9%B41%E6%9C%881%E6%97%A5%E8%B5%B7%E7%BB%A7%E7%BB%AD%E5%85%8D%E5%BE%81%E6%88%90%E5%93%81%E6%B2%B9%E7%8E%AF%E4%BF%9D%E7%A8%8E%E5%8F%8A%E9%83%A8%E5%88%86%E8%BF%9B%E5%8F%A3%E7%A8%8E-post148522.html",
-     "title": "越南自2027年1月1日起繼續免徵成品油環保稅及部分進口稅",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E4%BA%A4%E8%AD%A6%E5%BD%BB%E5%A4%9C%E5%80%BC%E5%AE%88%E7%96%8F%E5%AF%BC%E4%BA%A4%E9%80%9A-post148529.html",
-     "title": "交警徹夜值守疏導交通",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E5%96%9C%E8%BF%8E2027%E6%96%B0%E5%B9%B4-post148520.html",
-     "title": "喜迎2027新年",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/apec-2027%E4%B8%BA%E6%B5%B7%E5%A4%96%E8%B6%8A%E5%8D%97%E4%BA%BA%E5%8A%9B%E9%87%8F%E5%BE%97%E5%88%B0%E5%8F%91%E6%8C%A5%E6%8B%93%E5%B1%95%E6%9B%B4%E5%A4%9A%E7%A9%BA%E9%97%B4-post148556.html",
-     "title": "APEC 2027：為海外越南人力量得到發揮拓展更多空間",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E8%A1%97%E5%A4%B4%E5%B7%B7%E5%B0%BE%E6%8D%A2%E6%96%B0%E8%A3%85%E8%BF%8E%E6%96%B0%E5%B9%B4-post148547.html",
-     "title": "胡志明市街頭巷尾換新裝迎新年",
      "date": null,
      "cat": "",
      "hot": false,
@@ -108,6 +68,22 @@
      "source": "西貢解放日報（華文版）"
     },
     {
+     "url": "https://cn.sggp.org.vn/%E5%85%A8%E7%90%83%E8%B6%8A%E5%8D%97ai%E4%B8%93%E5%AE%B6%E7%BD%91%E7%BB%9C2027%E5%B9%B4%E5%B8%83%E5%B1%80%E6%95%99%E5%AD%A6%E6%8C%87%E5%AF%BC%E7%A0%94%E7%A9%B6%E7%94%9F%E5%92%8C%E9%87%8D%E7%82%B9%E4%BB%BB%E5%8A%A1-post148588.html",
+     "title": "全球越南AI專家網絡2027年佈局：教學、指導研究生和重點任務",
+     "date": null,
+     "cat": "",
+     "hot": true,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E7%BB%8F%E5%B8%B8%E6%A3%80%E6%9F%A5%E5%B9%B6%E7%BA%A0%E6%AD%A3%E5%85%9A%E6%97%97%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B5-post148587.html",
+     "title": "經常檢查並糾正黨旗使用情況",
+     "date": null,
+     "cat": "",
+     "hot": true,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
      "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%B8%8E%E4%B8%AD%E5%9B%BD%E9%A6%99%E6%B8%AF%E6%BE%B3%E9%97%A8%E6%8B%93%E5%B1%95%E6%96%87%E5%8C%96%E4%BA%A7%E4%B8%9A%E6%97%85%E6%B8%B8%E5%8F%8A%E6%BC%94%E8%89%BA%E5%90%88%E4%BD%9C-post148572.html",
      "title": "越南與中國香港、澳門拓展文化產業、旅遊及演藝合作",
      "date": null,
@@ -118,22 +94,6 @@
     {
      "url": "https://cn.sggp.org.vn/art%E5%8D%8F%E5%AE%9A%E8%BF%9B%E4%B8%80%E6%AD%A5%E6%8B%93%E5%B1%95%E5%87%BA%E5%8F%A3%E6%9C%BA%E9%81%87-post148566.html",
      "title": "ART協定進一步拓展出口機遇",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E8%B6%8A%E5%8D%97%E4%BD%93%E8%82%B2%E6%96%B0%E5%8A%A8%E5%8A%9B%E6%96%B0%E4%BF%A1%E5%BF%83-post148561.html",
-     "title": "越南體育：新動力，新信心",
-     "date": null,
-     "cat": "",
-     "hot": true,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E5%80%9F%E5%8A%A9%E5%9B%BD%E9%99%85%E5%A5%96%E9%A1%B9%E4%B8%BA%E8%B6%8A%E5%8D%97%E6%97%85%E6%B8%B8%E4%B8%9A%E5%A1%91%E9%80%A0%E6%96%B0%E5%8A%A8%E8%83%BD-post148545.html",
-     "title": "藉助國際獎項為越南旅遊業塑造新動能",
      "date": null,
      "cat": "",
      "hot": true,
@@ -156,24 +116,64 @@
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E9%95%BF%E9%9D%92%E6%96%87%E8%89%BA%E4%BF%B1%E4%B9%90%E9%83%A82027%E5%B9%B4%E8%BF%8E%E6%98%A5%E6%99%9A%E4%BC%9A-post148562.html",
-     "title": "長青文藝俱樂部2027年迎春晚會",
+     "url": "https://cn.sggp.org.vn/%E5%90%8C%E5%A5%88%E5%B8%82%E7%A6%84%E5%AE%81%E5%9D%8A%E5%8D%8E%E4%BA%BA%E7%9B%B8%E6%B5%8E%E4%BC%9A%E6%96%B0%E6%98%A5%E8%81%94%E6%AC%A2%E4%BC%9A-post148582.html",
+     "title": "同奈市祿寧坊華人相濟會新春聯歡會",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E4%B8%90%E5%AF%86-%E6%B0%8F%E6%A7%90%E6%B8%AF%E5%8C%BA%E8%BF%8E%E6%9D%A52027%E5%B9%B4%E9%A6%96%E6%89%B9%E5%86%B2%E5%B9%B4%E5%96%9C%E5%A4%A7%E5%9E%8B%E9%9B%86%E8%A3%85%E7%AE%B1%E8%88%B9-post148570.html",
-     "title": "丐密-氏槐港區迎來2027年首批\"沖年喜\"大型集裝箱船",
+     "url": "https://cn.sggp.org.vn/%E7%99%BE%E5%B9%B4%E6%89%8B%E5%B7%A5%E8%89%BA%E6%9D%91%E5%80%9F%E5%8A%9B%E4%B9%A1%E6%9D%91%E6%97%85%E6%B8%B8%E6%8E%A2%E7%B4%A2%E5%8F%91%E5%B1%95%E6%96%B0%E8%B7%AF%E5%BE%84-post148585.html",
+     "title": "百年手工藝村借力鄉村旅遊探索發展新路徑",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E5%8D%8E%E5%B0%94%E8%A1%97%E8%AD%A6%E7%A4%BA%E5%93%AA%E4%BA%9B%E5%9B%A0%E7%B4%A0%E5%8F%AF%E8%83%BD%E6%90%85%E4%B9%B12027%E5%B9%B4%E7%BB%8F%E6%B5%8E-post148568.html",
-     "title": "華爾街警示哪些因素可能攪亂2027年經濟？",
+     "url": "https://cn.sggp.org.vn/%E5%AF%BB%E5%91%B3%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E8%A1%97%E5%A4%B4%E7%9A%84%E8%B6%8A%E5%8D%97%E9%9D%A2%E5%8C%85-post148592.html",
+     "title": "尋味澳大利亞街頭的越南面包",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E6%B5%B7%E9%98%B2%E5%B8%822027%E5%B9%B4%E7%9E%84%E5%87%8642%E4%BA%BF%E7%BE%8E%E5%85%83%E5%A4%96%E8%B5%84-%E4%BC%98%E5%85%88%E5%B8%83%E5%B1%80%E5%8D%8A%E5%AF%BC%E4%BD%93%E4%B8%8E%E6%96%B0%E8%83%BD%E6%BA%90-post148584.html",
+     "title": "海防市2027年瞄準42億美元外資 優先佈局半導體與新能源",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%AF%8C%E5%9B%BDapec%E5%A4%A7%E5%B7%A5%E5%9C%BA%E8%BF%9B%E5%85%A5-%E5%85%A8%E5%8A%9B%E5%86%B2%E5%88%BA%E9%98%B6%E6%AE%B5-post148580.html",
+     "title": "富國APEC大工場進入 “全力衝刺”階段",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%90%84%E5%A4%A7%E6%B8%B8%E4%B9%90%E8%B4%AD%E7%89%A9%E5%9C%BA%E6%89%80%E8%8A%82%E6%97%A5%E6%9C%9F%E9%97%B4%E4%BA%BA%E6%BD%AE%E7%86%99%E6%94%98-post148581.html",
+     "title": "胡志明市各大遊樂、購物場所節日期間人潮熙攘",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%8F%8A%E6%97%B6%E8%90%A5%E6%95%91%E9%95%BF%E6%B2%99%E6%B5%B7%E5%9F%9F%E4%B8%80%E8%89%98%E8%B5%B7%E7%81%AB%E6%B8%94%E8%88%B9%E4%B8%8A%E7%9A%8416%E5%90%8D%E6%B8%94%E6%B0%91-post148574.html",
+     "title": "及時營救長沙海域一艘起火漁船上的16名漁民",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/%E5%8C%97%E9%83%A8%E4%BB%8A%E6%99%9A%E8%B5%B7%E4%B8%A5%E5%AF%92-%E5%8D%97%E9%83%A8%E5%91%A8%E6%9C%AB%E7%82%8E%E7%83%AD-post148577.html",
+     "title": "北部今晚起嚴寒 南部週末炎熱",
      "date": null,
      "cat": "",
      "hot": false,
@@ -188,8 +188,8 @@
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E5%AF%8C%E5%9B%BD%E7%8B%AC%E5%85%B7%E7%89%B9%E8%89%B2%E7%9A%84%E6%B5%B7%E6%B4%8B%E5%B2%9B%E5%B1%BF%E6%96%87%E5%8C%96-post148540.html",
-     "title": "富國：獨具特色的海洋島嶼文化",
+     "url": "https://cn.sggp.org.vn/%E5%85%83%E6%97%A6%E9%A6%96%E6%97%A5-%E8%A5%BF%E5%8C%BA%E5%A4%9A%E6%9D%A1%E9%81%93%E8%B7%AF%E5%87%BA%E7%8E%B0%E6%8B%A5%E5%A0%B5-post148543.html",
+     "title": "元旦首日 西區多條道路出現擁堵",
      "date": null,
      "cat": "",
      "hot": false,
@@ -204,40 +204,40 @@
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E5%85%83%E6%97%A6%E9%A6%96%E6%97%A5-%E8%A5%BF%E5%8C%BA%E5%A4%9A%E6%9D%A1%E9%81%93%E8%B7%AF%E5%87%BA%E7%8E%B0%E6%8B%A5%E5%A0%B5-post148543.html",
-     "title": "元旦首日 西區多條道路出現擁堵",
+     "url": "https://cn.sggp.org.vn/2027%E8%B6%8A%E5%8D%97apec%E5%B9%B4%E8%B6%8A%E5%8D%97%E6%8F%90%E5%87%BA%E4%B8%89%E5%A4%A7%E4%BC%98%E5%85%88%E4%BA%8B%E9%A1%B9-post148559.html",
+     "title": "2027越南APEC年：越南提出三大優先事項",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/1%E6%9C%881%E6%97%A5%E5%A4%A9%E6%B0%94%E9%A2%84%E6%8A%A5%E5%8D%97%E9%83%A8%E5%A4%9C%E9%97%B4%E5%87%89%E7%88%BD-%E7%99%BD%E5%A4%A9%E6%99%B4%E6%9C%97-post148515.html",
-     "title": "月1日天氣預報：南部夜間涼爽 白天晴朗",
+     "url": "https://cn.sggp.org.vn/%E5%91%BC%E5%90%B8%E8%A3%85%E7%BD%AE%E5%8A%A9%E6%BD%9C%E6%B0%B4%E6%9B%B4%E6%8C%81%E4%B9%85-post148571.html",
+     "title": "呼吸裝置助潛水更持久",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E8%87%AA2027%E5%B9%B41%E6%9C%881%E6%97%A5%E9%9B%B6%E6%97%B6%E8%B5%B7%E7%87%83%E6%B2%B9%E5%94%AE%E4%BB%B7%E6%AF%8F%E5%85%AC%E5%8D%87%E4%B8%8A%E6%B6%A81760%E8%87%B32152%E5%85%83-post148496.html",
-     "title": "自2027年1月1日零時起，燃油售價每公升上漲1760至2152元",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "西貢解放日報（華文版）"
-    },
-    {
-     "url": "https://cn.sggp.org.vn/%E6%8E%A8%E5%8A%A8%E8%B6%8A%E8%80%81%E7%89%B9%E6%AE%8A%E5%85%B3%E7%B3%BB%E8%BF%88%E5%85%A5%E6%95%B0%E5%AD%97%E6%97%B6%E4%BB%A3-post148523.html",
-     "title": "推動越老特殊關係邁入數字時代",
+     "url": "https://cn.sggp.org.vn/%E9%9D%92%E5%B9%B4%E9%80%A0%E8%B0%A321%E4%BA%BA%E6%8C%81%E5%87%B6%E5%99%A8%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%E7%97%85%E9%81%AD%E7%BE%81%E6%8A%BC-post148549.html",
+     "title": "青年造謠21人持兇器傳播艾滋病遭羈押",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "西貢解放日報（華文版）"
     },
     {
-     "url": "https://cn.sggp.org.vn/%E6%9C%9F%E5%BE%85%E8%83%A1%E5%BF%97%E6%98%8E%E5%B8%82%E5%AE%9E%E7%8E%B0%E7%AA%81%E7%A0%B4-%E6%8F%90%E5%8D%87%E6%B0%91%E4%BC%97%E7%94%9F%E6%B4%BB%E8%B4%A8%E9%87%8F-post148541.html",
-     "title": "期待胡志明市實現突破 提升民眾生活質量",
+     "url": "https://cn.sggp.org.vn/%E7%BB%B4%E6%8C%81%E8%B4%A7%E8%BD%A6%E5%8F%B8%E6%9C%BA%E8%82%87%E4%BA%8B%E8%87%B414%E5%B2%81%E5%A5%B3%E5%AD%A6%E7%94%9F%E6%AD%BB%E4%BA%A1%E6%A1%88%E5%88%9D%E5%AE%A1%E5%88%A4%E5%86%B3-post148498.html",
+     "title": "維持貨車司機肇事致14歲女學生死亡案初審判決",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "西貢解放日報（華文版）"
+    },
+    {
+     "url": "https://cn.sggp.org.vn/facebook%E8%B4%A6%E5%8F%B7tan-nguyen%E6%8C%81%E6%9C%89%E4%BA%BA%E8%A2%AB%E6%9A%82%E6%97%B6%E6%8B%98%E6%8A%BC-post148481.html",
+     "title": "Facebook賬號“Tần Nguyễn”持有人被暫時拘押",
      "date": null,
      "cat": "",
      "hot": false,
@@ -246,7 +246,7 @@
    ]
   },
   "vn2": {
-   "at": "2027-01-02T06:00:06.789Z",
+   "at": "2027-01-02T16:53:50.034Z",
    "list": [
     {
      "url": "https://zh.vietnamplus.vn/article-post273353.vnp",
@@ -254,30 +254,6 @@
      "date": null,
      "cat": "",
      "hot": true,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273264.vnp",
-     "title": "山羅省完成邊境鄉學校建設項目",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273147.vnp",
-     "title": "越南政府總理黎明興參訪在華越南學校紀念館",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273370.vnp",
-     "title": "2027年順化節活動安排公佈 再現阮朝新年頒歷儀式",
-     "date": null,
-     "cat": "",
-     "hot": false,
      "source": "越通社（華文）"
     },
     {
@@ -289,16 +265,24 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273368.vnp",
-     "title": "喜迎2027年首批遊客，開啟新年旅遊熱潮",
+     "url": "https://zh.vietnamplus.vn/article-post273384.vnp",
+     "title": "新年伊始，踏上廣義省芒登品嚐精品咖啡",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273366.vnp",
-     "title": "莫南人在廣義省森林間喜迎2027新年",
+     "url": "https://zh.vietnamplus.vn/article-post273386.vnp",
+     "title": "中東衝突：越南各航空公司未運營飛經以色列和伊朗領空的航線",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273376.vnp",
+     "title": "旅瑞越南僑胞願與國家發展事業並肩同行",
      "date": null,
      "cat": "",
      "hot": false,
@@ -307,30 +291,6 @@
     {
      "url": "https://zh.vietnamplus.vn/article-post273310.vnp",
      "title": "河內郊區將迎來精彩紛呈的2027新年倒計時活動",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273348.vnp",
-     "title": "越南自2027年1月1日起繼續免徵成品油環保稅及部分進口稅",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273332.vnp",
-     "title": "胡志明市吸收100億美元僑匯",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273316.vnp",
-     "title": "胡志明市迎接2027年新年：精彩活動帶旺節日旅遊",
      "date": null,
      "cat": "",
      "hot": false,
@@ -353,6 +313,14 @@
      "source": "越通社（華文）"
     },
     {
+     "url": "https://zh.vietnamplus.vn/article-post273280.vnp",
+     "title": "越南科技部發行2027 丁未年賀年專用郵票",
+     "date": null,
+     "cat": "",
+     "hot": true,
+     "source": "越通社（華文）"
+    },
+    {
      "url": "https://zh.vietnamplus.vn/article-post273186.vnp",
      "title": "2027年胡志明市力爭引資45億美元",
      "date": null,
@@ -361,16 +329,16 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post272896.vnp",
-     "title": "河內近7.6萬億越盾人工智能技術綜合體動工建設",
+     "url": "https://zh.vietnamplus.vn/article-post272906.vnp",
+     "title": "越南老街—中國紅河國際自行車賽：深化雙方友誼與合作",
      "date": null,
      "cat": "",
      "hot": true,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post272906.vnp",
-     "title": "越南老街—中國紅河國際自行車賽：深化雙方友誼與合作",
+     "url": "https://zh.vietnamplus.vn/article-post272896.vnp",
+     "title": "河內近7.6萬億越盾人工智能技術綜合體動工建設",
      "date": null,
      "cat": "",
      "hot": true,
@@ -393,22 +361,6 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273328.vnp",
-     "title": "2027越南APEC年：越南提出三大優先事項",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273356.vnp",
-     "title": "期待胡志明市實現突破 提升民眾生活質量",
-     "date": null,
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
      "url": "https://zh.vietnamplus.vn/article-post273372.vnp",
      "title": "在校園中喚醒文化保護意識：寧平省將高蹺藝術引入課堂",
      "date": null,
@@ -425,8 +377,48 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273291.vnp",
-     "title": "越南與中國香港、澳門拓展文化產業、旅遊及演藝合作",
+     "url": "https://zh.vietnamplus.vn/article-post273375.vnp",
+     "title": "2027 APEC“越南年”：推動包容性增長，提升婦女經濟權能",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273328.vnp",
+     "title": "2027越南APEC年：越南提出三大優先事項",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273261.vnp",
+     "title": "百年手工藝村借力鄉村旅遊探索發展新路徑",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273388.vnp",
+     "title": "☕️ 越通社新聞下午茶（2027.1.2）",
+     "date": "2027-01-02",
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273387.vnp",
+     "title": "尋味澳大利亞街頭的越南面包",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273385.vnp",
+     "title": "全球越南AI專家網絡2027年佈局：教學、指導研究生和重點任務",
      "date": null,
      "cat": "",
      "hot": false,
@@ -449,32 +441,40 @@
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273364.vnp",
-     "title": "小丑巨星大衛·拉里伯來越南演出",
+     "url": "https://zh.vietnamplus.vn/article-post273381.vnp",
+     "title": "2027 APEC“越南年”：推動外國投資者與越南企業對接",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273365.vnp",
-     "title": "☕️ 越通社新聞下午茶（2027.1.1）",
-     "date": "2027-01-01",
-     "cat": "",
-     "hot": false,
-     "source": "越通社（華文）"
-    },
-    {
-     "url": "https://zh.vietnamplus.vn/article-post273360.vnp",
-     "title": "印度海岸警衛隊巡邏艦對胡志明市進行友好訪問",
+     "url": "https://zh.vietnamplus.vn/article-post273382.vnp",
+     "title": "越南羅非魚迎來出口突破機會",
      "date": null,
      "cat": "",
      "hot": false,
      "source": "越通社（華文）"
     },
     {
-     "url": "https://zh.vietnamplus.vn/article-post273361.vnp",
-     "title": "阿根廷共產黨領導人：越南在國際論壇上的發言權日益增強",
+     "url": "https://zh.vietnamplus.vn/article-post273380.vnp",
+     "title": "2027 APEC“越南年”：推動金融連接與地區經濟合作",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273377.vnp",
+     "title": "“芒登——春色匯聚”文化旅遊周開幕",
+     "date": null,
+     "cat": "",
+     "hot": false,
+     "source": "越通社（華文）"
+    },
+    {
+     "url": "https://zh.vietnamplus.vn/article-post273374.vnp",
+     "title": "海防市2027年瞄準42億美元外資 優先佈局半導體與新能源",
      "date": null,
      "cat": "",
      "hot": false,
@@ -491,84 +491,76 @@
    ]
   },
   "ph": {
-   "at": "2027-01-02T06:00:06.789Z",
+   "at": "2027-01-02T16:53:50.034Z",
    "list": [
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210799.shtml",
-     "title": "油價料漲1.80披索 柴油或跌1.80披索",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210833.shtml",
+     "title": "菲駐以使館暫停運作 對僑民發布安全提醒",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210797.shtml",
-     "title": "小馬籲新年團結互助 蘇道誓不當小馬負擔",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210827.shtml",
+     "title": "菲兩大航司暫停中東航班",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210795.shtml",
-     "title": "新年狂歡慶祝活動後 大岷區空氣質量達「緊急」級別",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210834.shtml",
+     "title": "美伊重燃戰火 暫不影響菲石油供應",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210800.shtml",
-     "title": "當局突襲納卯3鋼鐵倉庫 發現疑似含有放射性鋼材",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210832.shtml",
+     "title": "煙花爆竹傷人激增至802宗",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210798.shtml",
-     "title": "306人因煙花爆竹受傷",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210830.shtml",
+     "title": "小馬明日料簽署7.2兆披索預算",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210796.shtml",
-     "title": "2027年有至少7個長週末",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210829.shtml",
+     "title": "美稱菲對中國南海戰略構成「重大挑戰」",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210794.shtml",
-     "title": "黃巖島保護區首現 高密度文昌魚種群",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210828.shtml",
+     "title": "調查指菲企擁抱人工智能 到2032顛覆四分之一職位",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210793.shtml",
-     "title": "網絡犯罪調查與協調中心 令電訊公司阻AI攻擊銀行",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210826.shtml",
+     "title": "煙花爆炸擊中救護車 岷警方準備提起訴訟",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
     },
     {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210792.shtml",
-     "title": "巴石菜市元旦大火 燒逾6小時",
-     "date": "2027-01-01",
-     "cat": "fgyw",
-     "hot": false,
-     "source": "菲律賓商報"
-    },
-    {
-     "url": "https://www.shangbao.com.ph/fgyw/2027/01-01/210791.shtml",
-     "title": "馬尼拉市府將建35層新市政廳",
-     "date": "2027-01-01",
+     "url": "https://www.shangbao.com.ph/fgyw/2027/01-02/210824.shtml",
+     "title": "菲央行將五家銀行列入 危機應對準備觀察名單",
+     "date": "2027-01-02",
      "cat": "fgyw",
      "hot": false,
      "source": "菲律賓商報"
@@ -576,8 +568,16 @@
    ]
   },
   "th": {
-   "at": "2027-01-02T06:00:06.789Z",
+   "at": "2027-01-02T16:53:50.034Z",
    "list": [
+    {
+     "url": "https://thaichinesenews.com/society/42595/",
+     "title": "泰國新年4天 累計165死710傷",
+     "date": "2027-01-02",
+     "cat": "society",
+     "hot": false,
+     "source": "TCN 泰國新聞"
+    },
     {
      "url": "https://thaichinesenews.com/society/42551/",
      "title": "曼谷城市柱神廟通宵開放迎新年",
@@ -627,14 +627,6 @@
      "source": "TCN 泰國新聞"
     },
     {
-     "url": "https://thaichinesenews.com/society/42538/",
-     "title": "阿努庭令部長下基層護航跨年",
-     "date": "2026-12-31",
-     "cat": "society",
-     "hot": false,
-     "source": "TCN 泰國新聞"
-    },
-    {
      "url": "https://thaichinesenews.com/society/42568/",
      "title": "考勒山跨年酒店全部客滿",
      "date": "2026-12-31",
@@ -669,7 +661,7 @@
    ]
   },
   "id": {
-   "at": "2027-01-02T06:00:06.789Z",
+   "at": "2027-01-02T16:53:50.034Z",
    "list": [
     {
      "url": "https://shangbaoindonesia.com/read/2027/01/02/society-1798858706",
